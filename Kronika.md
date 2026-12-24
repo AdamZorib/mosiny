@@ -226,7 +226,7 @@ Mossin na mapie 1∶25 000. [63](http://maps.mapywig.org/m/German_maps/series/02
 
 W czasie wojny pracowało tu przymusowo 30 Polaków. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) Ich nazwisk nie znamy.
 
-24 lutego 1945 roku ruszyło radzieckie natarcie. Mosiny zajęto już pierwszego dnia, razem z Bukowem, Jaromierzem i Chrząstowem. Tak zapamiętał to dowódca 10. Gwardyjskiej Dywizji Strzeleckiej. [91](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Niemiecki autor pisze o zaciętym i daremnym oporze między Słupią a Mosinami. Świadek widział z daleka „czarne chmury dymu i czerwony pył z cegieł”. [65](https://archive.org/details/pommern1945eines0000lind)
+20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Mosiny leżały tuż za frontem, po niemieckiej stronie. 24 lutego ruszyło natarcie. Mosiny zajęto już pierwszego dnia, razem z Bukowem, Jaromierzem i Chrząstowem. Tak zapamiętał to dowódca 10. Gwardyjskiej Dywizji Strzeleckiej. [91](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Niemiecki autor pisze o zaciętym i daremnym oporze między Słupią a Mosinami. Świadek widział z daleka „czarne chmury dymu i czerwony pył z cegieł”. [65](https://archive.org/details/pommern1945eines0000lind)
 
 ## Od 1945 · Chłopiec, garnek i autobus
 
