@@ -18,7 +18,7 @@ Wiadomość w gdańskiej gazecie. [3](https://archive.org/details/jbc.bj.uj.edu
 
 ### Sołtys Wilk
 
-Pierwszy dokument wsi zaczyna się od cudzej obietnicy. [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Günther Snöze przyrzekł go sołtysowi i umarł. Jego następca Ludolf Hake dowiedział się o tym od braci zakonnych. Słowa dotrzymał 21 kwietnia 1352 roku. O zmarłym dopisał: „niech jego dusza spoczywa w pokoju”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Pierwszy dokument wsi zaczyna się od cudzej obietnicy. [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Günther Snöze przyrzekł go sołtysowi i umarł. Późniejszy komtur Ludolf Hake dowiedział się o tym od braci zakonnych. Słowa dotrzymał 21 kwietnia 1352 roku. O zmarłym dopisał: „niech jego dusza spoczywa w pokoju”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Sołtys nazywał się Henryk, „zwany Lupus”. Lupus to po łacinie wilk. Dostał do osadzenia 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Siedem było jego, bez czynszu. Cztery dostał pleban. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -94,13 +94,13 @@ Rachunek ze zbiorów: żyto, jęczmień, owies i dwanaście fur siana. [19](htt
 
 Późniejsze opracowania piszą, że wieś „praktycznie przestała istnieć”. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Spis z 1664 roku pokazuje co innego. Było pusto i biednie, ale wieś trwała. Miała nawet dwóch karczmarzy i kowala. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Młyna we wsi nie było. W 1474 roku starosta Jerzy Damerau kazał Mosinom i pięciu innym wsiom mleć u Hansa Schofusa w Blumfelde. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Na Wielkanoc 1635 roku ugodzono się więc z dwoma młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom z Mosin i [Słupi](https://adamzorib.github.io/slupia/) za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [18](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Młyna we wsi nie było. W 1474 roku starosta Jerzy Damerau kazał Mosinom i pięciu innym wsiom mleć u Hansa Schofusa w Blumfelde. To najpewniej dzisiejsze Niwy. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Na Wielkanoc 1635 roku ugodzono się więc z dwoma młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom z Mosin i [Słupi](https://adamzorib.github.io/slupia/) za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [18](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Łąka za Rzeczenicą
 
 Folwark miał łąkę daleko na północy, pod [Rzeczenicą](https://adamzorib.github.io/rzeczenica/). W 1672 roku tamtejsi chłopi i ludzie z [Brzezia](https://adamzorib.github.io/brzezie/) musieli ją oczyścić i co rok wspólnie zbierać siano. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Jeszcze w 1696 roku mówiono o łące koszonej dla folwarku w Mosinach. [21](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-W 1710 roku Karol Stanisław Radziwiłł dał Janowi Krystianowi Dunkierowi, młynarzowi z [Chrząstowa](https://adamzorib.github.io/chrzastowo/), cztery [morgi](https://adamzorib.github.io/czarne/slownik.html#morga) przy łąkach „wsi Steinborna y Moszyny”. [22](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Warto zapamiętać ten młyn i te łąki. Prawie dwieście lat później jedno będzie musiało ustąpić drugiemu.
+W 1710 roku Karol Stanisław Radziwiłł dał Janowi Krystianowi Dunkierowi, młynarzowi z [Chrząstowa](https://adamzorib.github.io/chrzastowo/), cztery [morgi](https://adamzorib.github.io/czarne/slownik.html#morga) przy łąkach „wsi Steinborna y Moszyny”, czyli Słupi i Mosin. [22](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Warto zapamiętać ten młyn i te łąki. Prawie dwieście lat później jedno będzie musiało ustąpić drugiemu.
 
 ## 1772–1871 · Rok ognia
 
@@ -166,7 +166,7 @@ Do pracy w Saksonii wyjeżdżało stąd niewielu. Badacz Karl Kaerger podał w�
 
 ### Miał być księdzem
 
-Hieronymus Horst urodził się w Mosinach w 1863 roku. Był synem gospodarza, który nie dożył matury syna. Kuria biskupia dała mu stypendium. Przy maturze w Chojnicach podał, że chce studiować teologię. [47](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=57) [46](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) Jeszcze tego samego roku zapisał się na medycynę. [48](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=27)
+Hieronymus Horst urodził się w Mosinach w 1863 roku. Był synem gospodarza, który nie dożył matury syna. Kuria biskupia dała mu stypendium. Przy maturze w Chojnicach w 1885 roku podał, że chce studiować teologię. [47](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=57) [46](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) Jeszcze tego samego roku zapisał się na medycynę. [48](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=27)
 
 Potem jedynym lekarzem w Podgorzu pod Toruniem był Hieronymus Horst, najpewniej ten sam. [49](https://www.digitale-sammlungen.de/de/view/bsb11653552?page=241) W 1903 roku radny doktor Horst skarżył się tam na złą wodę. [50](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_056_164158)
 
