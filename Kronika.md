@@ -396,6 +396,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 696 | Spis powszechny. Cała gmina. [101](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
 | 1939 | 626 | Spis powszechny. Cała gmina. [101](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
 | 2000 | 410 | Według gazety. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) |
+| 2002 | 406 | Spis powszechny. [102](https://www.polskawliczbach.pl/wies_Mosiny) |
 | 2011 | 413 | Spis powszechny. [98](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) |
 | 2021 | 349 | Spis powszechny. [98](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) |
 
@@ -451,7 +452,7 @@ W niemieckich wykazach szukaj zestawu *Mossin, Kreis Schlochau*. Uwaga: Mossin 
 
 W 1910 roku urząd stanu cywilnego był w samej wsi. Ewangelicy należeli do parafii w Myśligoszczy, po niemiecku Marienfelde. Katolicy należeli do Człuchowa, po niemiecku Schlochau. [62](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Dla wcześniejszych lat ewangelików szukaj też w Starym Gronowie, po niemiecku Grunau. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [102](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [103](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -856,7 +857,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 101. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
    Mieszkańcy gminy Mossin: 1925: 718, 1933: 696, 1939: 626. — Sprawdzono ze źródłem · XII 2026
 
-102. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+102. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Mosiny) · PL  
+   Mieszkańcy w spisach powszechnych: 406 w 2002 roku i 349 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+103. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
