@@ -499,7 +499,7 @@ Miał zniknąć, żeby osuszyć łąki. [65](https://archive.org/details/kpbc.um
 
 Tu chodził do szkoły Gustav Fedtke z Mosin. [53](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58)
 
-**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Bukowo](https://adamzorib.github.io/bukowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Mosinach z mapy
 
