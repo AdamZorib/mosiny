@@ -393,6 +393,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 596 | 425 ewangelików, 171 katolików. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 635 | 434 ewangelików, 201 katolików. [62](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 799 | Cała gmina, razem z Płonicą i Wittenhofem. [70](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) |
+| 1933 | 696 | Spis powszechny. Cała gmina. [101](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
+| 1939 | 626 | Spis powszechny. Cała gmina. [101](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
 | 2000 | 410 | Według gazety. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) |
 | 2011 | 413 | Spis powszechny. [98](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) |
 | 2021 | 349 | Spis powszechny. [98](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) |
@@ -449,7 +451,7 @@ W niemieckich wykazach szukaj zestawu *Mossin, Kreis Schlochau*. Uwaga: Mossin 
 
 W 1910 roku urząd stanu cywilnego był w samej wsi. Ewangelicy należeli do parafii w Myśligoszczy, po niemiecku Marienfelde. Katolicy należeli do Człuchowa, po niemiecku Schlochau. [62](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Dla wcześniejszych lat ewangelików szukaj też w Starym Gronowie, po niemiecku Grunau. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [101](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [102](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -851,7 +853,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 100. [Meßtischblatt 1∶25 000, arkusz 2369 Christfelde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) · MAPA  
    Struga Haakenfließ, zagroda Christfelder Mühle i lasy na północny zachód od Mosin. — Odczyt ze skanu · XII 2026
 
-101. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+101. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
+   Mieszkańcy gminy Mossin: 1925: 718, 1933: 696, 1939: 626. — Sprawdzono ze źródłem · XII 2026
+
+102. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
