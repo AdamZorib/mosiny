@@ -10,7 +10,7 @@ Mosiny leżą między Człuchowem a Debrznem. Domy stoją wokół długiego pla
 
 Pod koniec XI wieku ktoś zakopał tu garnek pełen srebra. Numizmatycy myślą, że stało się to około 1080 roku. [6](https://mzp.muzeum.szczecin.pl/images/pdf/ns/arch/2022/14_MZP-nr-17-tom-1-Horoszko-435_456.pdf) Nie wiemy, kto to był ani dlaczego nie wrócił. Garnek przeleżał w polu prawie dziewięćset lat. Jak go znaleziono, opowiemy na końcu.
 
-W ziemi było tu więcej śladów. W 1882 roku przyrodnik Hugo Conwentz odkopał w Mosinach i Myśligoszczy groby z kamiennych płyt. Pomagał mu doktor Petersdorff z Debrzna. [2](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=113) Dziesięć lat później gazeta napisała o emerytowanym nauczycielu Schultzem. Na polu gospodarza Fedtkego znalazł dziewięć wielkich kurhanów. Zabrakło mu czasu i rąk do pracy, więc odkopał jeden. Był pusty, ale kamienie leżały ułożone starannie. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85259099/page/n2/mode/1up) Czy ktoś zbadał resztę, nie wiemy.
+W ziemi było tu więcej śladów. W 1882 roku przyrodnik Hugo Conwentz odkopał w Mosinach i [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/) groby z kamiennych płyt. Pomagał mu doktor Petersdorff z Debrzna. [2](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=113) Dziesięć lat później gazeta napisała o emerytowanym nauczycielu Schultzem. Na polu gospodarza Fedtkego znalazł dziewięć wielkich kurhanów. Zabrakło mu czasu i rąk do pracy, więc odkopał jeden. Był pusty, ale kamienie leżały ułożone starannie. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85259099/page/n2/mode/1up) Czy ktoś zbadał resztę, nie wiemy.
 
 ![Dziewięć wielkich kurhanów](assets/kurhany1892.webp)
 
@@ -28,7 +28,7 @@ Pierwszy dokument wsi, druk z 1921 roku. [7](https://polona.pl/preview/f9313b1
 
 Chłopi dawali z każdego łanu sześć miar żyta, sześć jęczmienia i sześć owsa, a do tego dwie kury. Trzy dni w roku pracowali przy sianie. Karczma płaciła dwie marki. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Sołtys mógł łowić ryby aż do starej grobli pod Dębnicą. Żeby nikt się nie pomylił, bracia usypali tam kopiec. Środek nurtu miał zostać wolny. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Sołtys mógł łowić ryby aż do starej grobli pod [Dębnicą](https://adamzorib.github.io/debnica/). Żeby nikt się nie pomylił, bracia usypali tam kopiec. Środek nurtu miał zostać wolny. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Wieś na granicy
 
@@ -94,7 +94,7 @@ Rachunek ze zbiorów: żyto, jęczmień, owies i dwanaście fur siana. [18](htt
 
 Późniejsze opracowania piszą, że wieś „praktycznie przestała istnieć”. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Spis z 1664 roku pokazuje co innego. Było pusto i biednie, ale wieś trwała. Miała nawet dwóch karczmarzy i kowala. [18](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Młyna we wsi nie było. Na Wielkanoc 1635 roku ugodzono się więc z dwoma młynarzami z Wierzchowa. Mieli mleć ludziom z Mosin i Słupi za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Młyna we wsi nie było. Na Wielkanoc 1635 roku ugodzono się więc z dwoma młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom z Mosin i [Słupi](https://adamzorib.github.io/slupia/) za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Łąka za Rzeczenicą
 
@@ -499,7 +499,7 @@ Miał zniknąć, żeby osuszyć łąki. [65](https://archive.org/details/kpbc.um
 
 Tu chodził do szkoły Gustav Fedtke z Mosin. [53](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58)
 
-**Kroniki okolicy** [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Mosinach z mapy
 
