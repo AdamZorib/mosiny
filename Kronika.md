@@ -80,7 +80,7 @@ Hasło „Mosiny” w Słowniku geograficznym. [44](https://www.digitale-sammlu
 
 ### Pusta wieś
 
-Potem przyszła wojna ze Szwedami. W 1664 roku urzędnicy króla spisali, co zostało. Dawniej było gburów trzydziestu, „teraz nie masz tylko pięć”. Dwóch miało pół gospodarstwa. Ośmiu kolejnych też „przedtym gburami bywali”. Nie mieli już koni ani wołów, więc pracowali rękami. Gburzy płacili razem dziesięć złotych czynszu. Dawniej, przy trzydziestu, wychodziło pięćdziesiąt. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W latach 1655–1660 trwała wojna ze Szwedami. W 1664 roku urzędnicy króla spisali, co zostało. Dawniej było gburów trzydziestu, „teraz nie masz tylko pięć”. Dwóch miało pół gospodarstwa. Ośmiu kolejnych też „przedtym gburami bywali”. Nie mieli już koni ani wołów, więc pracowali rękami. Gburzy płacili razem dziesięć złotych czynszu. Dawniej, przy trzydziestu, wychodziło pięćdziesiąt. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Teraz nie masz tylko pięć”](assets/lustracja1664.webp)
 
