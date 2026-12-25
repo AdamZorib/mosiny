@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Dokument obiecany i dokument zgubiony
 
-Mosiny leżą między Człuchowem a Debrznem. Domy stoją wokół długiego placu, tak jak w średniowieczu. [12](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=176) Do 1945 roku wieś nazywała się Mossin. Polacy pisali też Moszyna. [44](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
+Mosiny leżą między [Człuchowem](https://adamzorib.github.io/czluchow/) a Debrznem. Domy stoją wokół długiego placu, tak jak w średniowieczu. [12](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=176) Do 1945 roku wieś nazywała się Mossin. Polacy pisali też Moszyna. [44](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
 
 ### Srebro w ziemi
 
