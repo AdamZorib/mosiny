@@ -222,6 +222,10 @@ Gazeta poświęciła temu dwa zdania. Co stało się z parobkiem, nie napisała
 
 W lipcu 1898 roku gazeta opisała zebranie rolników z powiatu. Mówiono o ogierach, które rozstawiano po wsiach. Witte z Mosin i Fink z Rittersbergu chcieli cięższych, z Prus Wschodnich. Przewodniczący obiecał, że się o to postara. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n4)
 
+### Kolej na papierze
+
+Jesienią 1898 roku planowano małą kolej z Człuchowa przez Dębnicę i Mosiny aż do Jastrowia. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Na mapie z 1935 roku jej nie ma. [108](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
+
 ### Grad
 
 W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem spadł grad wielki jak gołębie jaja. Powalił prawie dojrzałe zboże. Bryłki leżały w upale godzinami i nie topniały. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
@@ -969,6 +973,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 119. [Der Gesellige, Zweites Blatt, 27 VII 1898, nr 173](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n4) · DE  
    Zebranie powiatowego związku rolników: Witte z Mossin prosi o cięższe ogiery. — Odczyt ze skanu · XII 2026
+
+120. [„Der Gesellige”, Grudziądz, nr 241, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
+   Wiadomość z Lędyczka z 11 października: plan dwóch małych kolei — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
