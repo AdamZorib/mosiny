@@ -34,7 +34,7 @@ Sołtys mógł łowić ryby aż do starej grobli pod [Dębnicą](https://adamzor
 
 Mosiny leżały na skraju państwa zakonu. Kiedy Polska procesowała się z Krzyżakami, jej prawnicy opisali, którędy szła granica. Między lasem Babsk a wsią „Mosczino” znaczyły ją kopce. W łacińskim tekście zostało polskie słowo: „copcze”. [9](https://www.digitale-sammlungen.de/de/view/bsb11523013?page=325)
 
-W 1356 roku wielki mistrz nadał szesnaście łanów między Dębnicą, [Bukowem](https://adamzorib.github.io/bukowo/) i Mosinami. Ich właściciel musiał służyć w zbroi. Po niemiecku nazywało się to Platendienst i tak nazwano samą ziemię. To dzisiejsza Płonica. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1356 roku wielki mistrz nadał szesnaście łanów między Dębnicą, [Bukowem](https://adamzorib.github.io/bukowo/) i Mosinami. Ich właściciel musiał służyć w zbroi. Po niemiecku nazywało się to Platendienst i tak nazwano samą ziemię. To dzisiejsza [Płonica](https://adamzorib.github.io/plonica/). [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Zgubiony list
 
@@ -502,7 +502,7 @@ Miał zniknąć, żeby osuszyć łąki. [66](https://archive.org/details/kpbc.um
 
 Tu chodził do szkoły Gustav Fedtke z Mosin. [54](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58)
 
-**Kroniki okolicy** [Bukowo](https://adamzorib.github.io/bukowo/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Płonica](https://adamzorib.github.io/plonica/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Mosinach z mapy
 
