@@ -240,6 +240,8 @@ W czasie wojny pracowało tu przymusowo 30 Polaków. [87](https://bibliotekacyf
 
 20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Mosiny leżały tuż za frontem, po niemieckiej stronie. 24 lutego ruszyło natarcie. Mosiny zajęto już pierwszego dnia, razem z Bukowem, Jaromierzem i Chrząstowem. Tak zapamiętał to dowódca 10. Gwardyjskiej Dywizji Strzeleckiej. [102](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Polska gazeta podała po latach, że Chrząstowo zajęto dzień później. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Niemiecki autor pisze o zaciętym i daremnym oporze między Słupią a Mosinami. Świadek widział z daleka „czarne chmury dymu i czerwony pył z cegieł”. [76](https://archive.org/details/pommern1945eines0000lind)
 
+Pocztowiec Franz Scherff z Mosin miał 53 lata. Jest na powojennej liście zaginionych, wśród ludzi z Volkssturmu, czyli z oddziałów, do których pod koniec wojny brano cywilów. Ślad po nim urywa się w styczniu 1945 roku w Człuchowie. [109](https://archive.org/details/vc-vermiss/page/n4)
+
 ## Od 1945 · Chłopiec, garnek i autobus
 
 ### Pierwsze lata
@@ -882,6 +884,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 108. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+109. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+   Volkssturm powiatu Schlochau: Franz Scherff, pracownik poczty, ur. 17 V 1891, Mossin; Schlochau, I 1945. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
