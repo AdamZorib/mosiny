@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Dokument obiecany i dokument zgubiony
 
-Mosiny leżą między [Człuchowem](https://adamzorib.github.io/czluchow/) a [Debrznem](https://adamzorib.github.io/debrzno/). Domy stoją wokół długiego placu, tak jak w średniowieczu. [12](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=176) Do 1945 roku wieś nazywała się Mossin. Polacy pisali też Moszyna. [46](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
+Mosiny leżą między [Człuchowem](https://adamzorib.github.io/czluchow/) a [Debrznem](https://adamzorib.github.io/debrzno/). Domy stoją wokół długiego placu, tak jak w średniowieczu. [12](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=176) Do 1945 roku wieś nazywała się Mossin. Polacy pisali też Moszyna. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
 
 ### Srebro w ziemi
 
@@ -16,7 +16,7 @@ W ziemi było tu więcej śladów. W 1882 roku przyrodnik Hugo Conwentz odkop
 
 Wiadomość w gdańskiej gazecie. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85259099/page/n2/mode/1up)
 
-Dziś wykaz zabytków wymienia w Mosinach trzydzieści stanowisk archeologicznych. Jedna z osad jest z X–XII wieku. [107](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Istniała więc, kiedy ktoś zakopał garnek. Czy to jej mieszkaniec, nie wiadomo.
+Dziś wykaz zabytków wymienia w Mosinach trzydzieści stanowisk archeologicznych. Jedna z osad jest z X–XII wieku. [112](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) Istniała więc, kiedy ktoś zakopał garnek. Czy to jej mieszkaniec, nie wiadomo.
 
 ### Sołtys Wilk
 
@@ -60,7 +60,7 @@ W 1564 roku ewangelicki kaznodzieja z Człuchowa miał pod opieką sześć ws
 
 Mossin w spisie podatkowym, wydanie z 1911 roku. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up)
 
-W 1609 roku ewangelickie nabożeństwa w Człuchowie ustały. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) Kościół w Mosinach wrócił do katolików. Własnej parafii wieś już nie miała. Ksiądz przyjeżdżał z Człuchowa. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
+W 1609 roku ewangelickie nabożeństwa w Człuchowie ustały. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) Kościół w Mosinach wrócił do katolików. Własnej parafii wieś już nie miała. Ksiądz przyjeżdżał z Człuchowa. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
 ### Hofmanowie
 
@@ -72,13 +72,13 @@ Matis Hofman pokazuje prawo z 1426 roku. Druk z 1935 roku. [17](https://polo
 
 ### Chleb i kiszka
 
-W kościele pod wezwaniem Wszystkich Świętych stał jeden ołtarz. W kasie leżało dwadzieścia [florenów](https://adamzorib.github.io/czarne/slownik.html#floren), a dłużnicy winni byli prawie sto. Kasy pilnowali Michał Otto i Andrzej Harmon. Na kolędę dawano księdzu bochenek chleba i kiszkę. [46](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
+W kościele pod wezwaniem Wszystkich Świętych stał jeden ołtarz. W kasie leżało dwadzieścia [florenów](https://adamzorib.github.io/czarne/slownik.html#floren), a dłużnicy winni byli prawie sto. Kasy pilnowali Michał Otto i Andrzej Harmon. Na kolędę dawano księdzu bochenek chleba i kiszkę. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
 
 ![„Bochenek chleba i kiszkę”](assets/slownik1885.webp)
 
-Hasło „Mosiny” w Słowniku geograficznym. [46](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
+Hasło „Mosiny” w Słowniku geograficznym. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
 
-[Gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) było wtedy 23. „Dawniej było tu 30”, zapisał wizytator. Słownik geograficzny datuje ten zapis na 1617 rok. Wizytator Trebnic objeżdżał jednak parafie dopiero około 1653 roku, więc to raczej obraz sprzed samego potopu. [46](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707) [14](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
+[Gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) było wtedy 23. „Dawniej było tu 30”, zapisał wizytator. Słownik geograficzny datuje ten zapis na 1617 rok. Wizytator Trebnic objeżdżał jednak parafie dopiero około 1653 roku, więc to raczej obraz sprzed samego potopu. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707) [14](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327)
 
 ### Pusta wieś
 
@@ -94,7 +94,7 @@ Na pustych polach założono [folwark](https://adamzorib.github.io/czarne/slowni
 
 Rachunek ze zbiorów: żyto, jęczmień, owies i dwanaście fur siana. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Późniejsze opracowania piszą, że wieś „praktycznie przestała istnieć”. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Spis z 1664 roku pokazuje co innego. Było pusto i biednie, ale wieś trwała. Miała nawet dwóch karczmarzy i kowala. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Późniejsze opracowania piszą, że wieś „praktycznie przestała istnieć”. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Spis z 1664 roku pokazuje co innego. Było pusto i biednie, ale wieś trwała. Miała nawet dwóch karczmarzy i kowala. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 Młyna we wsi nie było. W 1474 roku starosta Jerzy Damerau kazał Mosinom i pięciu innym wsiom mleć u Hansa Schofusa w Blumfelde. To najpewniej dzisiejsze Niwy. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Na Wielkanoc 1635 roku ugodzono się więc z dwoma młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom z Mosin i [Słupi](https://adamzorib.github.io/slupia/) za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [18](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -108,7 +108,7 @@ W 1710 roku Karol Stanisław Radziwiłł dał Janowi Krystianowi Dunkierowi, m
 
 ### Książka dla wiejskiej szkoły
 
-Po pierwszym rozbiorze Mosiny znalazły się w Prusach. W 1789 roku liczyły 48 [dymów](https://adamzorib.github.io/czarne/slownik.html#dym). [23](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=286) Większość mieszkańców była ewangelikami. [98](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html)
+Po pierwszym rozbiorze Mosiny znalazły się w Prusach. W 1789 roku liczyły 48 [dymów](https://adamzorib.github.io/czarne/slownik.html#dym). [23](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=286) Większość mieszkańców była ewangelikami. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html)
 
 ![Wieś na skrzyżowaniu](assets/mapa1800.webp)
 
@@ -128,15 +128,15 @@ W dzienniku urzędowym z 1841 roku jest lista ludzi, którym rok wcześniej s
 
 Nazwiska i odszkodowania w talarach. Ostatni wiersz to gmina katolicka. [30](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=165)
 
-Spłonęło trzynaście domów, dziesięć stodół i dziewięć obór. To mniej więcej co czwarty dom we wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=165) [31](https://www.digitale-sammlungen.de/de/view/bsb11416182?page=505) Jedni dostali po 400 talarów, inni po 30. [30](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=165) Ostatnia pozycja to najpewniej kościół. Był kryty słomą i spalił się z całym wyposażeniem. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
+Spłonęło trzynaście domów, dziesięć stodół i dziewięć obór. To mniej więcej co czwarty dom we wsi. [30](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=165) [31](https://www.digitale-sammlungen.de/de/view/bsb11416182?page=505) Jedni dostali po 400 talarów, inni po 30. [30](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=165) Ostatnia pozycja to najpewniej kościół. Był kryty słomą i spalił się z całym wyposażeniem. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
 Lista podaje tylko rok. Nie wiemy, czy ogień przyszedł jednej nocy, czy kilka razy. Rok wcześniej też się tu paliło. Gottfried Nietz stracił dwa domy, stodołę i dwie obory. Dostał 130 talarów. [29](https://www.digitale-sammlungen.de/de/view/bsb10014912?page=249)
 
 ### Nowy kościół
 
-Katolików było we wsi mniej niż ewangelików. Późniejsze opracowanie pisze o dwustu, ale to chyba za dużo, bo cała wieś liczyła wtedy niespełna czterysta osób. [97](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) [31](https://www.digitale-sammlungen.de/de/view/bsb11416182?page=505) Mimo to postawili nowy kościół, z drewnianych belek wypełnionych murem. Jedno źródło podaje 1845 rok, inne 1848. [47](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [97](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) Poświęcił go ksiądz dziekan Kopal z Człuchowa. [97](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) Stoi do dziś. Patron jest ten sam co przed wiekami: Wszyscy Święci. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
+Katolików było we wsi mniej niż ewangelików. Późniejsze opracowanie pisze o dwustu, ale to chyba za dużo, bo cała wieś liczyła wtedy niespełna czterysta osób. [102](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) [31](https://www.digitale-sammlungen.de/de/view/bsb11416182?page=505) Mimo to postawili nowy kościół, z drewnianych belek wypełnionych murem. Jedno źródło podaje 1845 rok, inne 1848. [50](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [102](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) Poświęcił go ksiądz dziekan Kopal z Człuchowa. [102](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) Stoi do dziś. Patron jest ten sam co przed wiekami: Wszyscy Święci. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
-W 1861 roku nauczyciel Dreisow z Mosin dostał Powszechną Odznakę Honorową. [34](https://www.digitale-sammlungen.de/de/view/bsb10762452?page=582) Wilhelm Julius Dreisow, może jego syn, skończył w 1846 roku seminarium nauczycielskie w Malborku. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=472)
+W 1861 roku nauczyciel Dreisow z Mosin dostał Powszechną Odznakę Honorową. [35](https://www.digitale-sammlungen.de/de/view/bsb10762452?page=582) Wilhelm Julius Dreisow, może jego syn, skończył w 1846 roku seminarium nauczycielskie w Malborku. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=472) Osiem lat wcześniej trzynastoletni Julius Dreisow z Mosin, najpewniej ten sam, chodził do gimnazjum w Chojnicach. [115](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n57)
 
 ### Poseł z Mosin
 
@@ -146,115 +146,159 @@ W lutym 1849 roku w Berlinie zebrała się pruska Druga Izba. Był to jeden z
 
 Lista posłów pruskiej Drugiej Izby. [32](https://www.digitale-sammlungen.de/de/view/bsb10517732?page=28)
 
-Książka z 1868 roku podaje 614 mieszkańców i 67 domów. [35](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) W 1871 roku naliczono 647 osób. Spośród starszych niż dziesięć lat 417 umiało czytać i pisać, a 41 nie. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Rok wcześniej ewangelików z Mosin przyłączono do kościoła w Myśligoszczy. [37](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
+Kilka tygodni przed otwarciem izby ktoś z Wittów się zaręczył. 6 stycznia 1849 roku E. B. Witte z Mosin i F. A. Gerich z Beatenhoff koło Debrzna podali to do berlińskiej gazety. [34](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=224) Czy to był sam poseł, nie wiemy.
+
+![Zaręczyny](assets/zareczyny1849.webp)
+
+Ogłoszenie w berlińskiej gazecie z 11 stycznia 1849 roku. [34](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=224)
+
+Książka z 1868 roku podaje 614 mieszkańców i 67 domów. [36](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) W 1871 roku naliczono 647 osób. Spośród starszych niż dziesięć lat 417 umiało czytać i pisać, a 41 nie. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Rok wcześniej ewangelików z Mosin przyłączono do kościoła w Myśligoszczy. [39](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
+
+### Weksel bez dłużnika
+
+Otto Schirmann mieszkał kiedyś w Mosinach. Przyjął weksel, czyli pisemną obietnicę zapłaty, na 600 talarów. Wystawiono go w Człuchowie we wrześniu 1868 roku. Termin minął 4 stycznia, a berliński kupiec Hirsch Friedländer poszedł do sądu. Sąd nie wiedział, gdzie jest Schirmann. Wezwał go więc przez gazetę na 27 sierpnia 1869 roku, na dziesiątą rano, do pokoju numer 67 w Berlinie. [37](https://www.digitale-sammlungen.de/de/view/bsb10486511?page=803) Czy przyszedł, nie wiemy.
 
 ## 1871–1900 · Ci, co wyjechali, i ci, co zostali
 
 ### Urząd u nauczyciela
 
-Od 1874 roku Mosiny były siedzibą [okręgu urzędowego](https://adamzorib.github.io/czarne/slownik.html#okreg). Należały do niego też Słupia i Myśligoszcz. Naczelnikiem był Witte. [38](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Śluby i zgony też zapisywał najpierw Witte, a od 1876 roku nauczyciel Neumann. [39](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=345) W 1882 roku zapisano w okręgu 79 urodzeń, 20 zgonów i 11 ślubów. [46](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
+Od 1874 roku Mosiny były siedzibą [okręgu urzędowego](https://adamzorib.github.io/czarne/slownik.html#okreg). Należały do niego też Słupia i Myśligoszcz. Naczelnikiem był Witte. [40](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Śluby i zgony też zapisywał najpierw Witte, a od 1876 roku nauczyciel Neumann. [41](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=345) W 1882 roku zapisano w okręgu 79 urodzeń, 20 zgonów i 11 ślubów. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
 
-Pięć lat później 145 dzieci uczyli we wsi dwaj nauczyciele: ewangelik Ernst Neubauer i katolik Julius Donner. [54](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) Neubauer miał pomysły także dla kolegów. Przedstawił im dziesięć tez o tym, jak uczyć ortografii. [59](https://www.digitale-sammlungen.de/de/view/bsb11900543?page=88)
+Pięć lat później 145 dzieci uczyli we wsi dwaj nauczyciele: ewangelik Ernst Neubauer i katolik Julius Donner. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) Neubauer miał pomysły także dla kolegów. Przedstawił im dziesięć tez o tym, jak uczyć ortografii. [63](https://www.digitale-sammlungen.de/de/view/bsb11900543?page=88)
 
 ### Pokój numer dziewięć
 
-W 1881 roku Johanna Susanna Fedtke z Mosin pozwała Annę Rutz o sto marek. Anna miała we wsi gospodarstwo, zapisane w księdze wieczystej na karcie 40. Tylko że Anny nie było. „Podobno wyjechała do Ameryki”, napisał sąd. Wezwał ją przez gazetę na 28 lutego następnego roku, na dziesiątą rano, do pokoju numer dziewięć w Człuchowie. [41](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018) Czy ktoś w Ameryce to przeczytał, nie wiemy.
+W 1881 roku Johanna Susanna Fedtke z Mosin pozwała Annę Rutz o sto marek. Anna miała we wsi gospodarstwo, zapisane w księdze wieczystej na karcie 40. Tylko że Anny nie było. „Podobno wyjechała do Ameryki”, napisał sąd. Wezwał ją przez gazetę na 28 lutego następnego roku, na dziesiątą rano, do pokoju numer dziewięć w Człuchowie. [44](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018) Czy ktoś w Ameryce to przeczytał, nie wiemy.
 
 ![„Podobno wyjechała do Ameryki”](assets/wezwanie1881.webp)
 
-Wezwanie sądu dla Anny Rutz w dzienniku urzędowym. [41](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018)
+Wezwanie sądu dla Anny Rutz w dzienniku urzędowym. [44](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018)
 
-W tych latach sądy szukały jeszcze kilku mężczyzn urodzonych w Mosinach. Zwykle chodziło o wyjazd bez pozwolenia. Jeden z nich, Wilhelm Krüger, był owczarzem. [44](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1300) [43](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1248) [42](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=481)
+W tych latach sądy szukały jeszcze kilku mężczyzn urodzonych w Mosinach. Zwykle chodziło o wyjazd bez pozwolenia. Jeden z nich, Wilhelm Krüger, był owczarzem. [47](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1300) [46](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1248) [45](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=481)
 
-Do pracy w Saksonii wyjeżdżało stąd niewielu. Badacz Karl Kaerger podał w książce z 1890 roku 20 osób na 674, niecałe trzy na sto. W [Łękini](https://adamzorib.github.io/lekinia/), na początku jego listy, było to siedemnaście na sto. Ziemia w Mosinach dawała kilka razy większy dochód niż tam. Z sąsiedniego Bukowa, Słupi i Chrząstowa wyjeżdżało jednak jeszcze mniej osób. [55](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
+Do pracy w Saksonii wyjeżdżało stąd niewielu. Badacz Karl Kaerger podał w książce z 1890 roku 20 osób na 674, niecałe trzy na sto. W [Łękini](https://adamzorib.github.io/lekinia/), na początku jego listy, było to siedemnaście na sto. Ziemia w Mosinach dawała kilka razy większy dochód niż tam. Z sąsiedniego Bukowa, Słupi i Chrząstowa wyjeżdżało jednak jeszcze mniej osób. [59](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Miał być księdzem
 
-Hieronymus Horst urodził się w Mosinach w 1863 roku. Był synem gospodarza, który nie dożył matury syna. Kuria biskupia dała mu stypendium. Przy maturze w Chojnicach w 1885 roku podał, że chce studiować teologię. [49](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=57) [48](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) Jeszcze tego samego roku zapisał się na medycynę. [50](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=27)
+Hieronymus Horst urodził się w Mosinach w 1863 roku. Był synem gospodarza, który nie dożył matury syna. Kuria biskupia dała mu stypendium. Przy maturze w Chojnicach w 1885 roku podał, że chce studiować teologię. [52](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=57) [51](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) Jeszcze tego samego roku zapisał się na medycynę. [53](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=27)
 
-Potem jedynym lekarzem w Podgorzu pod Toruniem był Hieronymus Horst, najpewniej ten sam. [51](https://www.digitale-sammlungen.de/de/view/bsb11653552?page=241) W 1903 roku radny doktor Horst skarżył się tam na złą wodę. [52](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_056_164158)
+Potem jedynym lekarzem w Podgorzu pod Toruniem był Hieronymus Horst, najpewniej ten sam. [54](https://www.digitale-sammlungen.de/de/view/bsb11653552?page=241) W 1903 roku radny doktor Horst skarżył się tam na złą wodę. [55](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_056_164158)
 
-Daleko zajechali też inni. Otto Witte z Mosin studiował w 1880 roku prawo w Tybindze i mieszkał u szewca Dannenmanna. [40](https://www.digitale-sammlungen.de/de/view/bsb11487456?page=294) Gustav Fedtke, urodzony we wsi w 1869 roku, chodził do szkoły w Debrznie i w Szczecinku. [56](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58) Potem studiował teologię aż w Erlangen. [57](https://www.digitale-sammlungen.de/de/view/bsb11567331?page=26)
+Daleko zajechali też inni. Gustav Hoffmann, urodzony w Mosinach, zdał w 1879 roku maturę w Chełmnie i chciał studiować medycynę. [43](https://www.digitale-sammlungen.de/de/view/bsb11490127?page=63) Otto Witte z Mosin studiował w 1880 roku prawo w Tybindze i mieszkał u szewca Dannenmanna. [42](https://www.digitale-sammlungen.de/de/view/bsb11487456?page=294) Gustav Fedtke, urodzony we wsi w 1869 roku, chodził do szkoły w Debrznie i w Szczecinku. [60](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58) Potem studiował teologię aż w Erlangen. [61](https://www.digitale-sammlungen.de/de/view/bsb11567331?page=26) W 1901 roku został drugim pastorem w Insterburgu, dzisiejszym Czerniachowsku. Sześć lat później dalej tam pracował. [116](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n58)
+
+### Szkoła Paula
+
+W Człuchowie działała szkoła dla dzieci głuchych, prowadzona przez prowincję. W jej budżecie na rok 1888/89 jest osobny wiersz dla Mosin. Gospodarz von Rekowski płacił za syna Paula 45 marek i 20 fenigów. [58](https://www.digitale-sammlungen.de/de/view/bsb11480790?page=432) Ile Paul miał lat i kim został, nie wiemy.
 
 ### Ognisko
 
-Lipiec 1892 roku był suchy. Syn jednego z gospodarzy rozpalił ognisko na torfowisku ojca. „Wkrótce całe torfowisko stało w płomieniach”. Gaszenie niewiele dało. Gazeta pisała, że będzie się palić, aż wypali się do końca. [58](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1/mode/1up)
+Lipiec 1892 roku był suchy. Syn jednego z gospodarzy rozpalił ognisko na torfowisku ojca. „Wkrótce całe torfowisko stało w płomieniach”. Gaszenie niewiele dało. Gazeta pisała, że będzie się palić, aż wypali się do końca. [62](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1/mode/1up)
 
 ### Mała rana
 
-Córka gospodarza von Rekowskiego miała dziewiętnaście lat. Uczyła się prowadzić dom w hotelu w Bydgoszczy. Skaleczyła się w palec o patelnię. „Tej małej ranie poświęcono niewiele uwagi”. Potem spuchły jej dłoń i ręka. Dziewczyna umarła na zakażenie krwi. Gazeta napisała o tym w marcu 1895 roku. [60](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_064_257294/page/n5/mode/1up) Antybiotyków jeszcze nie było.
+Córka gospodarza von Rekowskiego miała dziewiętnaście lat. Uczyła się prowadzić dom w hotelu w Bydgoszczy. Skaleczyła się w palec o patelnię. „Tej małej ranie poświęcono niewiele uwagi”. Potem spuchły jej dłoń i ręka. Dziewczyna umarła na zakażenie krwi. Gazeta napisała o tym w marcu 1895 roku. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_064_257294/page/n5/mode/1up) Antybiotyków jeszcze nie było.
 
 ### Dwoje sierot
 
-W sierpniu 1896 roku Witte dał ogłoszenie do gazety. Szukał na wieś starszej, doświadczonej wychowawczyni. Miała się zająć dwojgiem dzieci bez rodziców: dziewczynką, która miała dziesięć lat, i chłopcem, który miał siedem. I poprowadzić dom. [61](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up)
+W sierpniu 1896 roku Witte dał ogłoszenie do gazety. Szukał na wieś starszej, doświadczonej wychowawczyni. Miała się zająć dwojgiem dzieci bez rodziców: dziewczynką, która miała dziesięć lat, i chłopcem, który miał siedem. I poprowadzić dom. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up)
 
 ![Szukają wychowawczyni](assets/wychowawczyni1896.webp)
 
-Ogłoszenie Wittego w gazecie „Der Gesellige”. [61](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up)
+Ogłoszenie Wittego w gazecie „Der Gesellige”. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up)
 
 Czyje to były dzieci i kto do nich przyjechał, nie wiemy.
 
+### Kosa
+
+W lipcu 1897 roku parobek gospodarza Heinricha Fedtkego z Mosin skaleczył się kosą. Prawie odciął sobie dłoń. Fedtke zobaczył ranę i tak się przeraził, że dostał udaru. Umarł na miejscu. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n4)
+
+![Kosa](assets/kosa1897.webp)
+
+Wiadomość z Mosin w gazecie z Grudziądza. Koniec jednej szpalty i początek następnej, sklejone. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n4)
+
+Gazeta poświęciła temu dwa zdania. Co stało się z parobkiem, nie napisała.
+
+### Cięższe konie
+
+W lipcu 1898 roku gazeta opisała zebranie rolników z powiatu. Mówiono o ogierach, które rozstawiano po wsiach. Witte z Mosin i Fink z Rittersbergu chcieli cięższych, z Prus Wschodnich. Przewodniczący obiecał, że się o to postara. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n4)
+
 ### Grad
 
-W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem spadł grad wielki jak gołębie jaja. Powalił prawie dojrzałe zboże. Bryłki leżały w upale godzinami i nie topniały. [67](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
+W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem spadł grad wielki jak gołębie jaja. Powalił prawie dojrzałe zboże. Bryłki leżały w upale godzinami i nie topniały. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
 ### Młyn za łąki
 
-Łąki nad strugą były mokre. Najpewniej dlatego, że wodę spiętrzał młyn w Chrząstowie. W grudniu 1899 roku dzierżawcy łąk z czterech wsi zeszli się w Dębnicy. Ustalili, że młyn „musi zniknąć zupełnie”. Młynarz miał dostać siedem tysięcy marek. Połowę kosztów osuszania dawało państwo. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
+Łąki nad strugą były mokre. Najpewniej dlatego, że wodę spiętrzał młyn w Chrząstowie. W grudniu 1899 roku dzierżawcy łąk z czterech wsi zeszli się w Dębnicy. Ustalili, że młyn „musi zniknąć zupełnie”. Młynarz miał dostać siedem tysięcy marek. Połowę kosztów osuszania dawało państwo. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
 
-18 stycznia 1901 roku minister rolnictwa zatwierdził statut spółki. Jej siedzibą były Mosiny. Plan rowów narysował mistrz od łąk o nazwisku Eisbrecher, czyli lodołamacz. [63](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) Czy młyn naprawdę rozebrano, nie wiemy. Na mapie z 1935 roku nad strugą stoi zagroda z dawnym podpisem: Christfelder Mühle. [103](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
+18 stycznia 1901 roku minister rolnictwa zatwierdził statut spółki. Jej siedzibą były Mosiny. Plan rowów narysował mistrz od łąk o nazwisku Eisbrecher, czyli lodołamacz. [67](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) Czy młyn naprawdę rozebrano, nie wiemy. Na mapie z 1935 roku nad strugą stoi zagroda z dawnym podpisem: Christfelder Mühle. [108](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
 
 ## 1900–1945 · Majątek, telefony i ostatnia zima
 
 ### Majątek na sprzedaż
 
-Wilhelm Witte miał 333 hektary, dwadzieścia koni i pięćset owiec. [70](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) W 1902 roku sprzedał wszystko niejakiemu Gensarowi za 234 100 marek. [69](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up) Cztery lata później Gensar oddał majątek dalej, za 350 tysięcy. [98](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) Na mapie zostało nazwisko dawnego dziedzica: Wittenhof. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Wilhelm Witte miał 333 hektary, dwadzieścia koni i pięćset owiec. [74](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) W 1902 roku sprzedał wszystko niejakiemu Gensarowi za 234 100 marek. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up) Cztery lata później Gensar oddał majątek dalej, za 350 tysięcy. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) Na mapie zostało nazwisko dawnego dziedzica: Wittenhof. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-Ceny ziemi rosły w całej okolicy. W 1911 roku Hoffmann z Mosin kupił gospodarstwo w [Sokolu](https://adamzorib.github.io/sokole/) za 160 tysięcy marek. Trzy lata wcześniej kosztowało 90 tysięcy. [66](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) Czy był z rodu dawnych sołtysów, nikt nie sprawdził.
+Ceny ziemi rosły w całej okolicy. W 1911 roku Hoffmann z Mosin kupił gospodarstwo w [Sokolu](https://adamzorib.github.io/sokole/) za 160 tysięcy marek. Trzy lata wcześniej kosztowało 90 tysięcy. [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) Czy był z rodu dawnych sołtysów, nikt nie sprawdził.
 
 ### Kto miał telefon
 
-Ze spisu z 1914 roku wiemy, do kogo można było zadzwonić. Zarząd majątku miał numer 3, szynkarz Mühlenbeck 6, a gospoda Klebowa 9. Młyn motorowy Boya miał 20. Telefon miało też pięciu właścicieli ziemi. Rozmowy łączyła centrala w Bukowie. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+Ze spisu z 1914 roku wiemy, do kogo można było zadzwonić. Zarząd majątku miał numer 3, szynkarz Mühlenbeck 6, a gospoda Klebowa 9. Młyn motorowy Boya miał 20. Telefon miało też pięciu właścicieli ziemi. Rozmowy łączyła centrala w Bukowie. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
 ![Kto miał telefon](assets/telefon1914.webp)
 
-Centrala w Buchholz, dziś Bukowo. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+Centrala w Buchholz, dziś Bukowo. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+
+### Jak wykorzystać roje
+
+W 1927 roku pszczelarze z Mosin zapowiadali swoje zebrania w piśmie „Märkische Bienenzeitung”. Mieli się spotykać w niedziele o trzeciej po południu, raz u Klebowa, raz u Mühlenbecka. [118](https://archive.org/details/mab-17/page/n187) Najpewniej ci sami ludzie trzynaście lat wcześniej prowadzili we wsi lokale. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+
+W marcu mieli rozmawiać o tym, jak pszczoły przetrwały zimę. Na czerwiec zapowiedziano wykład: „Jak najlepiej wykorzystać roje?”. Na grudzień wybory zarządu i rozmowę o chorobach pszczół. [118](https://archive.org/details/mab-17/page/n187)
+
+![Zebranie pszczelarzy](assets/pszczelarze1927.webp)
+
+Zapowiedź zebrania u Mühlenbecka 19 czerwca 1927 roku. [118](https://archive.org/details/mab-17/page/n187)
 
 ### Sto dwadzieścioro dzieci
 
-W 1925 roku gmina razem z Płonicą i Wittenhofem miała 799 mieszkańców. [73](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) Dwa lata później do szkoły chodziło 120 dzieci: 70 ewangelickich i 50 katolickich. Uczyły się razem, w trzech klasach. Uczyło trzech nauczycieli. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+W 1925 roku gmina razem z Płonicą i Wittenhofem miała 799 mieszkańców. [77](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) Dwa lata później do szkoły chodziło 120 dzieci: 70 ewangelickich i 50 katolickich. Uczyły się razem, w trzech klasach. Uczyło trzech nauczycieli. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 ![Sto dwadzieścioro dzieci](assets/szkola1927.webp)
 
-Mossin w spisie szkół, wiersz 264. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+Mossin w spisie szkół, wiersz 264. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
-Na wschodnim skraju wsi stała mleczarnia. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) Działały też kasa pożyczkowa i spółka zbytu mleka. [75](https://archive.org/details/PommerschesAdressbuecher)
+Na wschodnim skraju wsi stała mleczarnia. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) Działały też kasa pożyczkowa i spółka zbytu mleka. [79](https://archive.org/details/PommerschesAdressbuecher)
 
 ![Plac, mleczarnia, Wittenhof](assets/mapa1936.webp)
 
-Mossin na mapie 1∶25 000. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Mossin na mapie 1∶25 000. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Wojna
 
-W czasie wojny pracowało tu przymusowo 30 Polaków. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) Ich nazwisk nie znamy.
+W czasie wojny pracowało tu przymusowo 30 Polaków. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) Ich nazwisk nie znamy.
 
-20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Mosiny leżały tuż za frontem, po niemieckiej stronie. 24 lutego ruszyło natarcie. Mosiny zajęto już pierwszego dnia, razem z Bukowem, Jaromierzem i Chrząstowem. Tak zapamiętał to dowódca 10. Gwardyjskiej Dywizji Strzeleckiej. [102](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Polska gazeta podała po latach, że Chrząstowo zajęto dzień później. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Niemiecki autor pisze o zaciętym i daremnym oporze między Słupią a Mosinami. Świadek widział z daleka „czarne chmury dymu i czerwony pył z cegieł”. [76](https://archive.org/details/pommern1945eines0000lind)
+20 lutego 1945 roku radziecka dywizja generała Chudałowa stanęła na linii Wierzchowo–Bukowo–Debrzno. Mosiny leżały tuż za frontem, po niemieckiej stronie. 24 lutego ruszyło natarcie. Mosiny zajęto już pierwszego dnia, razem z Bukowem, Jaromierzem i Chrząstowem. Tak zapamiętał to dowódca 10. Gwardyjskiej Dywizji Strzeleckiej. [107](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) Polska gazeta podała po latach, że Chrząstowo zajęto dzień później. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Niemiecki autor pisze o zaciętym i daremnym oporze między Słupią a Mosinami. Świadek widział z daleka „czarne chmury dymu i czerwony pył z cegieł”. [80](https://archive.org/details/pommern1945eines0000lind)
 
-Pocztowiec Franz Scherff z Mosin miał 53 lata. Jest na powojennej liście zaginionych, wśród ludzi z Volkssturmu, czyli z oddziałów, do których pod koniec wojny brano cywilów. Ślad po nim urywa się w styczniu 1945 roku w Człuchowie. [109](https://archive.org/details/vc-vermiss/page/n4)
+Pocztowiec Franz Scherff z Mosin miał 53 lata. Jest na powojennej liście zaginionych, wśród ludzi z Volkssturmu, czyli z oddziałów, do których pod koniec wojny brano cywilów. Ślad po nim urywa się w styczniu 1945 roku w Człuchowie. [114](https://archive.org/details/vc-vermiss/page/n4)
 
 ## Od 1945 · Chłopiec, garnek i autobus
 
 ### Pierwsze lata
 
-We wrześniu 1947 roku mieszkały tu 54 rodziny polskie i jedna ukraińska, przywieziona w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [78](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Nazwę Mosiny ogłoszono urzędowo w kwietniu tego samego roku. [1](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) W 1949 roku na nowo poświęcono kościół. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
+We wrześniu 1947 roku mieszkały tu 54 rodziny polskie i jedna ukraińska, przywieziona w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [82](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Nazwę Mosiny ogłoszono urzędowo w kwietniu tego samego roku. [1](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) W 1949 roku na nowo poświęcono kościół. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
-Od końca 1954 roku wieś była siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej Bukowo, Dębnica i Myśligoszcz. [79](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Zniesiono ją w 1971 roku. [83](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
+Od końca 1954 roku wieś była siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej Bukowo, Dębnica i Myśligoszcz. [83](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Zniesiono ją w 1971 roku. [88](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
 
 ### Poletka sołtysa
 
-Wiosną 1967 roku dziennikarz odwiedził sołtysa Bronisława Klajbera. Zagroda stała w środku wsi, przy skrzyżowaniu, za nową siatką pomalowaną na zielono. Stare budynki „były wystarczające dla dwuhektarowego rolnika, a ja gospodaruję na 13 ha”, tłumaczył gospodarz. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387)
+Wiosną 1967 roku dziennikarz odwiedził sołtysa Bronisława Klajbera. Zagroda stała w środku wsi, przy skrzyżowaniu, za nową siatką pomalowaną na zielono. Stare budynki „były wystarczające dla dwuhektarowego rolnika, a ja gospodaruję na 13 ha”, tłumaczył gospodarz. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387)
 
-Klajber robił doświadczenia. Wydzielił trzy poletka i sprawdzał na nich nowy nawóz. Pszenicę mało kto tu siał. Sąsiedzi zaczęli się do niej przekonywać, kiedy zobaczyli te poletka. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387) W 1973 roku dostał Krzyż Kawalerski. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73075)
+Klajber robił doświadczenia. Wydzielił trzy poletka i sprawdzał na nich nowy nawóz. Pszenicę mało kto tu siał. Sąsiedzi zaczęli się do niej przekonywać, kiedy zobaczyli te poletka. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387) W 1973 roku dostał Krzyż Kawalerski. [89](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73075)
+
+### Narada raz w miesiącu
+
+W styczniu 1967 roku w gromadzie Mosiny zaczął działać zespół rolny. Należało do niego dziewięć osób, między innymi agronom, zootechnik i mechanik. Raz w miesiącu radzili z sołtysami. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
+
+Pomogli kupić czterdzieści młodych cieliczek. Cukrownia nie chciała już brać stąd buraków, a zespół wyprosił, żeby brała je dłużej. Gazeta podała też, że w całej gromadzie postawiono 88 nowych domów i budynków gospodarskich, a 187 wyremontowano. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
 
 ### Chłopiec i garnek
 
@@ -264,33 +308,33 @@ Chłopiec od razu powiedział nauczycielowi i kierownikowi szkoły. Kierownik z
 
 ### Pierwszy pisarz
 
-W październiku 1969 roku przyjechał do wsi Henryk Livor-Piotrowski. „Było to pierwsze bezpośrednie zetknięcie miejscowej społeczności z pisarzem”, zapisała gazeta. Musiał dokładnie tłumaczyć, kto i co pisze i jak powstają książki. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70098)
+W październiku 1969 roku przyjechał do wsi Henryk Livor-Piotrowski. „Było to pierwsze bezpośrednie zetknięcie miejscowej społeczności z pisarzem”, zapisała gazeta. Musiał dokładnie tłumaczyć, kto i co pisze i jak powstają książki. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70098)
 
 ### Piąty dzień w lesie
 
-W 1971 roku do gazety napisała robotnica z Mosin. Sadziła las. Piątego dnia miała wypadek. Leśniczy powiedział, że nic jej się nie należy, bo jest sezonowa. Redakcja odpisała: „Twierdzenia leśniczego są bezpodstawne”. I wyliczyła, dokąd ma iść po pieniądze. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70991)
+W 1971 roku do gazety napisała robotnica z Mosin. Sadziła las. Piątego dnia miała wypadek. Leśniczy powiedział, że nic jej się nie należy, bo jest sezonowa. Redakcja odpisała: „Twierdzenia leśniczego są bezpodstawne”. I wyliczyła, dokąd ma iść po pieniądze. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70991)
 
 ### Autobus, który nie stawał
 
-Zimą 1985 roku mieszkańcy poskarżyli się gazecie. Rano przez wieś przejeżdżały dwa autobusy, o 6.08 i 6.20. Żaden nie stawał. Kto chciał zdążyć do lekarza w Słupsku, miał do Człuchowa dziesięć kilometrów. „Niby drobna rzecz, a bardzo utrudnia życie”, dodała redakcja. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) Niedługo potem PKS odpisał, że od czerwca autobus będzie się zatrzymywał. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346)
+Zimą 1985 roku mieszkańcy poskarżyli się gazecie. Rano przez wieś przejeżdżały dwa autobusy, o 6.08 i 6.20. Żaden nie stawał. Kto chciał zdążyć do lekarza w Słupsku, miał do Człuchowa dziesięć kilometrów. „Niby drobna rzecz, a bardzo utrudnia życie”, dodała redakcja. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) Niedługo potem PKS odpisał, że od czerwca autobus będzie się zatrzymywał. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346)
 
 ### Pożar w czasie mszy
 
-W sierpniu 2001 roku, w niedzielne południe, ludzie byli w kościele. W tym czasie paliła się chlewnia jednego z gospodarzy. Zginęło prawie dwieście świń. Sąsiedzi pomagali sprzątać, a rada sołecka chciała zebrać po sto złotych od gospodarstwa. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
+W sierpniu 2001 roku, w niedzielne południe, ludzie byli w kościele. W tym czasie paliła się chlewnia jednego z gospodarzy. Zginęło prawie dwieście świń. Sąsiedzi pomagali sprzątać, a rada sołecka chciała zebrać po sto złotych od gospodarstwa. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
 ### Zaproszenie na 700-lecie
 
-W maju 2002 roku wieś świętowała 650 lat. Panowie mierzyli się z toporkami strażackimi. Panie ubijały na czas białka i rzucały wałkiem do celu. Kucyk rzadko miał chwilę, żeby się popaść. Bawiono się do rana. „Zapraszamy na 700-lecie”, powiedział komendant straży Józef Bryza. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Marian Fryda wydał z tej okazji książkę o Bukowie i Mosinach. [89](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
+W maju 2002 roku wieś świętowała 650 lat. Panowie mierzyli się z toporkami strażackimi. Panie ubijały na czas białka i rzucały wałkiem do celu. Kucyk rzadko miał chwilę, żeby się popaść. Bawiono się do rana. „Zapraszamy na 700-lecie”, powiedział komendant straży Józef Bryza. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Marian Fryda wydał z tej okazji książkę o Bukowie i Mosinach. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
 
-Jesienią na przystanku zawalił się dach. Według sołtysa ktoś przybijał do niego plakaty wyborcze. „10 minut wcześniej szedłem do świetlicy i przystanek wyglądał normalnie”, mówił sołtys Jerzy Gaweł. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
+Jesienią na przystanku zawalił się dach. Według sołtysa ktoś przybijał do niego plakaty wyborcze. „10 minut wcześniej szedłem do świetlicy i przystanek wyglądał normalnie”, mówił sołtys Jerzy Gaweł. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
 
 ### Dziewiątka, Szóstka, Piątka
 
-Do wsi należą zagrody rozrzucone wśród pól. Urzędowych nazw nie mają. Ludzie nazywają je cyframi, od liczby gospodarstw: Dziewiątka, Szóstka, Piątka. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940)
+Do wsi należą zagrody rozrzucone wśród pól. Urzędowych nazw nie mają. Ludzie nazywają je cyframi, od liczby gospodarstw: Dziewiątka, Szóstka, Piątka. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940)
 
-Szkoły już nie ma. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) Parking przed kościołem mieszkańcy ułożyli sami. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) Jest też straż, która w 2007 roku skończyła 55 lat. Dostała na urodziny nowy wóz i wygrała gminne zawody. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) W zimie Koło Gospodyń Wiejskich robiło kulig na trzy ciągniki. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) Jesienią był dzień pieczonego ziemniaka. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
+Szkoły już nie ma. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) Parking przed kościołem mieszkańcy ułożyli sami. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) Jest też straż, która w 2007 roku skończyła 55 lat. Dostała na urodziny nowy wóz i wygrała gminne zawody. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) W zimie Koło Gospodyń Wiejskich robiło kulig na trzy ciągniki. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) Jesienią był dzień pieczonego ziemniaka. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
 
-Zostały też trzy dawne cmentarze. Na jednym w 1990 roku stał jeszcze cały nagrobek rodziny Lambrechtów, z białego granitu. [98](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) [99](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-2.html) [100](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-3.html) W 2021 roku Mosiny miały 349 mieszkańców. [101](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/)
+Zostały też trzy dawne cmentarze. Na jednym w 1990 roku stał jeszcze cały nagrobek rodziny Lambrechtów, z białego granitu. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) [104](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-2.html) [105](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-3.html) W 2021 roku Mosiny miały 349 mieszkańców. [106](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/)
 
 ## Kalendarium
 
@@ -318,65 +362,69 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1840** — Płonie trzynaście domów i kościół. [30](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=165)
 
-**1848** — Gotowy jest nowy kościół. [97](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html)
+**1848** — Gotowy jest nowy kościół. [102](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html)
 
 **26 II 1849** — Witte z Mosin w pruskiej Drugiej Izbie. [32](https://www.digitale-sammlungen.de/de/view/bsb10517732?page=28)
 
-**1870** — Ewangelicy przyłączeni do kościoła w Myśligoszczy. [37](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
+**27 VIII 1869** — Na ten dzień berliński sąd wezwał Ottona Schirmanna. [37](https://www.digitale-sammlungen.de/de/view/bsb10486511?page=803)
 
-**1874** — Mosiny siedzibą okręgu urzędowego. [38](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+**1870** — Ewangelicy przyłączeni do kościoła w Myśligoszczy. [39](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
-**28 II 1882** — Na ten dzień sąd wezwał Annę Rutz. [41](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018)
+**1874** — Mosiny siedzibą okręgu urzędowego. [40](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
-**1885** — Hieronymus Horst zdaje maturę w Chojnicach. [48](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41)
+**28 II 1882** — Na ten dzień sąd wezwał Annę Rutz. [44](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018)
+
+**1885** — Hieronymus Horst zdaje maturę w Chojnicach. [51](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41)
 
 **III 1892** — Gazeta pisze o dziewięciu kurhanach na polu Fedtkego. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85259099/page/n2/mode/1up)
 
-**VII 1892** — Płonie torfowisko. [58](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1/mode/1up)
+**VII 1892** — Płonie torfowisko. [62](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1/mode/1up)
 
-**III 1895** — Śmierć od małej rany. [60](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_064_257294/page/n5/mode/1up)
+**III 1895** — Śmierć od małej rany. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_064_257294/page/n5/mode/1up)
 
-**21 VIII 1896** — Witte szuka wychowawczyni. [61](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up)
+**21 VIII 1896** — Witte szuka wychowawczyni. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up)
 
-**VII 1899** — Grad jak gołębie jaja. [67](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
+**VII 1897** — Gospodarz Fedtke umiera na widok rany. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n4)
 
-**XII 1899** — Narada o osuszeniu łąk. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
+**VII 1899** — Grad jak gołębie jaja. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
-**18 I 1901** — Statut spółki łąkowej. [63](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58)
+**XII 1899** — Narada o osuszeniu łąk. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
 
-**XII 1902** — Witte sprzedaje majątek. [69](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up)
+**18 I 1901** — Statut spółki łąkowej. [67](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58)
 
-**1914** — Dziewięć telefonów we wsi, na wybudowaniach i w Wittenhofie. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+**XII 1902** — Witte sprzedaje majątek. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up)
 
-**1927** — W szkole 120 dzieci. [72](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+**1914** — Dziewięć telefonów we wsi, na wybudowaniach i w Wittenhofie. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
-**24 II 1945** — Wieś zajmują wojska radzieckie. [102](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**1927** — W szkole 120 dzieci. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**24 II 1945** — Wieś zajmują wojska radzieckie. [107](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **28 IV 1947** — Urzędowa nazwa Mosiny. [1](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up)
 
-**IX 1947** — 54 rodziny polskie i jedna ukraińska. [78](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**IX 1947** — 54 rodziny polskie i jedna ukraińska. [82](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**1954** — Mosiny siedzibą gromady. [79](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+**1954** — Mosiny siedzibą gromady. [83](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
-**1967** — Dziennikarz odwiedza sołtysa Klajbera. [80](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387)
+**1967** — Dziennikarz odwiedza sołtysa Klajbera. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387)
 
 **6 IX 1967** — Uczeń wyoruje garnek z monetami. [5](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66755)
 
-**X 1969** — Do wsi przyjeżdża pierwszy pisarz. [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70098)
+**X 1969** — Do wsi przyjeżdża pierwszy pisarz. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70098)
 
-**VI 1971** — Robotnica leśna pyta gazetę o swoje prawa. [82](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70991)
+**VI 1971** — Robotnica leśna pyta gazetę o swoje prawa. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70991)
 
-**1985** — PKS obiecuje, że od czerwca autobus będzie stawał. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346)
+**1985** — PKS obiecuje, że od czerwca autobus będzie stawał. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346)
 
-**VIII 2001** — Pożar chlewni w czasie mszy. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
+**VIII 2001** — Pożar chlewni w czasie mszy. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
-**V 2002** — Obchody 650-lecia. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385)
+**V 2002** — Obchody 650-lecia. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385)
 
-**jesień 2002** — Na przystanku zawala się dach. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
+**jesień 2002** — Na przystanku zawala się dach. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
 
-**VI 2007** — Straż świętuje 55 lat. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059)
+**VI 2007** — Straż świętuje 55 lat. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059)
 
-**X 2007** — Święto pieczonego ziemniaka. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
+**X 2007** — Święto pieczonego ziemniaka. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
 
 ## Liczby, nazwy, osoby
 
@@ -386,26 +434,26 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1565 | 31 gospodarstw | Gospodarstwa chłopskie na 62 włókach, według późniejszego opracowania. [97](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) |
+| 1565 | 31 gospodarstw | Gospodarstwa chłopskie na 62 włókach, według późniejszego opracowania. [102](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) |
 | 1664 | 5 gburów | Do tego dwóch półgburków i ośmiu ogrodników. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) |
 | 1789 | 48 dymów | Domy z kominem. [23](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=286) |
-| 1818 | 307 | 48 domów. [98](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) |
+| 1818 | 307 | 48 domów. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) |
 | po 1840 | 397 | 55 domów. Dane z połowy lat czterdziestych. [31](https://www.digitale-sammlungen.de/de/view/bsb11416182?page=505) |
-| przed 1867 | 614 | 67 domów. 443 ewangelików, 164 katolików. Druk z 1868 roku. [35](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) |
-| 1867 | 646 | Spis powszechny. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1871 | 647 | 71 domów. 445 ewangelików, 197 katolików, 5 Żydów. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1885 | 674 | 424 ewangelików, 245 katolików, 5 Żydów. [45](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
-| 1895 | 633 | 447 ewangelików, 182 katolików, 4 Żydów. [62](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
-| 1905 | 596 | 425 ewangelików, 171 katolików. [64](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
-| 1910 | 635 | 434 ewangelików, 201 katolików. [65](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
-| 1925 | 799 | Cała gmina, razem z Płonicą i Wittenhofem. [73](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) |
-| 1933 | 696 | Spis powszechny. Cała gmina. [104](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
-| 1939 | 626 | Spis powszechny. Cała gmina. [104](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
-| 2000 | 410 | Według gazety. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) |
-| 2002 | 406 | Spis powszechny. [105](https://www.polskawliczbach.pl/wies_Mosiny) |
-| 2011 | 413 | Spis powszechny. [101](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) |
-| 2021 | 349 | Spis powszechny. [101](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) |
-| 2025 | 350 | Zameldowani na stałe, dane gminy. [108](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
+| przed 1867 | 614 | 67 domów. 443 ewangelików, 164 katolików. Druk z 1868 roku. [36](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) |
+| 1867 | 646 | Spis powszechny. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 647 | 71 domów. 445 ewangelików, 197 katolików, 5 Żydów. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1885 | 674 | 424 ewangelików, 245 katolików, 5 Żydów. [48](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 633 | 447 ewangelików, 182 katolików, 4 Żydów. [66](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 596 | 425 ewangelików, 171 katolików. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 635 | 434 ewangelików, 201 katolików. [69](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 799 | Cała gmina, razem z Płonicą i Wittenhofem. [77](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) |
+| 1933 | 696 | Spis powszechny. Cała gmina. [109](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
+| 1939 | 626 | Spis powszechny. Cała gmina. [109](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
+| 2000 | 410 | Według gazety. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) |
+| 2002 | 406 | Spis powszechny. [110](https://www.polskawliczbach.pl/wies_Mosiny) |
+| 2011 | 413 | Spis powszechny. [106](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) |
+| 2021 | 349 | Spis powszechny. [106](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) |
+| 2025 | 350 | Zameldowani na stałe, dane gminy. [113](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -427,6 +475,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Witte** — właściciel majątku i poseł w 1849 roku
 
+**Otto Schirmann** — dłużnik szukany przez berliński sąd
+
 **Neumann** — nauczyciel i urzędnik stanu cywilnego
 
 **Anna Rutz** — właścicielka gospodarstwa, podobno w Ameryce
@@ -434,6 +484,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Johanna Susanna Fedtke** — pozwała Annę Rutz
 
 **Hieronymus Horst** — miał być księdzem, został lekarzem
+
+**Heinrich Fedtke** — gospodarz, umarł w 1897 roku na widok rany
 
 **Fedtke** — gospodarz, na jego polu były kurhany
 
@@ -457,9 +509,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Mossin, Kreis Schlochau*. Uwaga: Mossin nazywała się też Mosina pod Szczecinkiem, w powiecie Neustettin. To inna wieś. [1](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up)
 
-W 1910 roku urząd stanu cywilnego był w samej wsi. Ewangelicy należeli do parafii w Myśligoszczy, po niemiecku Marienfelde. Katolicy należeli do Człuchowa, po niemiecku Schlochau. [65](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Dla wcześniejszych lat ewangelików szukaj też w Starym Gronowie, po niemiecku Grunau. [64](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
+W 1910 roku urząd stanu cywilnego był w samej wsi. Ewangelicy należeli do parafii w Myśligoszczy, po niemiecku Marienfelde. Katolicy należeli do Człuchowa, po niemiecku Schlochau. [69](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Dla wcześniejszych lat ewangelików szukaj też w Starym Gronowie, po niemiecku Grunau. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [106](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [111](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -471,11 +523,11 @@ Dotknij punktu na mapie, aby poznać jego związek z Mosinami. Możesz przełą
 
 ### Mosiny (Mossin)
 
-Wieś z podłużnym placem, na skrzyżowaniu dróg. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Wieś z podłużnym placem, na skrzyżowaniu dróg. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Dębnica (Damnitz)
 
-Tu w 1899 roku naradzano się o łąkach i młynie. Od 1986 roku w Dębnicy jest parafia Mosin. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up) [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
+Tu w 1899 roku naradzano się o łąkach i młynie. Od 1986 roku w Dębnicy jest parafia Mosin. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up) [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
 ### Płonica (Platendienst)
 
@@ -483,31 +535,31 @@ W 1570 roku należała do parafii w Mosinach. [13](https://archive.org/detail
 
 ### Bukowo (Buchholz)
 
-Tu była centrala telefoniczna. W 2000 roku tutaj dzieci chodziły do szkoły. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940)
+Tu była centrala telefoniczna. W 2000 roku tutaj dzieci chodziły do szkoły. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940)
 
 ### Dworzec Bukowo (Bahnhof Buchholz)
 
-Około 1885 roku zbudowano tu z Mosin szosę, 3519 metrów. [53](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126)
+Około 1885 roku zbudowano tu z Mosin szosę, 3519 metrów. [56](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126)
 
 ### Wittenhof (Wittenhof)
 
-Majątek. Nazwę ma zapewne od rodziny Witte. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Majątek. Nazwę ma zapewne od rodziny Witte. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Słupia (Steinborn)
 
-Od 1874 roku w jednym okręgu z Mosinami. [38](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+Od 1874 roku w jednym okręgu z Mosinami. [40](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
 ### Myśligoszcz (Marienfelde)
 
-W 1910 roku ewangelicka parafia Mosin. [65](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+W 1910 roku ewangelicka parafia Mosin. [69](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 ### Młyn w Chrząstowie (Christfelder Mühle)
 
-Miał zniknąć, żeby osuszyć łąki. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
+Miał zniknąć, żeby osuszyć łąki. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
 
 ### Debrzno (Preußisch Friedland)
 
-Tu chodził do szkoły Gustav Fedtke z Mosin. [56](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58)
+Tu chodził do szkoły Gustav Fedtke z Mosin. [60](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58)
 
 **Kroniki okolicy** [Płonica](https://adamzorib.github.io/plonica/) · [Bukowo](https://adamzorib.github.io/bukowo/) · [Nowe Gronowo](https://adamzorib.github.io/nowe-gronowo/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Słupia](https://adamzorib.github.io/slupia/) · [Dębnica](https://adamzorib.github.io/debnica/) · [Wierzchowo](https://adamzorib.github.io/wierzchowo/) · [Stare Gronowo](https://adamzorib.github.io/stare-gronowo/) · [Jęczniki](https://adamzorib.github.io/jeczniki/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -517,45 +569,45 @@ Mapa z 1936 roku. Zaczynamy na placu, idziemy pod mleczarnię, a kończymy w�
 
 ### Skrzyżowanie (Dorfmitte)
 
-Środek wsi. Tu schodzą się drogi z Człuchowa, Debrzna i Bukowa. Krzyż w trójkącie między drogami to kościół. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Środek wsi. Tu schodzą się drogi z Człuchowa, Debrzna i Bukowa. Krzyż w trójkącie między drogami to kościół. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Cmentarz przy drodze (Friedhof)
 
-Krzyżyki na mapie oznaczają cmentarz. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Krzyżyki na mapie oznaczają cmentarz. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Długi plac (Anger)
 
-Zagrody po dwóch stronach placu. Tak zakładano wsie w średniowieczu. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [12](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=176)
+Zagrody po dwóch stronach placu. Tak zakładano wsie w średniowieczu. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [12](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=176)
 
 ### Mleczarnia (Molkerei)
 
-Na wschodnim skraju wsi. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Na wschodnim skraju wsi. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Drugi cmentarz (Friedhof)
 
-Naprzeciw mleczarni, przy drodze do majątku. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Naprzeciw mleczarni, przy drodze do majątku. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Rowy na łąkach (Entwässerungsgräben)
 
-Głębokie rowy odprowadzały wodę z pól i łąk. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Głębokie rowy odprowadzały wodę z pól i łąk. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Zagroda wśród pól (zu Mossin)
 
-Takie gospodarstwa ludzie nazywają dziś cyframi. [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643)
+Takie gospodarstwa ludzie nazywają dziś cyframi. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643)
 
 ### Wittenhof (Gut Wittenhof)
 
-Majątek. W 1914 roku miał telefon numer 3. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) [74](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Majątek. W 1914 roku miał telefon numer 3. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ## Mossin im Kreis Schlochau
 
 Mosiny, bis 1945 Mossin, erhielt am 21. April 1352 seine Handfeste. Komtur Ludolf Hake erfüllte damit ein Versprechen seines verstorbenen Vorgängers Günther Snöze. Schulze war Heinrich, genannt Lupus. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1426 bekam der Schulze Niclas Hoffman eine neue Handfeste, weil er die alte im Krieg verloren hatte. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-1840 verbrannten 13 Häuser, 10 Scheunen, 9 Ställe und die Kirche. [30](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=165) [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Die heutige Fachwerkkirche stammt aus den vierziger Jahren des 19. Jahrhunderts. [47](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Am 6. September 1967 pflügte ein Schüler einen Topf mit 138 Silbermünzen aus dem 10. und 11. Jahrhundert aus. [5](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66755)
+1840 verbrannten 13 Häuser, 10 Scheunen, 9 Ställe und die Kirche. [30](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=165) [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Die heutige Fachwerkkirche stammt aus den vierziger Jahren des 19. Jahrhunderts. [50](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Am 6. September 1967 pflügte ein Schüler einen Topf mit 138 Silbermünzen aus dem 10. und 11. Jahrhundert aus. [5](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66755)
 
-Einwohner: 646 im Jahr 1867, 647 im Jahr 1871, 674 im Jahr 1885, 633 im Jahr 1895, 596 im Jahr 1905, 635 im Jahr 1910, 799 im Jahr 1925 mit Platendienst und Wittenhof. [36](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [45](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [62](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [64](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [65](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [73](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/)
+Einwohner: 646 im Jahr 1867, 647 im Jahr 1871, 674 im Jahr 1885, 633 im Jahr 1895, 596 im Jahr 1905, 635 im Jahr 1910, 799 im Jahr 1925 mit Platendienst und Wittenhof. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) [48](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [66](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) [69](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [77](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/)
 
-Zur Familienforschung 1910: Standesamt Mossin, evangelisches Kirchspiel Marienfelde, katholisches Kirchspiel Schlochau. [65](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Nicht verwechseln mit Mossin im Kreis Neustettin.
+Zur Familienforschung 1910: Standesamt Mossin, evangelisches Kirchspiel Marienfelde, katholisches Kirchspiel Schlochau. [69](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Nicht verwechseln mit Mossin im Kreis Neustettin.
 
 ## Źródła i opracowania
 
@@ -660,233 +712,263 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 33. [Königlich privilegirte Berlinische Zeitung (Vossische Zeitung), luty 1849](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=779) · DE  
    Lista wybranych do Drugiej Izby: „Freischulz Witte (Mossin)”, czyli wolny sołtys. — Odczyt ze skanu · XII 2026
 
-34. [Centralblatt für die gesammte Unterrichts-Verwaltung in Preußen, 1861](https://www.digitale-sammlungen.de/de/view/bsb10762452?page=582) · DE  
+34. [Königlich privilegirte Berlinische Zeitung (Vossische Zeitung), styczeń 1849](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=224) · DE  
+   „E. B. Witte, F. A. Gerich, Verlobte. Mossin und Beatenhoff (bei Pr. Friedland), d. 6. Jan. 1849”. — Odczyt ze skanu · XII 2026
+
+35. [Centralblatt für die gesammte Unterrichts-Verwaltung in Preußen, 1861](https://www.digitale-sammlungen.de/de/view/bsb10762452?page=582) · DE  
    Nauczyciel ewangelicki Dreisow z Mossin dostaje Powszechną Odznakę Honorową (Allgemeines Ehrenzeichen). — Odczyt ze skanu · XII 2026
 
-35. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) · DE  
+36. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) · DE  
    S. 138–139, nr 203. — Odczyt ze skanu · XII 2026
 
-36. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+37. [Königlich Preußischer Staats-Anzeiger, 1869](https://www.digitale-sammlungen.de/de/view/bsb10486511?page=803) · DE  
+   Kupiec Hirsch Friedländer pozywa Otto Schirmanna, dawniej w Mossin, o weksel z 28 IX 1868 na 600 talarów. — Odczyt ze skanu · XII 2026
+
+38. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    S. 484–485, nr 60 „Mossin”: 647 mieszkańców, 71 domów, wyznania, umiejętność czytania, urodzeni na miejscu. — Odczyt ze skanu · XII 2026
 
-37. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1870, nr 43](https://archive.org/details/pbc.gda.pl.Nr_43_75611) · DE  
+39. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1870, nr 43](https://archive.org/details/pbc.gda.pl.Nr_43_75611) · DE  
    Dokument z 18 X 1870 o wcieleniu ewangelików z Mossin i Steinborn do kościoła w Marienfelde. — Tekst rozpoznany maszynowo · XII 2026
 
-38. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+40. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
    Amtsbezirk nr 12 Mossin: Mossin, Steinborn, Marienfelde (majątek i wieś); naczelnik Witte, zastępca Julius Mathews, obaj z Mossin. — Odczyt ze skanu · XII 2026
 
-39. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1876](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=345) · DE  
+41. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1876](https://www.digitale-sammlungen.de/de/view/bsb11332106?page=345) · DE  
    Obwieszczenie z 18 VI 1876: urzędnikiem stanu cywilnego nauczyciel Neumann, zastępcą przełożony gminy Hoffmann. — Odczyt ze skanu · XII 2026
 
-40. [Spis studentów uniwersytetu w Tybindze, 1880](https://www.digitale-sammlungen.de/de/view/bsb11487456?page=294) · DE  
+42. [Spis studentów uniwersytetu w Tybindze, 1880](https://www.digitale-sammlungen.de/de/view/bsb11487456?page=294) · DE  
    Nr 613, prawo: Otto Witte z Mossin, mieszka u szewca Dannenmanna. — Odczyt ze skanu · XII 2026
 
-41. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018) · DE  
+43. [J. Loeffler, Zur Geschichte des Culmer Gymnasiums, 1887](https://www.digitale-sammlungen.de/de/view/bsb11490127?page=63) · DE  
+   S. 63, nr 689: Gustav Hoffmann z Mossin, ewangelik, matura na Wielkanoc 1879, medycyna. — Odczyt ze skanu · XII 2026
+
+44. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018) · DE  
    S. 958, nr 94: „Oeffentliche Ladung”, pozew Johanny Susanny Fedtke z Mossin przeciw Annie Rutz, która „nach Amerika ausgewandert sein soll”, 22 XI 1881. — Odczyt ze skanu · XII 2026
 
-42. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=481) · DE  
+45. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=481) · DE  
    Wezwani w maju 1881 r.: Johann Erdmann Rutz (ur. 27 V 1848) i Georg Ludwig Horst (ur. 5 IV 1848), obaj urodzeni w Mossin. — Odczyt ze skanu · XII 2026
 
-43. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1885](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1248) · DE  
+46. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1885](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1248) · DE  
    Lista poszukiwanych poborowych: Johann Wilhelm Kopischke (ur. 11 I 1862) i Albert Hermann Stöckmann (ur. 29 VI 1862), obaj z Mossin. — Odczyt ze skanu · XII 2026
 
-44. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1885](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1300) · DE  
+47. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1885](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1300) · DE  
    Owczarz Wilhelm Julius Krüger, ur. 6 VII 1859 w Mossin, oskarżony o wyjazd bez zezwolenia; rozprawa 2 XII 1885. — Odczyt ze skanu · XII 2026
 
-45. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+48. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
    S. 160–161, nr 56. — Odczyt ze skanu · XII 2026
 
-46. [Słownik geograficzny Królestwa Polskiego, t. 6, 1885](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707) · PL  
+49. [Słownik geograficzny Królestwa Polskiego, t. 6, 1885](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707) · PL  
    S. 703, hasło „Mosiny al. Moszyna”, podpis Kś. Fr., z wyciągiem z wizytacji biskupiej Trebnica. — Odczyt ze skanu · XII 2026
 
-47. [J. Heise, Die Bau- und Kunstdenkmäler der Kreise Marienwerder, Schwetz, Konitz, Schlochau, Tuchel, Flatow, 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) · DE  
+50. [J. Heise, Die Bau- und Kunstdenkmäler der Kreise Marienwerder, Schwetz, Konitz, Schlochau, Tuchel, Flatow, 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) · DE  
    S. 388, przypis 10: kościoły drewniane powiatu, „Mossin h. 1845”. — Odczyt ze skanu · XII 2026
 
-48. [Program gimnazjum w Chojnicach, 1886](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) · DE  
+51. [Program gimnazjum w Chojnicach, 1886](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41) · DE  
    Maturzysta Hieronymus Horst, ur. 9 XII 1863, Mossin, katolik, ojciec gospodarz (nie żył), kierunek: teologia. — Odczyt ze skanu · XII 2026
 
-49. [Program gimnazjum w Chojnicach, 1882](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=57) · DE  
+52. [Program gimnazjum w Chojnicach, 1882](https://www.digitale-sammlungen.de/de/view/bsb11489974?page=57) · DE  
    Kuria biskupia w Pelplinie daje stypendium dr. Kreteka uczniowi Hieronymusowi Horstowi. — Odczyt ze skanu · XII 2026
 
-50. [Amtliches Verzeichniss, uniwersytet w Greifswaldzie, semestr letni 1885](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=27) · DE  
+53. [Amtliches Verzeichniss, uniwersytet w Greifswaldzie, semestr letni 1885](https://www.digitale-sammlungen.de/de/view/bsb11617771?page=27) · DE  
    Student medycyny Hieronymus Horst z Mossin, zapisany w 1885 r. — Odczyt ze skanu · XII 2026
 
-51. [Börner, Reichs-Medicinal-Kalender für Deutschland, 1892](https://www.digitale-sammlungen.de/de/view/bsb11653552?page=241) · DE  
+54. [Börner, Reichs-Medicinal-Kalender für Deutschland, 1892](https://www.digitale-sammlungen.de/de/view/bsb11653552?page=241) · DE  
    Podgorz, Kr. Thorn: jedyny lekarz to Hieronymus Horst, uprawnienia z 1890 r. — Odczyt ze skanu · XII 2026
 
-52. [Thorner Presse, 1903, nr 56](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_056_164158) · DE  
+55. [Thorner Presse, 1903, nr 56](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_056_164158) · DE  
    Radny dr Horst o wodzie w Podgorz: „Die Wasserverhältnisse sind für Podgorz eine Kalamität”. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Verhandlungen des Westpreußischen Provinzial-Landtages 9, 1886](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126) · DE  
+56. [Verhandlungen des Westpreußischen Provinzial-Landtages 9, 1886](https://www.digitale-sammlungen.de/de/view/bsb11480788?page=126) · DE  
    Premia dla powiatu za 3519 m szosy z Mossin do dworca Buchholz, 5 marek za metr. — Odczyt ze skanu · XII 2026
 
-54. [Schematyzm szkolny Prus Zachodnich, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) · DE  
+57. [Schematyzm szkolny Prus Zachodnich, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) · DE  
    S. 84, nr 30: szkoła wspólna dla wyznań, dwie klasy, 145 uczniów; nauczyciele Ernst Neubauer i Julius Donner. — Odczyt ze skanu · XII 2026
 
-55. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+58. [Verhandlungen des Westpreußischen Provinzial-Landtages 11, 1888](https://www.digitale-sammlungen.de/de/view/bsb11480790?page=432) · DE  
+   Zakład prowincji w Człuchowie: gospodarz von Rekowski z Mossin płaci za syna Paula 45 marek 20 fenigów. — Odczyt ze skanu · XII 2026
+
+59. [K. Kaerger, Die Sachsengängerei, 1890](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
    S. 263, tabela XVI: Mossin, 674 mieszkańców, 20 wyjeżdżających na roboty, 2,9 procent. — Odczyt ze skanu · XII 2026
 
-56. [Programm des Fürstin-Hedwig-Gymnasiums zu Neustettin, 1891](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58) · DE  
+60. [Programm des Fürstin-Hedwig-Gymnasiums zu Neustettin, 1891](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58) · DE  
    Matura, Wielkanoc 1891: Gustav Fedtke, ur. 6 X 1869 w Mossin, Kr. Schlochau, syn właściciela dóbr, teologia. — Odczyt ze skanu · XII 2026
 
-57. [Uebersicht des Personal-Standes, uniwersytet w Erlangen, semestr letni 1892](https://www.digitale-sammlungen.de/de/view/bsb11567331?page=26) · DE  
+61. [Uebersicht des Personal-Standes, uniwersytet w Erlangen, semestr letni 1892](https://www.digitale-sammlungen.de/de/view/bsb11567331?page=26) · DE  
    Student teologii Gustav Fedtke z Mossin, zapisany 30 IV 1892, Friedrichstr. 32. — Odczyt ze skanu · XII 2026
 
-58. [Der Gesellige, 3 VIII 1892, nr 179](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1/mode/1up) · DE  
+62. [Der Gesellige, 3 VIII 1892, nr 179](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1/mode/1up) · DE  
    Syn gospodarza H. zapalił ognisko na torfowisku w Mossin; obok wiadomość o pryszczycy we wsi. — Odczyt ze skanu · XII 2026
 
-59. [Pädagogisches Jahrbuch, sprawozdanie za 1892, wyd. 1893](https://www.digitale-sammlungen.de/de/view/bsb11900543?page=88) · DE  
+63. [Pädagogisches Jahrbuch, sprawozdanie za 1892, wyd. 1893](https://www.digitale-sammlungen.de/de/view/bsb11900543?page=88) · DE  
    Dziesięć tez o nauce ortografii, przyjętych przez towarzystwo nauczycieli w Grunau; sprawozdawca: Neubauer z Mossin. — Odczyt ze skanu · XII 2026
 
-60. [Der Gesellige, 16 III 1895, nr 64](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_064_257294/page/n5/mode/1up) · DE  
+64. [Der Gesellige, 16 III 1895, nr 64](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_064_257294/page/n5/mode/1up) · DE  
    Śmierć dziewiętnastoletniej córki gospodarza v. Rekowskiego z Mossin w Bydgoszczy. — Odczyt ze skanu · XII 2026
 
-61. [Der Gesellige, 21 VIII 1896, nr 196](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up) · DE  
+65. [Der Gesellige, 21 VIII 1896, nr 196](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up) · DE  
    Ogłoszenie nr 7841: W. Witte szuka wychowawczyni do dwojga osieroconych dzieci. — Odczyt ze skanu · XII 2026
 
-62. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+66. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
    S. 158–159, nr 56. — Odczyt ze skanu · XII 2026
 
-63. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) · DE  
+67. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) · DE  
    Statut spółki „zur Entwässerung der Wiesen am Christfelder Mühlenfließ zu Mossin”: Mossin, Damnitz, Clausfelde, Steinborn i Christfelde. — Odczyt ze skanu · XII 2026
 
-64. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+68. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
    S. 112–113, nr 57. — Odczyt ze skanu · XII 2026
 
-65. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+69. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
    S. 54–55, nr 57. — Odczyt ze skanu · XII 2026
 
-66. [Die Presse (Toruń), 17 X 1911, nr 244](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) · DE  
+70. [Die Presse (Toruń), 17 X 1911, nr 244](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) · DE  
    Schewe z Falkenwalde (Sokole) sprzedaje gospodarstwo Hoffmannowi z Mossin za 160 000 marek; trzy lata wcześniej kupił je za 90 000. — Odczyt ze skanu · XII 2026
 
-67. [Der Gesellige, 20 VII 1899, nr 168](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up) · DE  
+71. [Der Gesellige, 20 VII 1899, nr 168](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up) · DE  
    Grad „wielkości gołębich jaj” powalił dojrzewające zboże w Platendienst, Mossin i Buchholz. — Odczyt ze skanu · XII 2026
 
-68. [Der Gesellige, 14 XII 1899, nr 293](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up) · DE  
+72. [Der Gesellige, 14 XII 1899, nr 293](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up) · DE  
    Narada w Damnitz o osuszeniu łąk: młyn w Christfelde ma zniknąć za 7000 marek odszkodowania. — Odczyt ze skanu · XII 2026
 
-69. [Thorner Presse, grudzień 1902, nr 298](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up) · DE  
+73. [Thorner Presse, grudzień 1902, nr 298](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up) · DE  
    Witte sprzedaje majątek w Mossin Gensarowi za 234 100 marek. — Odczyt ze skanu · XII 2026
 
-70. [Westpreussisches Güter-Adressbuch, 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) · DE  
+74. [Westpreussisches Güter-Adressbuch, 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) · DE  
    S. 144–145: majątek w gminie Mossin, 333 ha, 20 koni, 48 sztuk bydła, 500 owiec, Wilhelm Witte. — Odczyt ze skanu · XII 2026
 
-71. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) · DE  
+75. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) · DE  
    S. 25, centrala „Buchholz, Kreis Schlochau”: ośmiu abonentów z Mossin i wybudowań oraz zarząd majątku Wittenhof. — Odczyt ze skanu · XII 2026
 
-72. [Statystyka szkół powszechnych w Prusach, stan z 1927 r.](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) · DE  
+76. [Statystyka szkół powszechnych w Prusach, stan z 1927 r.](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) · DE  
    S. 75, poz. 264: szkoła wspólna (simultan) w Mossin, 3 klasy, 120 dzieci. — Odczyt ze skanu · XII 2026
 
-73. [Gemeinde Mossin im ehemaligen Kreis Schlochau (za Gemeindelexikon, 1930)](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) · DE  
+77. [Gemeinde Mossin im ehemaligen Kreis Schlochau (za Gemeindelexikon, 1930)](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) · DE  
    Spis z 1925 r.: 799 mieszkańców, 92 domy; miejsca zamieszkania Mossin, Platendienst i Wittenhof. — Opracowanie wtórne · odczyt XII 2026
 
-74. [Topographische Karte 1∶25 000, arkusz 2470 Grunau, wyd. 1936](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) · MAPA  
+78. [Topographische Karte 1∶25 000, arkusz 2470 Grunau, wyd. 1936](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) · MAPA  
    Wieś, mleczarnia („Molk.”) na wschodnim skraju, „Gut Wittenhof” na południu. — Odczyt ze skanu · XII 2026
 
-75. [Pommersches Güter-Adressbuch, 1939](https://archive.org/details/PommerschesAdressbuecher) · DE  
+79. [Pommersches Güter-Adressbuch, 1939](https://archive.org/details/PommerschesAdressbuecher) · DE  
    Spis spółdzielni powiatu: kasa pożyczkowa, mleczarnia i spółka zbytu mleka w Mossin. — Tekst rozpoznany maszynowo · XII 2026
 
-76. [H. Lindenblatt, Pommern 1945](https://archive.org/details/pommern1945eines0000lind) · DE  
+80. [H. Lindenblatt, Pommern 1945](https://archive.org/details/pommern1945eines0000lind) · DE  
    Podtytuł rozdziału: „Entschlossener Widerstand bei Steinborn/Mossin — vergeblich”. Dostępny tylko fragment w wyszukiwarce. — Tekst rozpoznany maszynowo · XII 2026
 
-77. [Głos Słupski, luty 1970, nr 55 (5448)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+81. [Głos Słupski, luty 1970, nr 55 (5448)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Lista miejscowości zajętych przez Armię Radziecką: Mosiny, 24 lutego 1945 r., 19 Armia. — Tekst rozpoznany maszynowo · XII 2026
 
-78. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+82. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 238, tabela 1, stan we wrześniu 1947: Mosiny, 54 rodziny polskie i jedna ukraińska. — Odczyt ze skanu · XII 2026
 
-79. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 27 XI 1954, nr 17](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
+83. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 27 XI 1954, nr 17](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) · PL  
    S. 97, § 3 nr 13: gromada Mosiny z dawnych gromad Mosiny, Bukowo i Dębnica (gmina Wierzchowo) oraz Myśligoszcz (gmina Strzeczona). — Odczyt ze skanu · XII 2026
 
-80. [Głos Słupski, wiosna 1967, nr 77 (4495)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387) · PL  
+84. [Głos Słupski, wiosna 1967, nr 77 (4495)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387) · PL  
    „W zagrodzie sołtysa”: Bronisław Klajber, 13 ha, poletka doświadczalne, zdjęcie. — Tekst rozpoznany maszynowo · XII 2026
 
-81. [Głos Słupski, X 1969, nr 283 (5326)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70098) · PL  
+85. [Głos Słupski, VII 1967, nr 179 (4597)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693) · PL  
+   Zespół rolny gromady Mosiny; mówi przewodniczący GRN Bolesław Galek. — Tekst rozpoznany maszynowo · XII 2026
+
+86. [Głos Słupski, X 1969, nr 283 (5326)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70098) · PL  
    Henryk Livor-Piotrowski spotyka się z mieszkańcami Mosin. — Tekst rozpoznany maszynowo · XII 2026
 
-82. [Głos Słupski, 2 VI 1971, nr 153 (5909)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70991) · PL  
+87. [Głos Słupski, 2 VI 1971, nr 153 (5909)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70991) · PL  
    Porada prawna dla robotnicy sezonowej z Mosin. — Tekst rozpoznany maszynowo · XII 2026
 
-83. [Słupskie Studia Historyczne 2, 1993](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
+88. [Słupskie Studia Historyczne 2, 1993](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
    Gromady powiatu człuchowskiego 1954–1972: gromadę Mosiny zniesiono uchwałą z 29 IX 1971; uchwała z 9 XII 1972: sołectwo Mosiny w gminie Chrząstowo z siedzibą w Człuchowie. — Odczyt ze skanu · XII 2026
 
-84. [Głos Koszaliński, 3 IX 1973, nr 246 (6733)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73075) · PL  
+89. [Głos Koszaliński, 3 IX 1973, nr 246 (6733)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73075) · PL  
    Krzyż Kawalerski Orderu Odrodzenia Polski dla Bronisława Klejbora, rolnika z Mosin. — Tekst rozpoznany maszynowo · XII 2026
 
-85. [Głos Pomorza, luty/marzec 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) · PL  
+90. [Głos Pomorza, luty/marzec 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) · PL  
    List mieszkańców: poranne autobusy nie stają w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
 
-86. [Głos Pomorza, III 1985, nr 69 (10195)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) · PL  
+91. [Głos Pomorza, III 1985, nr 69 (10195)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) · PL  
    „Szybka reakcja człuchowskiego PKS”. — Tekst rozpoznany maszynowo · XII 2026
 
-87. [Dziennik Bałtycki, dodatek człuchowski, 24 XI 2000, nr 47 (108)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) · PL  
+92. [Dziennik Bałtycki, dodatek człuchowski, 24 XI 2000, nr 47 (108)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) · PL  
    „Nasze sołectwa — Mosiny. Na wsi ciężko żyć” i „Z dziejów Mosin” (za „Dziejami ziemi człuchowskiej”). — Tekst rozpoznany maszynowo · XII 2026
 
-88. [Dziennik Bałtycki, dodatek człuchowski, 17 VIII 2001, nr 33 (146)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605) · PL  
+93. [Dziennik Bałtycki, dodatek człuchowski, 17 VIII 2001, nr 33 (146)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605) · PL  
    „Rozpacz nie gasi ognia”: pożar chlewni w czasie niedzielnej mszy. — Tekst rozpoznany maszynowo · XII 2026
 
-89. [Dziennik Bałtycki, dodatek człuchowski, 17 V 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383) · PL  
+94. [Dziennik Bałtycki, dodatek człuchowski, 17 V 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383) · PL  
    Omówienie książki Mariana Frydy o Bukowie i Mosinach 1352–2002. Samej książki nie widziano. — Tekst rozpoznany maszynowo · XII 2026
 
-90. [Dziennik Bałtycki, dodatek człuchowski, 31 V 2002, nr 22 (187)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) · PL  
+95. [Dziennik Bałtycki, dodatek człuchowski, 31 V 2002, nr 22 (187)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) · PL  
    „Świętowali do białego rana”: 650-lecie wsi. — Tekst rozpoznany maszynowo · XII 2026
 
-91. [Dziennik Bałtycki, dodatek człuchowski, 29 XI 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439) · PL  
+96. [Dziennik Bałtycki, dodatek człuchowski, 29 XI 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439) · PL  
    Dach przystanku zarwany pod plakatami wyborczymi. — Tekst rozpoznany maszynowo · XII 2026
 
-92. [Dziennik Bałtycki, dodatek człuchowski, 14 II 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) · PL  
+97. [Dziennik Bałtycki, dodatek człuchowski, 14 II 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) · PL  
    „Kulig na trzy ciągniki”. — Tekst rozpoznany maszynowo · XII 2026
 
-93. [Dziennik Bałtycki, dodatek człuchowski, 22 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) · PL  
+98. [Dziennik Bałtycki, dodatek człuchowski, 22 VI 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) · PL  
    55-lecie Ochotniczej Straży Pożarnej w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
 
-94. [Dziennik Bałtycki, dodatek człuchowski, 12 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) · PL  
+99. [Dziennik Bałtycki, dodatek człuchowski, 12 X 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265) · PL  
    Święto pieczonego ziemniaka w Mosinach i „Sołtysówka”. — Tekst rozpoznany maszynowo · XII 2026
 
-95. [Dziennik Człuchowski, 5 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) · PL  
+100. [Dziennik Człuchowski, 5 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) · PL  
    „Nasze parafie”: Dębnica, z historią kościoła w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
 
-96. [Dziennik Człuchowski, 3 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) · PL  
+101. [Dziennik Człuchowski, 3 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) · PL  
    „Sołectwo pod lupą”: Mosiny są coraz ładniejsze. — Tekst rozpoznany maszynowo · XII 2026
 
-97. [Rys historyczny: Mosiny, dawna strona Urzędu Gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) · PL  
+102. [Rys historyczny: Mosiny, dawna strona Urzędu Gminy Człuchów](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) · PL  
    Tekst, z którego korzystały gazety: przywilej, lustracje, pożar 1840, jeńcy i robotnicy, wodociąg. — Opracowanie wtórne · odczyt XII 2026
 
-98. [Atlas „Po ewangelicku”: Mosiny, cmentarz przykościelny](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) · PL  
+103. [Atlas „Po ewangelicku”: Mosiny, cmentarz przykościelny](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) · PL  
    Dzieje parafii, właściciele majątku, karta cmentarza z 1990 r. — Opracowanie wtórne · odczyt XII 2026
 
-99. [Atlas „Po ewangelicku”: Mosiny, drugi cmentarz](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-2.html) · PL  
+104. [Atlas „Po ewangelicku”: Mosiny, drugi cmentarz](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-2.html) · PL  
    Cmentarz z połowy XIX w., 0,63 ha, stan z 1992 r. — Opracowanie wtórne · odczyt XII 2026
 
-100. [Atlas „Po ewangelicku”: Mosiny, trzeci cmentarz](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-3.html) · PL  
+105. [Atlas „Po ewangelicku”: Mosiny, trzeci cmentarz](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-3.html) · PL  
    Cmentarz z pierwszej połowy XX w., nagrobek rodziny J. Lambrechta. — Opracowanie wtórne · odczyt XII 2026
 
-101. [Mosiny, City Population (dane Głównego Urzędu Statystycznego)](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) · PL  
+106. [Mosiny, City Population (dane Głównego Urzędu Statystycznego)](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) · PL  
    413 mieszkańców w spisie z 31 III 2011 r. i 349 w spisie z 31 III 2021 r. (170 mężczyzn, 179 kobiet). — Sprawdzono ze źródłem · XII 2026
 
-102. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
+107. [Ch. Chudałow, U kromki kontinienta, Moskwa 1974](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) · RU  
    S. 219. Relacja dowódcy 10. Gwardyjskiej Dywizji Strzeleckiej: wsie zajęte 24 lutego 1945 roku. — Sprawdzono ze źródłem · XII 2026
 
-103. [Meßtischblatt 1∶25 000, arkusz 2369 Christfelde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) · MAPA  
+108. [Meßtischblatt 1∶25 000, arkusz 2369 Christfelde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) · MAPA  
    Struga Haakenfließ, zagroda Christfelder Mühle i lasy na północny zachód od Mosin. — Odczyt ze skanu · XII 2026
 
-104. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
+109. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
    Mieszkańcy gminy Mossin: 1925: 718, 1933: 696, 1939: 626. — Sprawdzono ze źródłem · XII 2026
 
-105. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Mosiny) · PL  
+110. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Mosiny) · PL  
    Mieszkańcy w spisach powszechnych: 406 w 2002 roku i 349 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-106. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+111. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-107. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+112. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
    Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
 
-108. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+113. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
-109. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
+114. [Lista zaginionych Niemieckiego Czerwonego Krzyża, tom VC, spis nazwisk](https://archive.org/details/vc-vermiss/page/n4) · DE  
    Volkssturm powiatu Schlochau: Franz Scherff, pracownik poczty, ur. 17 V 1891, Mossin; Schlochau, I 1945. — Odczyt ze skanu · XII 2026
+
+115. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1838](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n57) · DE  
+   S. 56: spis uczniów gimnazjum z 3 sierpnia 1838. — Odczyt ze skanu · XII 2026
+
+116. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n58) · DE  
+   S. 57: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+117. [Der Gesellige, Zweites Blatt, 27 VII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n4) · DE  
+   Wypadek z kosą i nagła śmierć gospodarza Heinricha Fedtkego w Mossin. — Odczyt ze skanu · XII 2026
+
+118. [Märkische Bienenzeitung 17, 1927](https://archive.org/details/mab-17/page/n187) · DE  
+   S. 78, 151 i 319: zebrania pszczelarzy w Mossin 20 marca, 19 czerwca i 11 grudnia, u Klebowa i Mühlenbecka. — Odczyt ze skanu · XII 2026
+
+119. [Der Gesellige, Zweites Blatt, 27 VII 1898, nr 173](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n4) · DE  
+   Zebranie powiatowego związku rolników: Witte z Mossin prosi o cięższe ogiery. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
