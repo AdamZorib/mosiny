@@ -250,6 +250,8 @@ Gazeta poświęciła temu dwa zdania. Co stało się z parobkiem, nie napisała
 
 W lipcu 1898 roku gazeta opisała zebranie rolników z powiatu. Mówiono o ogierach, które rozstawiano po wsiach. Witte z Mosin i Fink z Rittersbergu chcieli cięższych, z Prus Wschodnich. Przewodniczący obiecał, że się o to postara. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n4)
 
+W sierpniu tego samego roku Neitzke z Mosin szukał gospodyni, starszej i doświadczonej. W oborze stało 25 do 30 krów, a mleko rozdzielała wirówka. Pensję chciał uzgodnić. Możliwy był też udział w pieniądzach za masło. Najchętniej przyjąłby kobietę, która zna się na mleczarstwie. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_192_259250/page/n11)
+
 ### Kolej na papierze
 
 Jesienią 1898 roku planowano małą kolej z Człuchowa przez Dębnicę i Mosiny aż do Jastrowia. [120](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Na mapie z 1935 roku jej nie ma. [108](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
@@ -435,6 +437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1897** — Polenski sprzedaje gospodę. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_014_263984/page/n6)
 
 **VII 1897** — Gospodarz Fedtke umiera na widok rany. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n4)
+
+**VIII 1898** — Neitzke szuka gospodyni do obory z wirówką. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_192_259250/page/n11)
 
 **VII 1899** — Grad jak gołębie jaja. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
@@ -1059,6 +1063,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Program progimnazjum w Debrznie, 1899](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523/page/n15) · DE  
    S. 16: Ernst Mathews, ur. 13 grudnia 1882 roku, syn nieżyjącego właściciela dóbr z wybudowania w Mossin, powiat Schlochau — Odczyt ze skanu · XII 2026
+
+132. [„Der Gesellige”, Grudziądz, nr 192, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_192_259250/page/n11) · DE  
+   Ogłoszenie: Neitzke z Mosin szuka gospodyni — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
