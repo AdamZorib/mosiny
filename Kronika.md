@@ -8,7 +8,7 @@ Mosiny leżą między [Człuchowem](https://adamzorib.github.io/czluchow/) a De
 
 ### Srebro w ziemi
 
-Pod koniec XI wieku ktoś zakopał tu garnek pełen srebra. Numizmatycy myślą, że stało się to około 1080 roku. [6](https://mzp.muzeum.szczecin.pl/images/pdf/ns/arch/2022/14_MZP-nr-17-tom-1-Horoszko-435_456.pdf) Nie wiemy, kto to był ani dlaczego nie wrócił. Garnek przeleżał w polu prawie dziewięćset lat. Jak go znaleziono, opowiemy na końcu.
+Pod koniec XI wieku ktoś zakopał tu garnek pełen srebra. Numizmatycy myślą, że stało się to około 1080 roku. [6](https://mzp.muzeum.szczecin.pl/images/pdf/ns/arch/2022/14_MZP-nr-17-tom-1-Horoszko-435_456.pdf) Nie wiemy, kto to był ani dlaczego nie wrócił. Garnek przeleżał w polu prawie dziewięćset lat. Jak go znaleziono, opisuje rozdział Chłopiec i garnek.
 
 W ziemi było tu więcej śladów. W 1882 roku przyrodnik Hugo Conwentz odkopał w Mosinach i Myśligoszczy groby z kamiennych płyt. Pomagał mu doktor Petersdorff z Debrzna. [2](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=113) Dziesięć lat później gazeta napisała o emerytowanym nauczycielu Schultzem. Na polu gospodarza Fedtkego znalazł dziewięć wielkich kurhanów. Zabrakło mu czasu i rąk do pracy, więc odkopał jeden. Był pusty, ale kamienie leżały ułożone starannie. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85259099/page/n2/mode/1up) Czy ktoś zbadał resztę, nie wiemy.
 
@@ -52,6 +52,10 @@ I ten drugi dokument nie miał szczęścia. Około 1630 roku był już cały z
 
 ## 1454–1772 · Pięciu gospodarzy z trzydziestu
 
+### Do cudzego młyna
+
+Młyna we wsi nie było. W 1474 roku starosta Jerzy Damerau kazał Mosinom i pięciu innym wsiom mleć u Hansa Schofusa w Blumfelde. To najpewniej dzisiejsze Niwy. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Na Wielkanoc 1635 roku ugodzono się z dwoma młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom z Mosin i Słupi za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [18](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
 ### Kościół we wsi
 
 W 1564 roku ewangelicki kaznodzieja z Człuchowa miał pod opieką sześć wsi, między nimi Mossin. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) Sześć lat później spis podatkowy mówi krótko: „wieś, w której jest kościół”. Zapłaciły dwie karczmy, jeden rzemieślnik i gospodarze z siedemdziesięciu łanów. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up)
@@ -72,7 +76,7 @@ Matis Hofman pokazuje prawo z 1426 roku. Druk z 1935 roku. [17](https://polo
 
 ### Chleb i kiszka
 
-W kościele pod wezwaniem Wszystkich Świętych stał jeden ołtarz. W kasie leżało dwadzieścia [florenów](https://adamzorib.github.io/czarne/slownik.html#floren), a dłużnicy winni byli prawie sto. Kasy pilnowali Michał Otto i Andrzej Harmon. Na kolędę dawano księdzu bochenek chleba i kiszkę. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
+Najpewniej około 1653 roku w kościele pod wezwaniem Wszystkich Świętych stał jeden ołtarz. W kasie leżało dwadzieścia [florenów](https://adamzorib.github.io/czarne/slownik.html#floren), a dłużnicy winni byli prawie sto. Kasy pilnowali Michał Otto i Andrzej Harmon. Na kolędę dawano księdzu bochenek chleba i kiszkę. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
 
 ![„Bochenek chleba i kiszkę”](assets/slownik1885.webp)
 
@@ -96,13 +100,11 @@ Rachunek ze zbiorów: żyto, jęczmień, owies i dwanaście fur siana. [19](htt
 
 Późniejsze opracowania piszą, że wieś „praktycznie przestała istnieć”. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Spis z 1664 roku pokazuje co innego. Było pusto i biednie, ale wieś trwała. Miała nawet dwóch karczmarzy i kowala. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Młyna we wsi nie było. W 1474 roku starosta Jerzy Damerau kazał Mosinom i pięciu innym wsiom mleć u Hansa Schofusa w Blumfelde. To najpewniej dzisiejsze Niwy. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Na Wielkanoc 1635 roku ugodzono się więc z dwoma młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom z Mosin i Słupi za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [18](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
-
 ### Łąka za Rzeczenicą
 
 Folwark miał łąkę daleko na północy, pod [Rzeczenicą](https://adamzorib.github.io/rzeczenica/). W 1672 roku tamtejsi chłopi i ludzie z [Brzezia](https://adamzorib.github.io/brzezie/) musieli ją oczyścić i co rok wspólnie zbierać siano. [20](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Jeszcze w 1696 roku mówiono o łące koszonej dla folwarku w Mosinach. [21](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-W 1710 roku Karol Stanisław Radziwiłł dał Janowi Krystianowi Dunkierowi, młynarzowi z [Chrząstowa](https://adamzorib.github.io/chrzastowo/), cztery [morgi](https://adamzorib.github.io/czarne/slownik.html#morga) przy łąkach „wsi Steinborna y Moszyny”, czyli Słupi i Mosin. [22](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Warto zapamiętać ten młyn i te łąki. Prawie dwieście lat później jedno będzie musiało ustąpić drugiemu.
+W 1710 roku Karol Stanisław Radziwiłł dał Janowi Krystianowi Dunkierowi, młynarzowi z [Chrząstowa](https://adamzorib.github.io/chrzastowo/), cztery [morgi](https://adamzorib.github.io/czarne/slownik.html#morga) przy łąkach „wsi Steinborna y Moszyny”, czyli Słupi i Mosin. [22](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Co prawie dwieście lat później stało się z młynem i łąkami, opisuje rozdział Młyn za łąki.
 
 ## 1772–1871 · Rok ognia
 
@@ -120,7 +122,7 @@ W 1823 roku wydawca zbierał zapisy na druk średniowiecznej kroniki Prus. Na 
 
 Jedno gospodarstwo we wsi nazywano „Priesterbauer”, chłop księżowski. Miało cztery łany, akurat tyle, ile w 1352 roku dostał pleban. W 1824 roku należało zapewne do osieroconych dzieci Johanna i Kathariny Döhnów. Sąd szukał dzierżawcy. [27](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=119) [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Cztery lata później poszło na sprzedaż, żeby podzielić spadek. Wyceniono je na 1153 [talary](https://adamzorib.github.io/czarne/slownik.html#talar). [28](https://www.digitale-sammlungen.de/de/view/bsb10014900?page=346)
 
-### Rok ognia
+### Trzynaście domów i kościół
 
 W dzienniku urzędowym z 1841 roku jest lista ludzi, którym rok wcześniej spłonęły domy. Pod nazwą Mossin stoi trzynaście nazwisk. Johann Fädtke. Adam Fädtke. George Fädtke. Wdowa Christine Conitzer. Daniel Schlamm. Andreas Hammer. Na samym końcu: „gmina katolicka”, 700 talarów. [30](https://www.digitale-sammlungen.de/de/view/bsb10014913?page=165)
 
@@ -136,8 +138,6 @@ Lista podaje tylko rok. Nie wiemy, czy ogień przyszedł jednej nocy, czy kilka 
 
 Katolików było we wsi mniej niż ewangelików. Późniejsze opracowanie pisze o dwustu, ale to chyba za dużo, bo cała wieś liczyła wtedy niespełna czterysta osób. [102](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) [31](https://www.digitale-sammlungen.de/de/view/bsb11416182?page=505) Mimo to postawili nowy kościół, z drewnianych belek wypełnionych murem. Jedno źródło podaje 1845 rok, inne 1848. [50](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) [102](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) Poświęcił go ksiądz dziekan Kopal z Człuchowa. [102](http://archiwum.ugczluchow.pl/rys-historyczny-mosiny.html) Stoi do dziś. Patron jest ten sam co przed wiekami: Wszyscy Święci. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
-W 1861 roku nauczyciel Dreisow z Mosin dostał Powszechną Odznakę Honorową. [35](https://www.digitale-sammlungen.de/de/view/bsb10762452?page=582) Wilhelm Julius Dreisow, może jego syn, skończył w 1846 roku seminarium nauczycielskie w Malborku. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=472) Osiem lat wcześniej trzynastoletni Julius Dreisow z Mosin, najpewniej ten sam, chodził do gimnazjum w Chojnicach. [115](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n57)
-
 ### Poseł z Mosin
 
 W lutym 1849 roku w Berlinie zebrała się pruska Druga Izba. Był to jeden z pierwszych pruskich parlamentów. Na liście posłów stoi „Witte, Gutsbesitzer. Mossin”, właściciel majątku z Mosin. [32](https://www.digitale-sammlungen.de/de/view/bsb10517732?page=28) Berlińska gazeta nazwała go inaczej: „Freischulz”, wolny sołtys. [33](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=779) Trzymał więc zapewne to samo sołectwo, które kiedyś dostał Wilk.
@@ -152,11 +152,17 @@ Kilka tygodni przed otwarciem izby ktoś z Wittów się zaręczył. 6 stycznia 
 
 Ogłoszenie w berlińskiej gazecie z 11 stycznia 1849 roku. [34](https://www.digitale-sammlungen.de/de/view/bsb10505450?page=224)
 
-Książka z 1868 roku podaje 614 mieszkańców i 67 domów. [36](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) W 1871 roku naliczono 647 osób. Spośród starszych niż dziesięć lat 417 umiało czytać i pisać, a 41 nie. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Rok wcześniej ewangelików z Mosin przyłączono do kościoła w Myśligoszczy. [39](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
+### Nauczyciel Dreisow
+
+W 1861 roku nauczyciel Dreisow z Mosin dostał Powszechną Odznakę Honorową. [35](https://www.digitale-sammlungen.de/de/view/bsb10762452?page=582) Wilhelm Julius Dreisow, może jego syn, skończył w 1846 roku seminarium nauczycielskie w Malborku. [25](https://www.digitale-sammlungen.de/de/view/bsb10014918?page=472) Osiem lat wcześniej trzynastoletni Julius Dreisow z Mosin, najpewniej ten sam, chodził do gimnazjum w Chojnicach. [115](https://archive.org/details/kpbc.umk.pl.534_konitz_programmwomit_1838_001_211290/page/n57)
 
 ### Weksel bez dłużnika
 
 Otto Schirmann mieszkał kiedyś w Mosinach. Przyjął weksel, czyli pisemną obietnicę zapłaty, na 600 talarów. Wystawiono go w Człuchowie we wrześniu 1868 roku. Termin minął 4 stycznia, a berliński kupiec Hirsch Friedländer poszedł do sądu. Sąd nie wiedział, gdzie jest Schirmann. Wezwał go więc przez gazetę na 27 sierpnia 1869 roku, na dziesiątą rano, do pokoju numer 67 w Berlinie. [37](https://www.digitale-sammlungen.de/de/view/bsb10486511?page=803) Czy przyszedł, nie wiemy.
+
+### Wieś w 1871 roku
+
+Książka z 1868 roku podaje 614 mieszkańców i 67 domów. [36](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) W 1871 roku naliczono 647 osób. Spośród starszych niż dziesięć lat 417 umiało czytać i pisać, a 41 nie. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Rok wcześniej ewangelików z Mosin przyłączono do kościoła w Myśligoszczy. [39](https://archive.org/details/pbc.gda.pl.Nr_43_75611)
 
 ## 1871–1900 · Ci, co wyjechali, i ci, co zostali
 
@@ -178,9 +184,7 @@ Po polsku: nigdy więcej. List sołtysa Wittego do landrata, wydrukowany w Kró
 
 Landrat posłał ten list Waterstradtowi. Dodał od siebie, że wynik w Mosinach „przynosi powiatowi mało chwały”. Oba listy trafiły do gazety w Królewcu. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LK237J3A45ZR5P5SKNIZ5UYZVV37MCCK?issuepage=3) Komitet, który popierał Wilckensa, poskarżył się ministrowi. W kwietniu minister odpisał. Nie uznał listu landrata za próbę wpływania na wybory. Napisał jednak, że „nie może” go „pochwalić”, bo mógł urazić Wilckensa i jego wyborców. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J3O24YOHYWNNHVI4EW4BVGWKV54CEZR5?issuepage=7) Minister też nazywał się Eulenburg.
 
-W styczniu 1889 roku Witte z Mosin stanął na czele małego związku rolników z Mosin, [Bukowa](https://adamzorib.github.io/bukowo/) i [Słupi](https://adamzorib.github.io/slupia/#zander). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [166](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Czy to ten sam Witte, nie wiemy.
-
-### Pokój numer dziewięć
+### Wezwanie dla Anny Rutz
 
 W 1881 roku Johanna Susanna Fedtke z Mosin pozwała Annę Rutz o sto marek. Anna miała we wsi gospodarstwo, zapisane w księdze wieczystej na karcie 40. Tylko że Anny nie było. „Podobno wyjechała do Ameryki”, napisał sąd. Wezwał ją przez gazetę na 28 lutego następnego roku, na dziesiątą rano, do pokoju numer dziewięć w Człuchowie. [44](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018) Czy ktoś w Ameryce to przeczytał, nie wiemy.
 
@@ -188,7 +192,9 @@ W 1881 roku Johanna Susanna Fedtke z Mosin pozwała Annę Rutz o sto marek. 
 
 Wezwanie sądu dla Anny Rutz w dzienniku urzędowym. [44](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018)
 
-W tych latach sądy szukały jeszcze kilku mężczyzn urodzonych w Mosinach. Zwykle chodziło o wyjazd bez pozwolenia. Jeden z nich, Wilhelm Krüger, był owczarzem. [47](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1300) [46](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1248) [45](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=481)
+### Kto wyjeżdżał
+
+W latach 1881–1885 sądy szukały kilku mężczyzn urodzonych w Mosinach. Zwykle chodziło o wyjazd bez pozwolenia. Jeden z nich, Wilhelm Krüger, był owczarzem. [47](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1300) [46](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=1248) [45](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=481)
 
 Do pracy w Saksonii wyjeżdżało stąd niewielu. Badacz Karl Kaerger podał w książce z 1890 roku 20 osób na 674, niecałe trzy na sto. W [Łękini](https://adamzorib.github.io/lekinia/), na początku jego listy, było to siedemnaście na sto. Ziemia w Mosinach dawała kilka razy większy dochód niż tam. Z sąsiedniego Bukowa, Słupi i Chrząstowa wyjeżdżało jednak jeszcze mniej osób. [59](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
@@ -198,11 +204,17 @@ Hieronymus Horst urodził się w Mosinach w 1863 roku. Był synem gospodarza,
 
 Potem jedynym lekarzem w Podgorzu pod Toruniem był Hieronymus Horst, najpewniej ten sam. [54](https://www.digitale-sammlungen.de/de/view/bsb11653552?page=241) W 1903 roku radny doktor Horst skarżył się tam na złą wodę. [55](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_056_164158)
 
-Daleko zajechali też inni. Gustav Hoffmann, urodzony w Mosinach, zdał w 1879 roku maturę w Chełmnie i chciał studiować medycynę. [43](https://www.digitale-sammlungen.de/de/view/bsb11490127?page=63) Otto Witte z Mosin studiował w 1880 roku prawo w Tybindze i mieszkał u szewca Dannenmanna. [42](https://www.digitale-sammlungen.de/de/view/bsb11487456?page=294) Gustav Fedtke, urodzony we wsi w 1869 roku, chodził do szkoły w Debrznie i w Szczecinku. [60](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58) Potem studiował teologię aż w Erlangen. [61](https://www.digitale-sammlungen.de/de/view/bsb11567331?page=26) W 1901 roku został drugim pastorem w Insterburgu, dzisiejszym Czerniachowsku. Sześć lat później dalej tam pracował. [116](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n58) Ernst Mathews urodził się w 1882 roku na wybudowaniu, czyli w zagrodzie poza wsią. Chodził do szkoły w Debrznie. W 1899 roku jego ojciec, właściciel majątku, już nie żył. [131](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523/page/n15) W styczniu 1907 roku gazeta podała, że Ernst Mathews z Mosin zaczyna praktykę w sądzie w Debrznie. [130](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599062/page/n1) To najpewniej ten sam człowiek.
+### Uczniowie i studenci z Mosin
+
+Gustav Hoffmann, urodzony w Mosinach, zdał w 1879 roku maturę w Chełmnie i chciał studiować medycynę. [43](https://www.digitale-sammlungen.de/de/view/bsb11490127?page=63) Otto Witte z Mosin studiował w 1880 roku prawo w Tybindze i mieszkał u szewca Dannenmanna. [42](https://www.digitale-sammlungen.de/de/view/bsb11487456?page=294) Gustav Fedtke, urodzony we wsi w 1869 roku, chodził do szkoły w Debrznie i w Szczecinku. [60](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58) Potem studiował teologię aż w Erlangen. [61](https://www.digitale-sammlungen.de/de/view/bsb11567331?page=26) W 1901 roku został drugim pastorem w Insterburgu, dzisiejszym Czerniachowsku. Sześć lat później dalej tam pracował. [116](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n58) Ernst Mathews urodził się w 1882 roku na wybudowaniu, czyli w zagrodzie poza wsią. Chodził do szkoły w Debrznie. W 1899 roku jego ojciec, właściciel majątku, już nie żył. [131](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523/page/n15) W styczniu 1907 roku gazeta podała, że Ernst Mathews z Mosin zaczyna praktykę w sądzie w Debrznie. [130](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599062/page/n1) To najpewniej ten sam człowiek.
 
 ### Szkoła Paula
 
 W Człuchowie działała szkoła dla dzieci głuchych, prowadzona przez prowincję. W jej budżecie na rok 1888/89 jest osobny wiersz dla Mosin. Gospodarz von Rekowski płacił za syna Paula 45 marek i 20 fenigów. [58](https://www.digitale-sammlungen.de/de/view/bsb11480790?page=432) Ile Paul miał lat i kim został, nie wiemy.
+
+### Rolnicy kupują razem
+
+W styczniu 1889 roku Witte z Mosin stanął na czele małego związku rolników z Mosin, [Bukowa](https://adamzorib.github.io/bukowo/) i [Słupi](https://adamzorib.github.io/slupia/#zander). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [166](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Czy to ten sam Witte, który w 1877 roku pisał do landrata, nie wiemy.
 
 ### Zimmermann w sądzie
 
@@ -218,11 +230,13 @@ Trzy lata później, 26 czerwca 1894 roku, w seminarium w Debrznie, czyli szk
 
 Zjazd około 150 nauczycieli w Debrznie i wykład Neubauera z Mosin. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_148_246921/page/n5)
 
-### Ognisko
+### Ognisko na torfowisku
 
 Lipiec 1892 roku był suchy. Syn jednego z gospodarzy rozpalił ognisko na torfowisku ojca. „Wkrótce całe torfowisko stało w płomieniach”. Gaszenie niewiele dało. Gazeta pisała, że będzie się palić, aż wypali się do końca. [62](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1/mode/1up)
 
-Tego samego lata chorowało tu bydło. Była to pryszczyca, bardzo zaraźliwa choroba krów, owiec i świń. Pod koniec lipca zaraza doszła do obory gospodarza Mühlenbecka. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_175_245927/page/n1) We wrześniu gazeta dalej wymieniała Mosiny wśród wsi, w których jest najgorzej. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1)
+### Pryszczyca w oborach
+
+Latem 1892 roku chorowało tu bydło. Była to pryszczyca, bardzo zaraźliwa choroba krów, owiec i świń. Pod koniec lipca zaraza doszła do obory gospodarza Mühlenbecka. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_175_245927/page/n1) We wrześniu gazeta dalej wymieniała Mosiny wśród wsi, w których jest najgorzej. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1)
 
 ### Mała rana
 
@@ -256,7 +270,7 @@ W styczniu 1897 roku Polenski z Mosin sprzedawał gospodę. Stała przy dwóc
 
 Po polsku: przy dwóch szosach. Ogłoszenie Polenskiego. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_014_263984/page/n6)
 
-### Kosa
+### Wypadek z kosą
 
 W lipcu 1897 roku parobek gospodarza Heinricha Fedtkego z Mosin skaleczył się kosą. Prawie odciął sobie dłoń. Fedtke zobaczył ranę i tak się przeraził, że dostał udaru. Umarł na miejscu. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n4)
 
@@ -270,7 +284,9 @@ Gazeta poświęciła temu dwa zdania. Co stało się z parobkiem, nie napisała
 
 W lipcu 1898 roku gazeta opisała zebranie rolników z powiatu. Mówiono o ogierach, które rozstawiano po wsiach. Witte z Mosin i Fink z Rittersbergu chcieli cięższych, z Prus Wschodnich. Przewodniczący obiecał, że się o to postara. [119](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231/page/n4)
 
-W sierpniu tego samego roku Neitzke z Mosin szukał gospodyni, starszej i doświadczonej. W oborze stało 25 do 30 krów, a mleko rozdzielała wirówka. Pensję chciał uzgodnić. Możliwy był też udział w pieniądzach za masło. Najchętniej przyjąłby kobietę, która zna się na mleczarstwie. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_192_259250/page/n11)
+### Neitzke szuka gospodyni
+
+W sierpniu 1898 roku Neitzke z Mosin szukał gospodyni, starszej i doświadczonej. W oborze stało 25 do 30 krów, a mleko rozdzielała wirówka. Pensję chciał uzgodnić. Możliwy był też udział w pieniądzach za masło. Najchętniej przyjąłby kobietę, która zna się na mleczarstwie. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_192_259250/page/n11)
 
 ### Kolej na papierze
 
@@ -292,7 +308,7 @@ W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem spadł grad wielki jak go
 
 Wilhelm Witte miał 333 hektary, dwadzieścia koni i pięćset owiec. [74](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) W 1902 roku sprzedał wszystko niejakiemu Gensarowi za 234 100 marek. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up) Cztery lata później Gensar oddał majątek dalej, za 350 tysięcy. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) Na mapie zostało nazwisko dawnego dziedzica: Wittenhof. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
-Ceny ziemi rosły w całej okolicy. W 1911 roku Hoffmann z Mosin kupił gospodarstwo w [Sokolu](https://adamzorib.github.io/sokole/) za 160 tysięcy marek. Trzy lata wcześniej kosztowało 90 tysięcy. [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) Czy był z rodu dawnych sołtysów, nikt nie sprawdził.
+Ceny ziemi rosły w całej okolicy. W 1911 roku Hoffmann z Mosin kupił gospodarstwo w [Sokolu](https://adamzorib.github.io/sokole/) za 160 tysięcy marek. Trzy lata wcześniej kosztowało 90 tysięcy. [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) Czy był z rodu dawnych sołtysów, nie wiemy.
 
 ### Kto miał telefon
 
@@ -304,7 +320,7 @@ Centrala w Buchholz, dziś Bukowo. [75](https://archive.org/details/dlibra.bibl
 
 ### Kłótnia robotników
 
-W czerwcu 1914 roku Marquardt, właściciel majątku w Mosinach, ulepszał swoją ziemię. Taką pracę nazywa się melioracją. Zatrudnił także robotników z Galicji, czyli z ziem dawnej Polski pod władzą Austrii. W piątek 26 czerwca dwóch z nich się pokłóciło. Jeden śmiertelnie ugodził drugiego. Sprawcę zatrzymano. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_153_168702/page/n1) Nazwisk robotników gazeta nie podała. Nie wiemy też, który majątek w Mosinach miał Marquardt. W 1921 roku z zarządu tutejszej kasy odszedł Marquardt, właściciel majątku z młynem. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) To może być ten sam człowiek.
+W czerwcu 1914 roku Marquardt, właściciel majątku w Mosinach, ulepszał swoją ziemię. Taką pracę nazywa się melioracją. Zatrudnił także robotników z Galicji, czyli z ziem dawnej Polski pod władzą Austrii. W piątek 26 czerwca dwóch z nich się pokłóciło. Jeden śmiertelnie ugodził drugiego. Sprawcę zatrzymano. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_153_168702/page/n1) Nazwisk robotników gazeta nie podała. Nie wiemy też, który majątek w Mosinach miał Marquardt. Może to ten sam człowiek, który w 1921 roku odszedł z zarządu kasy. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28)
 
 ### Listy strat
 
@@ -318,11 +334,11 @@ Leo Dux był na listach trzy razy. W lutym i w lipcu 1915 roku był ranny. W
 
 W 1918 roku w Wittenhofie gospodarował już Lambrecht. W maju szukał zarządcy. Mogła to być także kobieta albo ktoś ranny na wojnie. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QRBJUXRLROX2GEZLPIPXQKXTZEAQKEFB?issuepage=4) Dwa lata później pani Lambrecht szukała do dzieci „wesołej, muzykalnej” wychowawczyni. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D4FYCEK5XAN2MF2ATNCGTZJ7LAPP3K4G?issuepage=4)
 
-Wiosną 1932 roku potrzebny był nauczyciel domowy dla ucznia gimnazjum. Ogłoszenie wydrukowano aż w Badenii, na drugim końcu Niemiec. Uprzedzało: „skromna zapłata”. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TV2HPI55G65ASHRKORJPAMOE3J6CAKZ?issuepage=9) Nagrobek Lambrechtów, najpewniej tej samej rodziny, stał w Mosinach jeszcze w 1990 roku. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html)
+Wiosną 1932 roku potrzebny był nauczyciel domowy dla ucznia gimnazjum. Ogłoszenie wydrukowano aż w Badenii, na drugim końcu Niemiec. Uprzedzało: „skromna zapłata”. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TV2HPI55G65ASHRKORJPAMOE3J6CAKZ?issuepage=9) Cały nagrobek Lambrechtów, najpewniej tej samej rodziny, stał w Mosinach jeszcze w 1990 roku. Był z białego granitu. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html)
 
 ### Kto rządził kasą
 
-Kasa oszczędnościowo-pożyczkowa w Mosinach służyła też sąsiadom. Statut podpisano 6 września 1902 roku. Na czele stanął Hans Neitzke z Mosin, a zastępcą był Wilhelm Mühlenbeck. W zarządzie od razu znaleźli się też dwaj właściciele majątków z Dębnicy, Otto Marquard i Oskar Körnke. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVIDE22ZR6UTCJ2LQJ3FE2OOKN37ESHU?issuepage=22) W kwietniu 1920 roku z zarządu odszedł Franz Purwin, właściciel ziemski z [Dębnicy](https://adamzorib.github.io/debnica/). Zastąpił go gospodarz Karl Radtke z Mosin. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHOFIFEPTJMGYW6LI2WSBPLD3OL6D2KT?issuepage=36) Rok później odszedł Marquardt, a jego miejsce zajął dziedzic A. Witte, najpewniej ten z [Płonicy](https://adamzorib.github.io/plonica/). [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28)
+Kasa oszczędnościowo-pożyczkowa w Mosinach służyła też sąsiadom. Statut podpisano 6 września 1902 roku. Na czele stanął Hans Neitzke z Mosin, a zastępcą był Wilhelm Mühlenbeck. W zarządzie od razu znaleźli się też dwaj właściciele majątków z Dębnicy, Otto Marquard i Oskar Körnke. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVIDE22ZR6UTCJ2LQJ3FE2OOKN37ESHU?issuepage=22) W kwietniu 1920 roku z zarządu odszedł Franz Purwin, właściciel ziemski z [Dębnicy](https://adamzorib.github.io/debnica/). Zastąpił go gospodarz Karl Radtke z Mosin. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHOFIFEPTJMGYW6LI2WSBPLD3OL6D2KT?issuepage=36) Rok później odszedł Marquardt, właściciel majątku z młynem. Czy to Otto Marquard z pierwszego zarządu, nie wiemy. Jego miejsce zajął dziedzic A. Witte, najpewniej ten z [Płonicy](https://adamzorib.github.io/plonica/). [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28)
 
 ### Samochody i miliony
 
@@ -332,7 +348,7 @@ Eduard von Hinrichs miał ziemię w Mosinach. W marcu 1921 roku został wspó
 
 W 1927 roku pszczelarze z Mosin zapowiadali swoje zebrania w piśmie „Märkische Bienenzeitung”. Mieli się spotykać w niedziele o trzeciej po południu, raz u Klebowa, raz u Mühlenbecka. [118](https://archive.org/details/mab-17/page/n187) Najpewniej ci sami ludzie trzynaście lat wcześniej prowadzili we wsi lokale. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) Koło nie było nowe. Już w 1925 roku szykowało się do swojego 25-lecia. [122](https://archive.org/details/mab-15/page/n241) Kierował nim wtedy nauczyciel Domke z [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). [121](https://archive.org/details/mab-15/page/n72)
 
-W marcu mieli rozmawiać o tym, jak pszczoły przetrwały zimę. Na czerwiec zapowiedziano wykład: „Jak najlepiej wykorzystać roje?”. Na grudzień wybory zarządu i rozmowę o chorobach pszczół. [118](https://archive.org/details/mab-17/page/n187)
+W marcu 1927 roku mieli rozmawiać o tym, jak pszczoły przetrwały zimę. Na czerwiec zapowiedziano wykład: „Jak najlepiej wykorzystać roje?”. Na grudzień wybory zarządu i rozmowę o chorobach pszczół. [118](https://archive.org/details/mab-17/page/n187)
 
 ![Zebranie pszczelarzy](assets/pszczelarze1927.webp)
 
@@ -346,19 +362,19 @@ W 1925 roku gmina razem z Płonicą i Wittenhofem miała 799 mieszkańców. 
 
 Mossin w spisie szkół, wiersz 264. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
-Na wschodnim skraju wsi stała mleczarnia. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) Działały też kasa pożyczkowa i spółka zbytu mleka. [79](https://archive.org/details/PommerschesAdressbuecher)
-
-![Plac, mleczarnia, Wittenhof](assets/mapa1936.webp)
-
-Mossin na mapie 1∶25 000. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
-
 ### Mleko na wspólny rachunek
 
-Pierwszą spółdzielnię mleczarską założono w Mosinach w lipcu 1906 roku. Na czele stanął Franz Purwien, zarządca z [Płonicy](https://adamzorib.github.io/plonica/). Zastępcą był Wilhelm Mühlenbeck, naczelnik gminy. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) W 1934 roku wciąż istniała. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFDFDJHN6JDJXK2Q4VURZYF2YD3WYZ62?issuepage=15)
+Pierwszą spółdzielnię mleczarską założono w Mosinach w lipcu 1906 roku. Na czele stanął Franz Purwien, zarządca z [Płonicy](https://adamzorib.github.io/plonica/). Czy to ten sam człowiek co Franz Purwin z zarządu kasy, nie wiemy. Zastępcą był Wilhelm Mühlenbeck, naczelnik gminy. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) W 1934 roku spółdzielnia wciąż istniała. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFDFDJHN6JDJXK2Q4VURZYF2YD3WYZ62?issuepage=15)
 
 W marcu 1931 roku założono w Mosinach nową spółdzielnię mleczną. W zarządzie byli Karl Powelski z [Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/), Adolf Korthals z [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/) i Emil Lüdtke z Mosin. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
 
 30 lipca 1934 roku obie spółdzielnie, stara i nowa, dostały nowe statuty. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFDFDJHN6JDJXK2Q4VURZYF2YD3WYZ62?issuepage=15) [165](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NESMKSORFWKSLEPQBQYKSKRSR5MAWEHE?issuepage=17) Czy później się połączyły, nie wiemy.
+
+Mleczarnia stała na wschodnim skraju wsi. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg) W 1939 roku działały też kasa pożyczkowa i spółka zbytu mleka. [79](https://archive.org/details/PommerschesAdressbuecher)
+
+![Plac, mleczarnia, Wittenhof](assets/mapa1936.webp)
+
+Mossin na mapie 1∶25 000. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Koza zjadła majątek
 
@@ -388,17 +404,17 @@ We wrześniu 1947 roku mieszkały tu 54 rodziny polskie i jedna ukraińska, pr
 
 Od końca 1954 roku wieś była siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej Bukowo, Dębnica i Myśligoszcz. [83](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Zniesiono ją w 1971 roku. [88](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) W czasach gromady we wsi działał też urząd stanu cywilnego. Para, która wzięła w nim ślub w marcu 1959 roku, pół wieku później obchodziła w Człuchowie złote gody. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82454)
 
-### Poletka sołtysa
-
-Wiosną 1967 roku dziennikarz odwiedził sołtysa Bronisława Klajbera. Zagroda stała w środku wsi, przy skrzyżowaniu, za nową siatką pomalowaną na zielono. Stare budynki „były wystarczające dla dwuhektarowego rolnika, a ja gospodaruję na 13 ha”, tłumaczył gospodarz. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387)
-
-Klajber robił doświadczenia. Wydzielił trzy poletka i sprawdzał na nich nowy nawóz. Pszenicę mało kto tu siał. Sąsiedzi zaczęli się do niej przekonywać, kiedy zobaczyli te poletka. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387) W 1973 roku dostał Krzyż Kawalerski. [89](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73075)
-
 ### Narada raz w miesiącu
 
 W styczniu 1967 roku w gromadzie Mosiny zaczął działać zespół rolny. Należało do niego dziewięć osób, między innymi agronom, zootechnik i mechanik. Raz w miesiącu radzili z sołtysami. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
 
 Pomogli kupić czterdzieści młodych cieliczek. Cukrownia nie chciała już brać stąd buraków, a zespół wyprosił, żeby brała je dłużej. Gazeta podała też, że w całej gromadzie postawiono 88 nowych domów i budynków gospodarskich, a 187 wyremontowano. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66693)
+
+### Poletka sołtysa
+
+Wiosną 1967 roku dziennikarz odwiedził sołtysa Bronisława Klajbera. Zagroda stała w środku wsi, przy skrzyżowaniu, za nową siatką pomalowaną na zielono. Stare budynki „były wystarczające dla dwuhektarowego rolnika, a ja gospodaruję na 13 ha”, tłumaczył gospodarz. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387)
+
+Klajber robił doświadczenia. Wydzielił trzy poletka i sprawdzał na nich nowy nawóz. Pszenicę mało kto tu siał. Sąsiedzi zaczęli się do niej przekonywać, kiedy zobaczyli te poletka. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387) W 1973 roku dostał Krzyż Kawalerski. [89](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73075)
 
 ### Chłopiec i garnek
 
@@ -436,13 +452,17 @@ Rok później gazeta pisała o dawnym niemieckim cmentarzu w Mosinach. Podała
 
 W maju 2002 roku wieś świętowała 650 lat. Panowie mierzyli się z toporkami strażackimi. Panie ubijały na czas białka i rzucały wałkiem do celu. Kucyk rzadko miał chwilę, żeby się popaść. Bawiono się do rana. „Zapraszamy na 700-lecie”, powiedział komendant straży Józef Bryza. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Marian Fryda wydał z tej okazji książkę o Bukowie i Mosinach. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
 
-Jesienią na przystanku zawalił się dach. Według sołtysa ktoś przybijał do niego plakaty wyborcze. „10 minut wcześniej szedłem do świetlicy i przystanek wyglądał normalnie”, mówił sołtys Jerzy Gaweł. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
-
-Tego samego roku w Mosinach odbyły się dożynki całej gminy. Przyjechała na nie [słomiana baba z Dębnicy](https://adamzorib.github.io/debnica/#jubileusz). Według gazety zapewniała: „Każdej biedzie koniec będzie”. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67418)
-
 ### Dym bez ognia
 
 W sierpniu 2002 roku dziennikarze jechali przez Mosiny do Debrzna. Minęli dziewczęta w hełmach i strażackich pasach. Potem poczuli dym, więc zawrócili. Pożaru nie było. Straż ćwiczyła przed zawodami powiatu. Miały w nich wystartować dwie drużyny: osiem dziewcząt i czterech chłopców. Ćwiczyli na sucho, bez ognia i bez wody. Skąd wziął się dym? „Najwidoczniej zadziałała siła sugestii”, napisała gazeta. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67410)
+
+### Dożynki i przystanek
+
+W 2002 roku w Mosinach odbyły się dożynki całej gminy. Przyjechała na nie [słomiana baba z Dębnicy](https://adamzorib.github.io/debnica/#jubileusz). Według gazety zapewniała: „Każdej biedzie koniec będzie”. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67418)
+
+Jesienią 2002 roku na przystanku zawalił się dach. Według sołtysa ktoś przybijał do niego plakaty wyborcze. „10 minut wcześniej szedłem do świetlicy i przystanek wyglądał normalnie”, mówił sołtys Jerzy Gaweł. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
+
+### Pocisk na boisku
 
 W czerwcu 2004 roku gazeta wspomniała, że około półtora roku wcześniej przy budowie boiska w Mosinach znaleziono pocisk. Zajęli się nim saperzy. [170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
@@ -454,15 +474,19 @@ W maju 2004 roku w kolizji ucierpiał wóz zawodowej straży z Człuchowa. N
 
 Pod koniec 2006 roku Mosiny dostały fabrycznie nowy samochód. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) Kosztował ponad 380 tysięcy złotych. Star pojechał służyć do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82034)
 
-W lutym 2007 roku gazeta pisała też o otwarciu świetlicy. Jej remont kosztował ponad 111 tysięcy złotych. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
+### Świetlica po remoncie
+
+W lutym 2007 roku gazeta pisała o otwarciu świetlicy. Jej remont kosztował ponad 111 tysięcy złotych. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
 
 ### Dziewiątka, Szóstka, Piątka
 
 Do wsi należą zagrody rozrzucone wśród pól. Urzędowych nazw nie mają. Ludzie nazywają je cyframi, od liczby gospodarstw: Dziewiątka, Szóstka, Piątka. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940)
 
+### Dziś
+
 Szkoły już nie ma. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) Parking przed kościołem mieszkańcy ułożyli sami. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) Jest też straż, która w 2007 roku skończyła 55 lat. Nowy wóz gazeta nazwała prezentem urodzinowym. W czasie obchodów straż wygrała gminne zawody. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) W 2010 roku młodzi strażacy z Mosin wygrali zawody całego powiatu, osobno dziewczęta i osobno chłopcy. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648) W zimie Koło Gospodyń Wiejskich robiło kulig na trzy ciągniki. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) Jesienią był dzień pieczonego ziemniaka. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
 
-Zostały też trzy dawne cmentarze. Na jednym w 1990 roku stał jeszcze cały nagrobek rodziny Lambrechtów, z białego granitu. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) [104](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-2.html) [105](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-3.html) W 2021 roku Mosiny miały 349 mieszkańców. [106](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/)
+Zostały też trzy dawne cmentarze. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) [104](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-2.html) [105](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-3.html) W 2021 roku Mosiny miały 349 mieszkańców. [106](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/)
 
 ## Kalendarium
 
@@ -506,8 +530,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1885** — Hieronymus Horst zdaje maturę w Chojnicach. [51](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41)
 
-**V 1891** — Zimmermann z Mosin jest ławnikiem w sądzie do spraw rent. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
-
 **10 VIII 1891** — Neubauer pokazuje nauczycielom lekcję o wojnie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2)
 
 **III 1892** — Gazeta pisze o dziewięciu kurhanach na polu Fedtkego. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85259099/page/n2/mode/1up)
@@ -516,15 +538,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1895** — Śmierć od małej rany. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_064_257294/page/n5/mode/1up)
 
-**V 1895** — Gazeta: związek z Mosin dostał wagę dla bydła. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
-
 **21 VIII 1896** — Witte szuka wychowawczyni. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up)
 
 **I 1897** — Polenski sprzedaje gospodę. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_014_263984/page/n6)
 
 **VII 1897** — Gospodarz Fedtke umiera na widok rany. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n4)
-
-**VIII 1898** — Neitzke szuka gospodyni do obory z wirówką. [132](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_192_259250/page/n11)
 
 **VII 1899** — Grad jak gołębie jaja. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
@@ -544,23 +562,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 14 nazwiskach słowo „nie żyje”. [123](https://doi.org/10.5281/zenodo.18330751)
 
-**IV 1920** — Franz Purwin z Dębnicy odchodzi z zarządu kasy. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHOFIFEPTJMGYW6LI2WSBPLD3OL6D2KT?issuepage=36)
-
-**III 1921** — Hinrichs zostaje wspólnikiem domu samochodowego w Ulm. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBUOCPT2MB5FQHKXO3KWJSCKO3UB2TCK?issuepage=30)
-
-**V 1921** — Marquardt odchodzi z zarządu kasy, wchodzi A. Witte, najpewniej z Płonicy. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28)
-
 **1927** — W szkole 120 dzieci. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 **3 III 1931** — Statut spółdzielni mlecznej. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
 
-**IV 1932** — Do Wittenhofu potrzebny nauczyciel domowy. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TV2HPI55G65ASHRKORJPAMOE3J6CAKZ?issuepage=9)
-
 **X 1932** — Gazeta: koza zjadła oszczędności woźnego. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XMLDUXXKMYPNVUHKLNBTJTFFEZKC6EJV?issuepage=7)
-
-**III 1934** — Gazeta: Erhard Boy zdał egzamin na mistrza młynarskiego. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TF6GXX6GFS3SCBXH2J2JE4SWZIDOIWAK?issuepage=1)
-
-**30 VII 1934** — Obie spółdzielnie mleczne dostają nowe statuty. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFDFDJHN6JDJXK2Q4VURZYF2YD3WYZ62?issuepage=15) [165](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NESMKSORFWKSLEPQBQYKSKRSR5MAWEHE?issuepage=17)
 
 **VII 1939** — Rektor z Hamburga odwiedza studentów na żniwach. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6)
 
@@ -570,6 +576,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1947** — 54 rodziny polskie i jedna ukraińska. [82](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+**1949** — Kościół poświęcony na nowo. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
+
 **1954** — Mosiny siedzibą gromady. [83](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
 **1967** — Dziennikarz odwiedza sołtysa Klajbera. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66387)
@@ -578,7 +586,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1969** — Do wsi przyjeżdża pierwszy pisarz. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70098)
 
-**VI 1971** — Robotnica leśna pyta gazetę o swoje prawa. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70991)
+**29 IX 1971** — Uchwała znosi gromadę Mosiny. [88](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
 
 **VII 1973** — Gazeta o nowym klubie wiejskim. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72916)
 
@@ -590,17 +598,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 2002** — Obchody 650-lecia. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385)
 
-**VIII 2002** — Gazeta opisuje ćwiczenia straży i dym bez ognia. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67410)
-
-**jesień 2002** — Na przystanku zawala się dach. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
-
-**VII 2004** — Gazeta: zawodowi strażacy pożyczyli wóz z Mosin. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78238)
+**koniec 2006** — Straż dostaje fabrycznie nowy samochód. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059)
 
 **VI 2007** — Straż świętuje 55 lat. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059)
 
-**X 2007** — Święto pieczonego ziemniaka. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
-
 **X 2010** — Gazeta: młodzi strażacy z Mosin najlepsi w powiecie. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648)
+
+**2021** — 349 mieszkańców. [106](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/)
 
 ## Liczby, nazwy, osoby
 
