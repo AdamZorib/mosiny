@@ -10,7 +10,7 @@ Mosiny leżą między [Człuchowem](https://adamzorib.github.io/czluchow/) a [De
 
 Pod koniec XI wieku ktoś zakopał tu garnek pełen srebra. Numizmatycy myślą, że stało się to około 1080 roku. [6](https://mzp.muzeum.szczecin.pl/images/pdf/ns/arch/2022/14_MZP-nr-17-tom-1-Horoszko-435_456.pdf) Nie wiemy, kto to był ani dlaczego nie wrócił. Garnek przeleżał w polu prawie dziewięćset lat. Jak go znaleziono, opowiemy na końcu.
 
-W ziemi było tu więcej śladów. W 1882 roku przyrodnik Hugo Conwentz odkopał w Mosinach i [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/) groby z kamiennych płyt. Pomagał mu doktor Petersdorff z Debrzna. [2](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=113) Dziesięć lat później gazeta napisała o emerytowanym nauczycielu Schultzem. Na polu gospodarza Fedtkego znalazł dziewięć wielkich kurhanów. Zabrakło mu czasu i rąk do pracy, więc odkopał jeden. Był pusty, ale kamienie leżały ułożone starannie. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85259099/page/n2/mode/1up) Czy ktoś zbadał resztę, nie wiemy.
+W ziemi było tu więcej śladów. W 1882 roku przyrodnik Hugo Conwentz odkopał w Mosinach i Myśligoszczy groby z kamiennych płyt. Pomagał mu doktor Petersdorff z Debrzna. [2](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=113) Dziesięć lat później gazeta napisała o emerytowanym nauczycielu Schultzem. Na polu gospodarza Fedtkego znalazł dziewięć wielkich kurhanów. Zabrakło mu czasu i rąk do pracy, więc odkopał jeden. Był pusty, ale kamienie leżały ułożone starannie. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85259099/page/n2/mode/1up) Czy ktoś zbadał resztę, nie wiemy.
 
 ![Dziewięć wielkich kurhanów](assets/kurhany1892.webp)
 
@@ -254,7 +254,7 @@ Centrala w Buchholz, dziś Bukowo. [75](https://archive.org/details/dlibra.bibl
 
 ### Jak wykorzystać roje
 
-W 1927 roku pszczelarze z Mosin zapowiadali swoje zebrania w piśmie „Märkische Bienenzeitung”. Mieli się spotykać w niedziele o trzeciej po południu, raz u Klebowa, raz u Mühlenbecka. [118](https://archive.org/details/mab-17/page/n187) Najpewniej ci sami ludzie trzynaście lat wcześniej prowadzili we wsi lokale. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+W 1927 roku pszczelarze z Mosin zapowiadali swoje zebrania w piśmie „Märkische Bienenzeitung”. Mieli się spotykać w niedziele o trzeciej po południu, raz u Klebowa, raz u Mühlenbecka. [118](https://archive.org/details/mab-17/page/n187) Najpewniej ci sami ludzie trzynaście lat wcześniej prowadzili we wsi lokale. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) Koło nie było nowe. Już w 1925 roku szykowało się do swojego 25-lecia. [122](https://archive.org/details/mab-15/page/n241) Kierował nim wtedy nauczyciel Domke z [Myśligoszcza](https://adamzorib.github.io/mysligoszcz/). [121](https://archive.org/details/mab-15/page/n72)
 
 W marcu mieli rozmawiać o tym, jak pszczoły przetrwały zimę. Na czerwiec zapowiedziano wykład: „Jak najlepiej wykorzystać roje?”. Na grudzień wybory zarządu i rozmowę o chorobach pszczół. [118](https://archive.org/details/mab-17/page/n187)
 
@@ -976,6 +976,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [„Der Gesellige”, Grudziądz, nr 241, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
    Wiadomość z Lędyczka z 11 października: plan dwóch małych kolei — Odczyt ze skanu · XII 2026
+
+121. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
+   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Domke z Myśligoszcza — Odczyt ze skanu · XII 2026
+
+122. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n241) · DE  
+   Zapowiedź zebrania 16 sierpnia 1925 roku u Klebowa: przygotowania do 25-lecia koła — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
