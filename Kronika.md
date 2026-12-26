@@ -260,7 +260,7 @@ W czerwcu 1914 roku Marquardt, właściciel majątku w Mosinach, ulepszał sw
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 92 wpisy z miejscem Mossin w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Moßin. To 79 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 14 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [123](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Otto Grünke, Karl Kathke. Z 1916 roku: Leo Dux, Erich Thrunn. Z 1917 roku: Friedrich Wordelmann, Julius Gohr, Johann Walzer, Bernhard Mausolf, Eduard Thom. Z 1918 roku: Johann Krause, Willi Fenske, Ernst Fäthke, Alois Schulz. Z 1919 roku: Reinhold Ziebell. [123](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1915 roku: Otto Grünke, Karl Kathke. Z 1916 roku: Leo Dux, Erich Thrunn. Z 1917 roku: Friedrich Wordelmann, Julius Gohr, Johann Walzer, Bernhard Mausolf, Eduard Thom. Z 1918 roku: Johann Krause, Willi Fenske, Ernst Fäthke, Alois Schulz. Z 1919 roku: Reinhold Ziebell. [123](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Leo Dux był na listach trzy razy. W lutym i w lipcu 1915 roku był ranny. W listopadzie 1916 roku podano, że nie żyje. [123](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -1000,7 +1000,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Zapowiedź zebrania 16 sierpnia 1925 roku u Klebowa: przygotowania do 25-lecia koła — Odczyt ze skanu · XII 2026
 
 123. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 92 wpisy z miejscem Mossin, Kreis Schlochau, 79 różnych nazwisk z imieniem, 14 ze słowem „tot”. Także z przekręconą nazwą, na przykład Moßin. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 92 wpisy z miejscem Mossin, Kreis Schlochau, 79 różnych nazwisk z imieniem, 14 ze słowem „tot”. Także z przekręconą nazwą, na przykład Moßin. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 124. [„Die Presse”, Toruń, nr 153, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_153_168702/page/n1) · DE  
    Wiadomość z Człuchowa z 1 lipca: bójka robotników w Mosinach — Odczyt ze skanu · XII 2026
