@@ -597,7 +597,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1789 | 48 dymów | Domy z kominem. [23](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=286) |
 | 1818 | 307 | 48 domów. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) |
 | po 1840 | 397 | 55 domów. Dane z połowy lat czterdziestych. [31](https://www.digitale-sammlungen.de/de/view/bsb11416182?page=505) |
-| przed 1867 | 614 | 67 domów. 443 ewangelików, 164 katolików. Druk z 1868 roku. [36](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) |
+| 1864 | 614 | 67 domów. 443 ewangelików, 164 katolików. Druk z 1868 roku. [36](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n221/mode/1up) |
 | 1867 | 646 | Spis powszechny. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 647 | 71 domów. 445 ewangelików, 197 katolików, 5 Żydów. [38](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 674 | 424 ewangelików, 245 katolików, 5 Żydów. [48](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
