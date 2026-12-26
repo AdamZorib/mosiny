@@ -204,6 +204,8 @@ Zjazd około 150 nauczycieli w Debrznie i wykład Neubauera z Mosin. [127](ht
 
 Lipiec 1892 roku był suchy. Syn jednego z gospodarzy rozpalił ognisko na torfowisku ojca. „Wkrótce całe torfowisko stało w płomieniach”. Gaszenie niewiele dało. Gazeta pisała, że będzie się palić, aż wypali się do końca. [62](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1/mode/1up)
 
+Tego samego lata chorowało tu bydło. Była to pryszczyca, bardzo zaraźliwa choroba krów, owiec i świń. Pod koniec lipca zaraza doszła do obory gospodarza Mühlenbecka. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_175_245927/page/n1) We wrześniu gazeta dalej wymieniała Mosiny wśród wsi, w których jest najgorzej. [134](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1)
+
 ### Mała rana
 
 Córka gospodarza von Rekowskiego miała dziewiętnaście lat. Uczyła się prowadzić dom w hotelu w Bydgoszczy. Skaleczyła się w palec o patelnię. „Tej małej ranie poświęcono niewiele uwagi”. Potem spuchły jej dłoń i ręka. Dziewczyna umarła na zakażenie krwi. Gazeta napisała o tym w marcu 1895 roku. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_064_257294/page/n5/mode/1up) Antybiotyków jeszcze nie było.
@@ -1066,6 +1068,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [„Der Gesellige”, Grudziądz, nr 192, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_192_259250/page/n11) · DE  
    Ogłoszenie: Neitzke z Mosin szuka gospodyni — Odczyt ze skanu · XII 2026
+
+133. [„Der Gesellige”, Grudziądz, nr 175, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_175_245927/page/n1) · DE  
+   Wiadomość z 27 lipca: pryszczyca w Mosinach — Odczyt ze skanu · XII 2026
+
+134. [„Der Gesellige”, Grudziądz, nr 217, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) · DE  
+   Wiadomość z 11 września: wsie, w których zaraza jest największa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
