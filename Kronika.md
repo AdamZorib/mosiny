@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Dokument obiecany i dokument zgubiony
 
-Mosiny leżą między [Człuchowem](https://adamzorib.github.io/czluchow/) a [Debrznem](https://adamzorib.github.io/debrzno/). Domy stoją wokół długiego placu, tak jak w średniowieczu. [12](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=176) Do 1945 roku wieś nazywała się Mossin. Polacy pisali też Moszyna. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
+Mosiny leżą między [Człuchowem](https://adamzorib.github.io/czluchow/) a Debrznem. Domy stoją wokół długiego placu, tak jak w średniowieczu. [12](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=176) Do 1945 roku wieś nazywała się Mossin. Polacy pisali też Moszyna. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
 
 ### Srebro w ziemi
 
@@ -184,11 +184,21 @@ Hieronymus Horst urodził się w Mosinach w 1863 roku. Był synem gospodarza,
 
 Potem jedynym lekarzem w Podgorzu pod Toruniem był Hieronymus Horst, najpewniej ten sam. [54](https://www.digitale-sammlungen.de/de/view/bsb11653552?page=241) W 1903 roku radny doktor Horst skarżył się tam na złą wodę. [55](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_056_164158)
 
-Daleko zajechali też inni. Gustav Hoffmann, urodzony w Mosinach, zdał w 1879 roku maturę w Chełmnie i chciał studiować medycynę. [43](https://www.digitale-sammlungen.de/de/view/bsb11490127?page=63) Otto Witte z Mosin studiował w 1880 roku prawo w Tybindze i mieszkał u szewca Dannenmanna. [42](https://www.digitale-sammlungen.de/de/view/bsb11487456?page=294) Gustav Fedtke, urodzony we wsi w 1869 roku, chodził do szkoły w Debrznie i w Szczecinku. [60](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58) Potem studiował teologię aż w Erlangen. [61](https://www.digitale-sammlungen.de/de/view/bsb11567331?page=26) W 1901 roku został drugim pastorem w Insterburgu, dzisiejszym Czerniachowsku. Sześć lat później dalej tam pracował. [116](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n58)
+Daleko zajechali też inni. Gustav Hoffmann, urodzony w Mosinach, zdał w 1879 roku maturę w Chełmnie i chciał studiować medycynę. [43](https://www.digitale-sammlungen.de/de/view/bsb11490127?page=63) Otto Witte z Mosin studiował w 1880 roku prawo w Tybindze i mieszkał u szewca Dannenmanna. [42](https://www.digitale-sammlungen.de/de/view/bsb11487456?page=294) Gustav Fedtke, urodzony we wsi w 1869 roku, chodził do szkoły w Debrznie i w Szczecinku. [60](https://www.digitale-sammlungen.de/de/view/bsb11495557?page=58) Potem studiował teologię aż w Erlangen. [61](https://www.digitale-sammlungen.de/de/view/bsb11567331?page=26) W 1901 roku został drugim pastorem w Insterburgu, dzisiejszym Czerniachowsku. Sześć lat później dalej tam pracował. [116](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n58) Ernst Mathews urodził się w 1882 roku na wybudowaniu, czyli w zagrodzie poza wsią. Chodził do szkoły w Debrznie. W 1899 roku jego ojciec, właściciel majątku, już nie żył. [131](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523/page/n15) W styczniu 1907 roku gazeta podała, że Ernst Mathews z Mosin zaczyna praktykę w sądzie w Debrznie. [130](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599062/page/n1) To najpewniej ten sam człowiek.
 
 ### Szkoła Paula
 
 W Człuchowie działała szkoła dla dzieci głuchych, prowadzona przez prowincję. W jej budżecie na rok 1888/89 jest osobny wiersz dla Mosin. Gospodarz von Rekowski płacił za syna Paula 45 marek i 20 fenigów. [58](https://www.digitale-sammlungen.de/de/view/bsb11480790?page=432) Ile Paul miał lat i kim został, nie wiemy.
+
+### Lekcja dla nauczycieli
+
+10 sierpnia 1891 roku nauczyciele z okolicy spotkali się w [Debrznie](https://adamzorib.github.io/debrzno/). Neubauer z Mosin pokazał im lekcję o wojnie z 1870 roku. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2) To najpewniej Ernst Neubauer, który uczył we wsi już w 1887 roku. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) Utke, najpewniej nauczyciel ze [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/#kij), mówił o pracach ręcznych w szkole. Pokazał ładne rzeczy, które zrobiły dzieci. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2)
+
+Trzy lata później, 26 czerwca 1894 roku, w seminarium w Debrznie, czyli szkole dla przyszłych nauczycieli, zebrało się około 150 nauczycieli. Neubauer mówił o książce Szkota Henry’ego Drummonda. Jej niemiecki tytuł znaczy „Prawa przyrody w życiu ducha”. Potem był wspólny obiad, a uczniowie seminarium śpiewali i grali. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_148_246921/page/n5)
+
+![„Herr Lehrer Neubauer-Mossin”](assets/u_drummond1894.webp)
+
+Zjazd około 150 nauczycieli w Debrznie i wykład Neubauera z Mosin. [127](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_148_246921/page/n5)
 
 ### Ognisko
 
@@ -197,6 +207,16 @@ Lipiec 1892 roku był suchy. Syn jednego z gospodarzy rozpalił ognisko na tor
 ### Mała rana
 
 Córka gospodarza von Rekowskiego miała dziewiętnaście lat. Uczyła się prowadzić dom w hotelu w Bydgoszczy. Skaleczyła się w palec o patelnię. „Tej małej ranie poświęcono niewiele uwagi”. Potem spuchły jej dłoń i ręka. Dziewczyna umarła na zakażenie krwi. Gazeta napisała o tym w marcu 1895 roku. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_064_257294/page/n5/mode/1up) Antybiotyków jeszcze nie było.
+
+### Waga dla bydła
+
+1 maja 1895 roku gazeta opisała ostatnie zebranie związku rolniczego powiatu człuchowskiego. Związek miał do oddania jedną wagę dla bydła. Przysłał ją związek z całej prowincji. Zgłosił się związek z Mosin i dostał wagę. Dla [Krępska](https://adamzorib.github.io/krepsk/) dopiero planowano kupić drugą. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
+
+![„Der Verein Mossin wünschte und erhielt die Waage”](assets/u_waga1895.webp)
+
+Po polsku: związek z Mosin chciał wagi i ją dostał. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
+
+Gdzie stała waga i kto jej pilnował, nie wiemy.
 
 ### Dwoje sierot
 
@@ -207,6 +227,14 @@ W sierpniu 1896 roku Witte dał ogłoszenie do gazety. Szukał na wieś starsz
 Ogłoszenie Wittego w gazecie „Der Gesellige”. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up)
 
 Czyje to były dzieci i kto do nich przyjechał, nie wiemy.
+
+### Gospoda przy dwóch szosach
+
+W styczniu 1897 roku Polenski z Mosin sprzedawał gospodę. Stała przy dwóch szosach i, jak zapewniał, szła bardzo dobrze. Był przy niej sklep z towarami kolonialnymi, mąką i żelazem. Była też mleczarnia i osiemnaście mórg dobrej ziemi. Polenski chciał się zająć czymś innym. Na początek żądał 9000 marek. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_014_263984/page/n6) Czy ktoś kupił gospodę, nie wiemy.
+
+![„An zwei Chausseen”](assets/u_gospoda1897.webp)
+
+Po polsku: przy dwóch szosach. Ogłoszenie Polenskiego. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_014_263984/page/n6)
 
 ### Kosa
 
@@ -392,13 +420,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1885** — Hieronymus Horst zdaje maturę w Chojnicach. [51](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41)
 
+**10 VIII 1891** — Neubauer pokazuje nauczycielom lekcję o wojnie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2)
+
 **III 1892** — Gazeta pisze o dziewięciu kurhanach na polu Fedtkego. [3](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_85259099/page/n2/mode/1up)
 
 **VII 1892** — Płonie torfowisko. [62](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_179_245931/page/n1/mode/1up)
 
 **III 1895** — Śmierć od małej rany. [64](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_064_257294/page/n5/mode/1up)
 
+**V 1895** — Gazeta: związek z Mosin dostał wagę dla bydła. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
+
 **21 VIII 1896** — Witte szuka wychowawczyni. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_196_257759/page/n6/mode/1up)
+
+**I 1897** — Polenski sprzedaje gospodę. [129](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_014_263984/page/n6)
 
 **VII 1897** — Gospodarz Fedtke umiera na widok rany. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_173_264658/page/n4)
 
@@ -1007,6 +1041,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 57: Mossin, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+126. [„Der Gesellige”, Grudziądz, nr 187, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2) · DE  
+   Wiadomość z Debrzna z 10 sierpnia: narada nauczycieli, lekcja Neubauera z Mossin — Odczyt ze skanu · XII 2026
+
+127. [„Der Gesellige”, Grudziądz, nr 148, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_148_246921/page/n5) · DE  
+   Wiadomość z Debrzna z 26 czerwca: narada w seminarium, wykład Neubauera z Mossin — Odczyt ze skanu · XII 2026
+
+128. [„Der Gesellige”, Grudziądz, nr 101, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5) · DE  
+   Zebranie związku rolniczego powiatu człuchowskiego: wagę dla bydła dostaje związek z Mossin — Odczyt ze skanu · XII 2026
+
+129. [„Der Gesellige”, Grudziądz, nr 14, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_014_263984/page/n6) · DE  
+   Ogłoszenie: Polenski, „Mossin, Kr. Schlochau”, sprzedaje gospodę ze sklepem i mleczarnią — Odczyt ze skanu · XII 2026
+
+130. [Thorner Zeitung, 9 I 1907](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599062/page/n1) · DE  
+   Wiadomości osobowe: Ernst Mathews „aus Mossin” zostaje referendarzem w sądzie w Debrznie — Odczyt ze skanu · XII 2026
+
+131. [Program progimnazjum w Debrznie, 1899](https://archive.org/details/kpbc.umk.pl.1772_Preusich_Friedland_Konigliches_Progymnasium_zu_1899_001_243523/page/n15) · DE  
+   S. 16: Ernst Mathews, ur. 13 grudnia 1882 roku, syn nieżyjącego właściciela dóbr z wybudowania w Mossin, powiat Schlochau — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
