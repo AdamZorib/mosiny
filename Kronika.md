@@ -36,7 +36,7 @@ Sołtys mógł łowić ryby aż do starej grobli pod Dębnicą. Żeby nikt się 
 
 Mosiny leżały na skraju państwa zakonu. Kiedy Polska procesowała się z Krzyżakami, jej prawnicy opisali, którędy szła granica. Między lasem Babsk a wsią „Mosczino” znaczyły ją kopce. W łacińskim tekście zostało polskie słowo: „copcze”. [9](https://www.digitale-sammlungen.de/de/view/bsb11523013?page=325)
 
-W 1356 roku wielki mistrz nadał szesnaście łanów między Dębnicą, [Bukowem](https://adamzorib.github.io/bukowo/) i Mosinami. Ich właściciel musiał służyć w zbroi. Po niemiecku nazywało się to Platendienst i tak nazwano samą ziemię. To dzisiejsza Płonica. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1356 roku wielki mistrz nadał szesnaście łanów między Dębnicą, Bukowem i Mosinami. Ich właściciel musiał służyć w zbroi. Po niemiecku nazywało się to Platendienst i tak nazwano samą ziemię. To dzisiejsza Płonica. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Zgubiony list
 
@@ -96,7 +96,7 @@ Rachunek ze zbiorów: żyto, jęczmień, owies i dwanaście fur siana. [19](htt
 
 Późniejsze opracowania piszą, że wieś „praktycznie przestała istnieć”. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606) Spis z 1664 roku pokazuje co innego. Było pusto i biednie, ale wieś trwała. Miała nawet dwóch karczmarzy i kowala. [19](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Młyna we wsi nie było. W 1474 roku starosta Jerzy Damerau kazał Mosinom i pięciu innym wsiom mleć u Hansa Schofusa w Blumfelde. To najpewniej dzisiejsze Niwy. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Na Wielkanoc 1635 roku ugodzono się więc z dwoma młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom z Mosin i [Słupi](https://adamzorib.github.io/slupia/) za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [18](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Młyna we wsi nie było. W 1474 roku starosta Jerzy Damerau kazał Mosinom i pięciu innym wsiom mleć u Hansa Schofusa w Blumfelde. To najpewniej dzisiejsze Niwy. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Na Wielkanoc 1635 roku ugodzono się więc z dwoma młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom z Mosin i Słupi za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [18](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Łąka za Rzeczenicą
 
@@ -177,6 +177,8 @@ Sołtys Witte napisał do landrata list z przeprosinami. Papiery wyborcze odda�
 Po polsku: nigdy więcej. List sołtysa Wittego do landrata, wydrukowany w Królewcu 25 stycznia 1877 roku. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LK237J3A45ZR5P5SKNIZ5UYZVV37MCCK?issuepage=3)
 
 Landrat posłał ten list Waterstradtowi. Dodał od siebie, że wynik w Mosinach „przynosi powiatowi mało chwały”. Oba listy trafiły do gazety w Królewcu. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LK237J3A45ZR5P5SKNIZ5UYZVV37MCCK?issuepage=3) Komitet, który popierał Wilckensa, poskarżył się ministrowi. W kwietniu minister odpisał. Nie uznał listu landrata za próbę wpływania na wybory. Napisał jednak, że „nie może” go „pochwalić”, bo mógł urazić Wilckensa i jego wyborców. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J3O24YOHYWNNHVI4EW4BVGWKV54CEZR5?issuepage=7) Minister też nazywał się Eulenburg.
+
+W styczniu 1889 roku Witte z Mosin stanął na czele małego związku rolników z Mosin, [Bukowa](https://adamzorib.github.io/bukowo/) i [Słupi](https://adamzorib.github.io/slupia/#zander). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [166](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) Czy to ten sam Witte, nie wiemy.
 
 ### Pokój numer dziewięć
 
@@ -1265,6 +1267,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 165. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 29 X 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NESMKSORFWKSLEPQBQYKSKRSR5MAWEHE?issuepage=17) · DE  
    S. 17, rejestr spółdzielni, nr 60: spółdzielnia zbytu mleka w Mosinach, nowy statut z 30 VII 1934. — Odczyt ze skanu · XII 2026
+
+166. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W drugim Bukowo, Mosiny i Słupia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
