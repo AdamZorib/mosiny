@@ -240,7 +240,7 @@ W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem spadł grad wielki jak go
 
 ### Majątek na sprzedaż
 
-Wilhelm Witte miał 333 hektary, dwadzieścia koni i pięćset owiec. [74](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) W 1902 roku sprzedał wszystko niejakiemu Gensarowi za 234 100 marek. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up) Cztery lata później Gensar oddał majątek dalej, za 350 tysięcy. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) Na mapie zostało nazwisko dawnego dziedzica: Wittenhof. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Wilhelm Witte miał 333 hektary, dwadzieścia koni i pięćset owiec. [74](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) W 1902 roku sprzedał wszystko niejakiemu Gensarowi za 234 100 marek. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up) Cztery lata później Gensar oddał majątek dalej, za 350 tysięcy. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) Na mapie zostało nazwisko dawnego dziedzica: Wittenhof. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 Ceny ziemi rosły w całej okolicy. W 1911 roku Hoffmann z Mosin kupił gospodarstwo w [Sokolu](https://adamzorib.github.io/sokole/) za 160 tysięcy marek. Trzy lata wcześniej kosztowało 90 tysięcy. [70](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) Czy był z rodu dawnych sołtysów, nikt nie sprawdził.
 
@@ -251,6 +251,14 @@ Ze spisu z 1914 roku wiemy, do kogo można było zadzwonić. Zarząd majątku 
 ![Kto miał telefon](assets/telefon1914.webp)
 
 Centrala w Buchholz, dziś Bukowo. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 92 wpisy z miejscem Mossin w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Moßin. To 79 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 14 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [123](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Otto Grünke, Karl Kathke. Z 1916 roku: Leo Dux, Erich Thrunn. Z 1917 roku: Friedrich Wordelmann, Julius Gohr, Johann Walzer, Bernhard Mausolf, Eduard Thom. Z 1918 roku: Johann Krause, Willi Fenske, Ernst Fäthke, Alois Schulz. Z 1919 roku: Reinhold Ziebell. [123](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Leo Dux był na listach trzy razy. W lutym i w lipcu 1915 roku był ranny. W listopadzie 1916 roku podano, że nie żyje. [123](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ### Jak wykorzystać roje
 
@@ -274,7 +282,7 @@ Na wschodnim skraju wsi stała mleczarnia. [78](http://maps.mapywig.org/m/German
 
 ![Plac, mleczarnia, Wittenhof](assets/mapa1936.webp)
 
-Mossin na mapie 1∶25 000. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+Mossin na mapie 1∶25 000. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
 
 ### Wojna
 
@@ -399,6 +407,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1902** — Witte sprzedaje majątek. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up)
 
 **1914** — Dziewięć telefonów we wsi, na wybudowaniach i w Wittenhofie. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+
+**1914–1919** — Listy strat z wojny. Przy 14 nazwiskach słowo „nie żyje”. [123](https://doi.org/10.5281/zenodo.18330751)
 
 **1927** — W szkole 120 dzieci. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -693,7 +703,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wychowankowie seminarium nauczycielskiego w Malborku, nr 8: Wilh. Jul. Dreisow z Mossin. — Odczyt ze skanu · XII 2026
 
 26. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów 1796–1802. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów 1796–1802. — Odczyt ze skanu · XII 2026
 
 27. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1824](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=119) · DE  
    S. 75: dzierżawa „Priesterbauergrundstück”, 4 łany, masa sieroca „Johann und Katharina Döhn”, 8 II 1824. — Odczyt ze skanu · XII 2026
@@ -825,7 +835,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 54–55, nr 57. — Odczyt ze skanu · XII 2026
 
 70. [Die Presse (Toruń), 17 X 1911, nr 244](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_244_166400/page/n5/mode/1up) · DE  
-   Schewe z Falkenwalde (Sokole) sprzedaje gospodarstwo Hoffmannowi z Mossin za 160 000 marek; trzy lata wcześniej kupił je za 90 000. — Odczyt ze skanu · XII 2026
+   Schewe z Falkenwalde (Sokole) sprzedaje gospodarstwo Hoffmannowi z Mossin za 160 000 marek; trzy lata wcześniej kupił je za 90 000. — Odczyt ze skanu · XII 2026
 
 71. [Der Gesellige, 20 VII 1899, nr 168](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up) · DE  
    Grad „wielkości gołębich jaj” powalił dojrzewające zboże w Platendienst, Mossin i Buchholz. — Odczyt ze skanu · XII 2026
@@ -834,7 +844,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Narada w Damnitz o osuszeniu łąk: młyn w Christfelde ma zniknąć za 7000 marek odszkodowania. — Odczyt ze skanu · XII 2026
 
 73. [Thorner Presse, grudzień 1902, nr 298](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up) · DE  
-   Witte sprzedaje majątek w Mossin Gensarowi za 234 100 marek. — Odczyt ze skanu · XII 2026
+   Witte sprzedaje majątek w Mossin Gensarowi za 234 100 marek. — Odczyt ze skanu · XII 2026
 
 74. [Westpreussisches Güter-Adressbuch, 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up) · DE  
    S. 144–145: majątek w gminie Mossin, 333 ha, 20 koni, 48 sztuk bydła, 500 owiec, Wilhelm Witte. — Odczyt ze skanu · XII 2026
@@ -982,6 +992,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n241) · DE  
    Zapowiedź zebrania 16 sierpnia 1925 roku u Klebowa: przygotowania do 25-lecia koła — Odczyt ze skanu · XII 2026
+
+123. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 92 wpisy z miejscem Mossin, Kreis Schlochau, 79 różnych nazwisk z imieniem, 14 ze słowem „tot”. Także z przekręconą nazwą, na przykład Moßin. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
