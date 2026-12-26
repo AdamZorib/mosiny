@@ -210,7 +210,7 @@ Córka gospodarza von Rekowskiego miała dziewiętnaście lat. Uczyła się prow
 
 ### Waga dla bydła
 
-1 maja 1895 roku gazeta opisała ostatnie zebranie związku rolniczego powiatu człuchowskiego. Związek miał do oddania jedną wagę dla bydła. Przysłał ją związek z całej prowincji. Zgłosił się związek z Mosin i dostał wagę. Dla [Krępska](https://adamzorib.github.io/krepsk/) dopiero planowano kupić drugą. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
+1 maja 1895 roku gazeta opisała ostatnie zebranie związku rolniczego powiatu człuchowskiego. Związek miał do oddania jedną wagę dla bydła. Przysłał ją związek z całej prowincji. Zgłosił się związek z Mosin i dostał wagę. Dla [Krępska](https://adamzorib.github.io/krepsk/#ule1895) dopiero planowano kupić drugą. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_101_257331/page/n5)
 
 ![„Der Verein Mossin wünschte und erhielt die Waage”](assets/u_waga1895.webp)
 
