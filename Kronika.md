@@ -352,9 +352,11 @@ Mossin na mapie 1∶25 000. [78](http://maps.mapywig.org/m/German_maps/series/0
 
 ### Mleko na wspólny rachunek
 
-Pierwszą spółdzielnię mleczarską założono w Mosinach w lipcu 1906 roku. Na czele stanął Franz Purwien, zarządca z [Płonicy](https://adamzorib.github.io/plonica/). Zastępcą był Wilhelm Mühlenbeck, naczelnik gminy. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) Jak długo działała, nie wiemy.
+Pierwszą spółdzielnię mleczarską założono w Mosinach w lipcu 1906 roku. Na czele stanął Franz Purwien, zarządca z [Płonicy](https://adamzorib.github.io/plonica/). Zastępcą był Wilhelm Mühlenbeck, naczelnik gminy. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) W 1934 roku wciąż istniała. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFDFDJHN6JDJXK2Q4VURZYF2YD3WYZ62?issuepage=15)
 
 W marcu 1931 roku założono w Mosinach nową spółdzielnię mleczną. W zarządzie byli Karl Powelski z [Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/), Adolf Korthals z [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/) i Emil Lüdtke z Mosin. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
+
+30 lipca 1934 roku obie spółdzielnie, stara i nowa, dostały nowe statuty. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFDFDJHN6JDJXK2Q4VURZYF2YD3WYZ62?issuepage=15) [165](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NESMKSORFWKSLEPQBQYKSKRSR5MAWEHE?issuepage=17) Czy później się połączyły, nie wiemy.
 
 ### Koza zjadła majątek
 
@@ -544,6 +546,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1934** — Gazeta: Erhard Boy zdał egzamin na mistrza młynarskiego. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TF6GXX6GFS3SCBXH2J2JE4SWZIDOIWAK?issuepage=1)
 
+**30 VII 1934** — Obie spółdzielnie mleczne dostają nowe statuty. [164](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFDFDJHN6JDJXK2Q4VURZYF2YD3WYZ62?issuepage=15) [165](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NESMKSORFWKSLEPQBQYKSKRSR5MAWEHE?issuepage=17)
+
 **VII 1939** — Rektor z Hamburga odwiedza studentów na żniwach. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6)
 
 **24 II 1945** — Wieś zajmują wojska radzieckie. [107](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
@@ -601,8 +605,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 596 | 425 ewangelików, 171 katolików. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 635 | 434 ewangelików, 201 katolików. [69](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 799 | Cała gmina, razem z Płonicą i Wittenhofem. [77](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) |
-| 1933 | 696 | Spis powszechny. Cała gmina. [109](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
-| 1939 | 626 | Spis powszechny. Cała gmina. [109](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) |
+| 1933 | 696 | Spis powszechny. Cała gmina. [109](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 626 | Spis powszechny. Cała gmina. [109](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2000 | 410 | Według gazety. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) |
 | 2002 | 406 | Spis powszechny. [110](https://www.polskawliczbach.pl/wies_Mosiny) |
 | 2011 | 413 | Spis powszechny. [106](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/) |
@@ -1091,7 +1095,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 108. [Meßtischblatt 1∶25 000, arkusz 2369 Christfelde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) · MAPA  
    Struga Haakenfließ, zagroda Christfelder Mühle i lasy na północny zachód od Mosin. — Odczyt ze skanu · XII 2026
 
-109. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/neustettin.html) · DE  
+109. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Mossin: 1925: 718, 1933: 696, 1939: 626. — Sprawdzono ze źródłem · XII 2026
 
 110. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Mosiny) · PL  
@@ -1255,6 +1259,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 163. [Deutscher Reichsanzeiger, 15 VIII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) · DE  
    S. 15: wpis spółdzielni mleczarskiej w Mosinach, statut z 21 lipca i zarząd. — Odczyt ze skanu · XII 2026
+
+164. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 XI 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MFDFDJHN6JDJXK2Q4VURZYF2YD3WYZ62?issuepage=15) · DE  
+   S. 15, rejestr spółdzielni sądu w Człuchowie, nr 15: spółdzielnia mleczarska w Mosinach ma nowy statut z 30 VII 1934. — Odczyt ze skanu · XII 2026
+
+165. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 29 X 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NESMKSORFWKSLEPQBQYKSKRSR5MAWEHE?issuepage=17) · DE  
+   S. 17, rejestr spółdzielni, nr 60: spółdzielnia zbytu mleka w Mosinach, nowy statut z 30 VII 1934. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
