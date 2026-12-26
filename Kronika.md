@@ -276,7 +276,7 @@ Zapowiedź zebrania u Mühlenbecka 19 czerwca 1927 roku. [118](https://archive
 
 ### Sto dwadzieścioro dzieci
 
-W 1925 roku gmina razem z Płonicą i Wittenhofem miała 799 mieszkańców. [77](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) Dwa lata później do szkoły chodziło 120 dzieci: 70 ewangelickich i 50 katolickich. Uczyły się razem, w trzech klasach. Uczyło trzech nauczycieli. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+W 1925 roku gmina razem z Płonicą i Wittenhofem miała 799 mieszkańców. [77](http://web.archive.org/web/2016/http://gemeinde.mossin.kreis-schlochau.de/) Dwa lata później do szkoły chodziło 120 dzieci: 70 ewangelickich i 50 katolickich. Uczyły się razem, w trzech klasach. Uczyło trzech nauczycieli. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) W 1900 roku posady były dwie. [125](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ![Sto dwadzieścioro dzieci](assets/szkola1927.webp)
 
@@ -1004,6 +1004,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [„Die Presse”, Toruń, nr 153, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_153_168702/page/n1) · DE  
    Wiadomość z Człuchowa z 1 lipca: bójka robotników w Mosinach — Odczyt ze skanu · XII 2026
+
+125. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 57: Mossin, oba wyznania („par.”), dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
