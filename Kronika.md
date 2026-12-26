@@ -30,13 +30,13 @@ Pierwszy dokument wsi, druk z 1921 roku. [7](https://polona.pl/preview/f9313b1
 
 Chłopi dawali z każdego łanu sześć miar żyta, sześć jęczmienia i sześć owsa, a do tego dwie kury. Trzy dni w roku pracowali przy sianie. Karczma płaciła dwie marki. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Sołtys mógł łowić ryby aż do starej grobli pod [Dębnicą](https://adamzorib.github.io/debnica/). Żeby nikt się nie pomylił, bracia usypali tam kopiec. Środek nurtu miał zostać wolny. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Sołtys mógł łowić ryby aż do starej grobli pod Dębnicą. Żeby nikt się nie pomylił, bracia usypali tam kopiec. Środek nurtu miał zostać wolny. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Wieś na granicy
 
 Mosiny leżały na skraju państwa zakonu. Kiedy Polska procesowała się z Krzyżakami, jej prawnicy opisali, którędy szła granica. Między lasem Babsk a wsią „Mosczino” znaczyły ją kopce. W łacińskim tekście zostało polskie słowo: „copcze”. [9](https://www.digitale-sammlungen.de/de/view/bsb11523013?page=325)
 
-W 1356 roku wielki mistrz nadał szesnaście łanów między Dębnicą, [Bukowem](https://adamzorib.github.io/bukowo/) i Mosinami. Ich właściciel musiał służyć w zbroi. Po niemiecku nazywało się to Platendienst i tak nazwano samą ziemię. To dzisiejsza [Płonica](https://adamzorib.github.io/plonica/). [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1356 roku wielki mistrz nadał szesnaście łanów między Dębnicą, [Bukowem](https://adamzorib.github.io/bukowo/) i Mosinami. Ich właściciel musiał służyć w zbroi. Po niemiecku nazywało się to Platendienst i tak nazwano samą ziemię. To dzisiejsza Płonica. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Zgubiony list
 
@@ -166,6 +166,18 @@ Od 1874 roku Mosiny były siedzibą [okręgu urzędowego](https://adamzorib.git
 
 Pięć lat później 145 dzieci uczyli we wsi dwaj nauczyciele: ewangelik Ernst Neubauer i katolik Julius Donner. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) Neubauer miał pomysły także dla kolegów. Przedstawił im dziesięć tez o tym, jak uczyć ortografii. [63](https://www.digitale-sammlungen.de/de/view/bsb11900543?page=88)
 
+### „Nigdy więcej”
+
+W styczniu 1877 roku wybierano parlament w Berlinie. Landrat von Tepper-Laski chciał, żeby powiat głosował na hrabiego Eulenburga. Niemieccy wyborcy na ogół tak zrobili. Tylko Mosiny wybrały Wilckensa z Sypniewa. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LK237J3A45ZR5P5SKNIZ5UYZVV37MCCK?issuepage=3)
+
+Sołtys Witte napisał do landrata list z przeprosinami. Papiery wyborcze oddał Waterstradtowi, właścicielowi majątku, bo ten obiecał poprzeć Eulenburga. Potem Witte przyszedł do wsi i zobaczył, że Waterstradt „grał fałszywie”. „Zostałem strasznie oszukany”, pisał i zakończył: „Nigdy więcej”. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LK237J3A45ZR5P5SKNIZ5UYZVV37MCCK?issuepage=3)
+
+![„Nie wieder”](assets/u_witte1877.webp)
+
+Po polsku: nigdy więcej. List sołtysa Wittego do landrata, wydrukowany w Królewcu 25 stycznia 1877 roku. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LK237J3A45ZR5P5SKNIZ5UYZVV37MCCK?issuepage=3)
+
+Landrat posłał ten list Waterstradtowi. Dodał od siebie, że wynik w Mosinach „przynosi powiatowi mało chwały”. Oba listy trafiły do gazety w Królewcu. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LK237J3A45ZR5P5SKNIZ5UYZVV37MCCK?issuepage=3) Komitet, który popierał Wilckensa, poskarżył się ministrowi. W kwietniu minister odpisał. Nie uznał listu landrata za próbę wpływania na wybory. Napisał jednak, że „nie może” go „pochwalić”, bo mógł urazić Wilckensa i jego wyborców. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J3O24YOHYWNNHVI4EW4BVGWKV54CEZR5?issuepage=7) Minister też nazywał się Eulenburg.
+
 ### Pokój numer dziewięć
 
 W 1881 roku Johanna Susanna Fedtke z Mosin pozwała Annę Rutz o sto marek. Anna miała we wsi gospodarstwo, zapisane w księdze wieczystej na karcie 40. Tylko że Anny nie było. „Podobno wyjechała do Ameryki”, napisał sąd. Wezwał ją przez gazetę na 28 lutego następnego roku, na dziesiątą rano, do pokoju numer dziewięć w Człuchowie. [44](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018) Czy ktoś w Ameryce to przeczytał, nie wiemy.
@@ -286,7 +298,7 @@ Centrala w Buchholz, dziś Bukowo. [75](https://archive.org/details/dlibra.bibl
 
 ### Kłótnia robotników
 
-W czerwcu 1914 roku Marquardt, właściciel majątku w Mosinach, ulepszał swoją ziemię. Taką pracę nazywa się melioracją. Zatrudnił także robotników z Galicji, czyli z ziem dawnej Polski pod władzą Austrii. W piątek 26 czerwca dwóch z nich się pokłóciło. Jeden śmiertelnie ugodził drugiego. Sprawcę zatrzymano. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_153_168702/page/n1) Nazwisk robotników gazeta nie podała. Nie wiemy też, który majątek w Mosinach miał Marquardt.
+W czerwcu 1914 roku Marquardt, właściciel majątku w Mosinach, ulepszał swoją ziemię. Taką pracę nazywa się melioracją. Zatrudnił także robotników z Galicji, czyli z ziem dawnej Polski pod władzą Austrii. W piątek 26 czerwca dwóch z nich się pokłóciło. Jeden śmiertelnie ugodził drugiego. Sprawcę zatrzymano. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_153_168702/page/n1) Nazwisk robotników gazeta nie podała. Nie wiemy też, który majątek w Mosinach miał Marquardt. W 1921 roku z zarządu tutejszej kasy odszedł Marquardt, właściciel majątku z młynem. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) To może być ten sam człowiek.
 
 ### Listy strat
 
@@ -295,6 +307,20 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 Na listach z 1915 roku: Otto Grünke, Karl Kathke. Z 1916 roku: Leo Dux, Erich Thrunn. Z 1917 roku: Friedrich Wordelmann, Julius Gohr, Johann Walzer, Bernhard Mausolf, Eduard Thom. Z 1918 roku: Johann Krause, Willi Fenske, Ernst Fäthke, Alois Schulz. Z 1919 roku: Reinhold Ziebell. Przy nazwisku Otto Grünke stoi „tot”, ale lista z czerwca 1915 roku podaje go jako jeńca, z tym samym 21. rezerwowym pułkiem piechoty. W lipcu 1918 roku podano, że wrócił. Najpewniej przeżył. [123](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Leo Dux był na listach trzy razy. W lutym i w lipcu 1915 roku był ranny. W listopadzie 1916 roku podano, że nie żyje. [123](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+### Nauczyciel do Wittenhofu
+
+W 1918 roku w Wittenhofie gospodarował już Lambrecht. W maju szukał zarządcy. Mogła to być także kobieta albo ktoś ranny na wojnie. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QRBJUXRLROX2GEZLPIPXQKXTZEAQKEFB?issuepage=4) Dwa lata później pani Lambrecht szukała do dzieci „wesołej, muzykalnej” wychowawczyni. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D4FYCEK5XAN2MF2ATNCGTZJ7LAPP3K4G?issuepage=4)
+
+Wiosną 1932 roku potrzebny był nauczyciel domowy dla ucznia gimnazjum. Ogłoszenie wydrukowano aż w Badenii, na drugim końcu Niemiec. Uprzedzało: „skromna zapłata”. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TV2HPI55G65ASHRKORJPAMOE3J6CAKZ?issuepage=9) Nagrobek Lambrechtów, najpewniej tej samej rodziny, stał w Mosinach jeszcze w 1990 roku. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html)
+
+### Kto rządził kasą
+
+Kasa oszczędnościowo-pożyczkowa w Mosinach służyła też sąsiadom. W kwietniu 1920 roku z zarządu odszedł Franz Purwin, właściciel ziemski z [Dębnicy](https://adamzorib.github.io/debnica/). Zastąpił go gospodarz Karl Radtke z Mosin. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHOFIFEPTJMGYW6LI2WSBPLD3OL6D2KT?issuepage=36) Rok później odszedł Marquardt, a jego miejsce zajął dziedzic A. Witte, najpewniej ten z [Płonicy](https://adamzorib.github.io/plonica/). [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28)
+
+### Samochody i miliony
+
+Eduard von Hinrichs miał ziemię w Mosinach. W marcu 1921 roku został wspólnikiem domu samochodowego w Ulm, na południu Niemiec. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBUOCPT2MB5FQHKXO3KWJSCKO3UB2TCK?issuepage=30) W grudniu już go w spółce nie było. [143](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36QO4HBWR7YXTWNFCTQCL3UB4DEHJPVV?issuepage=28) W maju 1923 roku wszedł do zarządu nowego banku rolników w Człuchowie. Za każdy udział odpowiadało się tam sumą pół miliona marek. [144](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TLLTPC5IHRDRUDR7W6BKLYFHDO52YBMC?issuepage=40) To nie było bogactwo. Trwała inflacja i pieniądz tracił wartość.
 
 ### Jak wykorzystać roje
 
@@ -319,6 +345,22 @@ Na wschodnim skraju wsi stała mleczarnia. [78](http://maps.mapywig.org/m/German
 ![Plac, mleczarnia, Wittenhof](assets/mapa1936.webp)
 
 Mossin na mapie 1∶25 000. [78](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2470_(1074)_Grunau_1936_UMK_orig.jpg)
+
+### Mleko na wspólny rachunek
+
+W marcu 1931 roku w Mosinach założono spółdzielnię mleczną. W zarządzie byli Karl Powelski z [Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/), Adolf Korthals z [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/) i Emil Lüdtke z Mosin. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
+
+### Koza zjadła majątek
+
+Jesienią 1932 roku gazeta z Saksonii opowiedziała historię z Mosin. Woźny gminny Wilhelm miał trochę oszczędności w banknotach. Bał się złodziei, więc schował je w kącie obory. Pewnego ranka wszedł tam i zobaczył, że koza zjada resztkę pieniędzy. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XMLDUXXKMYPNVUHKLNBTJTFFEZKC6EJV?issuepage=7) Ile ich było, gazeta nie napisała. Znamy tę historię tylko z jednego druku.
+
+### Mistrz młynarski
+
+W marcu 1934 roku gazeta podała, że Erhard Boy z Mosin zdał pod Dreznem egzamin na mistrza młynarskiego. Uczył się tam w szkole dla młynarzy. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TF6GXX6GFS3SCBXH2J2JE4SWZIDOIWAK?issuepage=1) Najpewniej był z rodziny, która już w 1914 roku miała we wsi młyn motorowy. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+
+### Studenci na polu
+
+W lipcu 1939 roku rektor uniwersytetu w Hamburgu odwiedził studentów, którzy pomagali przy żniwach. Był też na polach w Mosinach. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) Więcej o tym jest [w kronice Dębnicy](https://adamzorib.github.io/debnica/#studenci1939).
 
 ### Wojna
 
@@ -420,6 +462,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1874** — Mosiny siedzibą okręgu urzędowego. [40](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
+**11 I 1877** — Sołtys Witte przeprasza landrata za wynik wyborów. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LK237J3A45ZR5P5SKNIZ5UYZVV37MCCK?issuepage=3)
+
 **28 II 1882** — Na ten dzień sąd wezwał Annę Rutz. [44](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018)
 
 **1885** — Hieronymus Horst zdaje maturę w Chojnicach. [51](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41)
@@ -456,7 +500,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 14 nazwiskach słowo „nie żyje”. [123](https://doi.org/10.5281/zenodo.18330751)
 
+**IV 1920** — Franz Purwin z Dębnicy odchodzi z zarządu kasy. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHOFIFEPTJMGYW6LI2WSBPLD3OL6D2KT?issuepage=36)
+
+**III 1921** — Hinrichs zostaje wspólnikiem domu samochodowego w Ulm. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBUOCPT2MB5FQHKXO3KWJSCKO3UB2TCK?issuepage=30)
+
+**V 1921** — Marquardt odchodzi z zarządu kasy, wchodzi A. Witte, najpewniej z Płonicy. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28)
+
 **1927** — W szkole 120 dzieci. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**3 III 1931** — Statut spółdzielni mlecznej. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
+
+**IV 1932** — Do Wittenhofu potrzebny nauczyciel domowy. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TV2HPI55G65ASHRKORJPAMOE3J6CAKZ?issuepage=9)
+
+**X 1932** — Gazeta: koza zjadła oszczędności woźnego. [146](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XMLDUXXKMYPNVUHKLNBTJTFFEZKC6EJV?issuepage=7)
+
+**III 1934** — Gazeta: Erhard Boy zdał egzamin na mistrza młynarskiego. [147](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TF6GXX6GFS3SCBXH2J2JE4SWZIDOIWAK?issuepage=1)
+
+**VII 1939** — Rektor z Hamburga odwiedza studentów na żniwach. [148](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6)
 
 **24 II 1945** — Wieś zajmują wojska radzieckie. [107](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [81](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -1074,6 +1134,48 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [„Der Gesellige”, Grudziądz, nr 217, 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_217_245973/page/n1) · DE  
    Wiadomość z 11 września: wsie, w których zaraza jest największa — Odczyt ze skanu · XII 2026
+
+135. [Königsberger Hartungsche Zeitung, 25 I 1877](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LK237J3A45ZR5P5SKNIZ5UYZVV37MCCK?issuepage=3) · DE  
+   S. 3: wybory w Mosinach, list sołtysa Wittego z 11 I i list landrata do Waterstradta. Gazeta liberalna, przeciwna naciskom landratów. — Odczyt ze skanu · XII 2026
+
+136. [National-Zeitung, 4 V 1877](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J3O24YOHYWNNHVI4EW4BVGWKV54CEZR5?issuepage=7) · DE  
+   S. 7: odpowiedź ministra spraw wewnętrznych z 27 IV 1877 na skargę komitetu wyborczego z powiatu złotowskiego. — Odczyt ze skanu · XII 2026
+
+137. [Berliner Morgen-Zeitung, 16 V 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QRBJUXRLROX2GEZLPIPXQKXTZEAQKEFB?issuepage=4) · DE  
+   S. 4, ogłoszenie Lambrechta z Wittenhofu: potrzebny zarządca albo zarządczyni. — Odczyt ze skanu · XII 2026
+
+138. [Deutsche Tageszeitung, 30 VIII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D4FYCEK5XAN2MF2ATNCGTZJ7LAPP3K4G?issuepage=4) · DE  
+   S. 4, ogłoszenie pani Lambrecht z Wittenhofu: wychowawczyni do dzieci. — Odczyt ze skanu · XII 2026
+
+139. [Badische Schulzeitung, 30 IV 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3TV2HPI55G65ASHRKORJPAMOE3J6CAKZ?issuepage=9) · DE  
+   S. 9, ogłoszenia o pracy, nr 8: nauczyciel domowy do Wittenhofu, „skromna zapłata”. — Odczyt ze skanu · XII 2026
+
+140. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 29 IV 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHOFIFEPTJMGYW6LI2WSBPLD3OL6D2KT?issuepage=36) · DE  
+   S. 36, rejestr spółdzielni: Franz Purwin z Dębnicy odchodzi z zarządu kasy w Mosinach. — Odczyt ze skanu · XII 2026
+
+141. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 19 V 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28) · DE  
+   S. 28, rejestr spółdzielni: Marquardt, właściciel majątku z młynem, odchodzi z zarządu kasy w Mosinach, wchodzi A. Witte. — Odczyt ze skanu · XII 2026
+
+142. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 1 IV 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RBUOCPT2MB5FQHKXO3KWJSCKO3UB2TCK?issuepage=30) · DE  
+   S. 30, rejestr handlowy sądu w Ulm: Eduard von Hinrichs z Mosin wspólnikiem domu samochodowego. — Odczyt ze skanu · XII 2026
+
+143. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 I 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/36QO4HBWR7YXTWNFCTQCL3UB4DEHJPVV?issuepage=28) · DE  
+   S. 28, rejestr handlowy sądu w Ulm, wpis z 29 XII 1921: Hinrichs odszedł ze spółki. — Odczyt ze skanu · XII 2026
+
+144. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 4 VI 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TLLTPC5IHRDRUDR7W6BKLYFHDO52YBMC?issuepage=40) · DE  
+   S. 40, rejestr spółdzielni sądu w Człuchowie: bank Raiffeisena, zarząd i statut z 17 V 1923. — Odczyt ze skanu · XII 2026
+
+145. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 31 III 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23) · DE  
+   S. 23, rejestr spółdzielni: spółdzielnia mleczna w Mosinach, statut z 3 III 1931. — Odczyt ze skanu · XII 2026
+
+146. [Wurzener Tageblatt und Anzeiger, 18 X 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XMLDUXXKMYPNVUHKLNBTJTFFEZKC6EJV?issuepage=7) · DE  
+   S. 7, „Zjedzony majątek”: koza woźnego gminnego Wilhelma z Mosin. — Odczyt ze skanu · XII 2026
+
+147. [Weißeritz-Zeitung, 19 III 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TF6GXX6GFS3SCBXH2J2JE4SWZIDOIWAK?issuepage=1) · DE  
+   S. 1, wiadomości z Dippoldiswalde: lista tych, którzy zdali egzamin na mistrza, wśród nich Erhard Boy z Mosin. — Odczyt ze skanu · XII 2026
+
+148. [Hamburger Tageblatt, 28 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) · DE  
+   S. 6: rektor uniwersytetu w Hamburgu odwiedza studentów na polach. Wymienione Dębnica, Mosiny, Słupia i Myśligoszcz. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
