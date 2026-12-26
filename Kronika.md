@@ -202,6 +202,10 @@ Daleko zajechali też inni. Gustav Hoffmann, urodzony w Mosinach, zdał w 1879
 
 W Człuchowie działała szkoła dla dzieci głuchych, prowadzona przez prowincję. W jej budżecie na rok 1888/89 jest osobny wiersz dla Mosin. Gospodarz von Rekowski płacił za syna Paula 45 marek i 20 fenigów. [58](https://www.digitale-sammlungen.de/de/view/bsb11480790?page=432) Ile Paul miał lat i kim został, nie wiemy.
 
+### Zimmermann w sądzie
+
+W maju 1891 roku urzędowa gazeta podała skład nowego sądu rozjemczego w Człuchowie. Rozstrzygał on spory o renty dla starych i niezdolnych do pracy robotników. Zasiadali w nim ławnicy: dziesięciu od pracodawców i dziesięciu od ubezpieczonych. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Wśród ubezpieczonych był Zimmermann z Mosin. Zapisano go jako „Hofmeister”. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) Tak nazywano człowieka, który pilnował robotników na majątku. Jak miał na imię, lista nie podaje.
+
 ### Lekcja dla nauczycieli
 
 10 sierpnia 1891 roku nauczyciele z okolicy spotkali się w [Debrznie](https://adamzorib.github.io/debrzno/). Neubauer z Mosin pokazał im lekcję o wojnie z 1870 roku. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2) To najpewniej Ernst Neubauer, który uczył we wsi już w 1887 roku. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) Utke, najpewniej nauczyciel ze [Starego Gronowa](https://adamzorib.github.io/stare-gronowo/#kij), mówił o pracach ręcznych w szkole. Pokazał ładne rzeczy, które zrobiły dzieci. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2)
@@ -483,6 +487,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 II 1882** — Na ten dzień sąd wezwał Annę Rutz. [44](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=1018)
 
 **1885** — Hieronymus Horst zdaje maturę w Chojnicach. [51](https://www.digitale-sammlungen.de/de/view/bsb11489976?page=41)
+
+**V 1891** — Zimmermann z Mosin jest ławnikiem w sądzie do spraw rent. [159](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7)
 
 **10 VIII 1891** — Neubauer pokazuje nauczycielom lekcję o wojnie. [126](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_187_245757/page/n2)
 
@@ -1228,6 +1234,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 158. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648) · PL  
    S. 14: powiatowe zawody młodzieżowych drużyn pożarniczych w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+
+159. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
+   S. 7: ławnicy sądu do spraw rent w Człuchowie, wśród nich Zimmermann z Mosin. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
