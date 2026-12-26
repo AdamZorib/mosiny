@@ -328,7 +328,7 @@ Eduard von Hinrichs miał ziemię w Mosinach. W marcu 1921 roku został wspó
 
 ### Jak wykorzystać roje
 
-W 1927 roku pszczelarze z Mosin zapowiadali swoje zebrania w piśmie „Märkische Bienenzeitung”. Mieli się spotykać w niedziele o trzeciej po południu, raz u Klebowa, raz u Mühlenbecka. [118](https://archive.org/details/mab-17/page/n187) Najpewniej ci sami ludzie trzynaście lat wcześniej prowadzili we wsi lokale. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) Koło nie było nowe. Już w 1925 roku szykowało się do swojego 25-lecia. [122](https://archive.org/details/mab-15/page/n241) Kierował nim wtedy nauczyciel Domke z [Myśligoszcza](https://adamzorib.github.io/mysligoszcz/). [121](https://archive.org/details/mab-15/page/n72)
+W 1927 roku pszczelarze z Mosin zapowiadali swoje zebrania w piśmie „Märkische Bienenzeitung”. Mieli się spotykać w niedziele o trzeciej po południu, raz u Klebowa, raz u Mühlenbecka. [118](https://archive.org/details/mab-17/page/n187) Najpewniej ci sami ludzie trzynaście lat wcześniej prowadzili we wsi lokale. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up) Koło nie było nowe. Już w 1925 roku szykowało się do swojego 25-lecia. [122](https://archive.org/details/mab-15/page/n241) Kierował nim wtedy nauczyciel Domke z [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/). [121](https://archive.org/details/mab-15/page/n72)
 
 W marcu mieli rozmawiać o tym, jak pszczoły przetrwały zimę. Na czerwiec zapowiedziano wykład: „Jak najlepiej wykorzystać roje?”. Na grudzień wybory zarządu i rozmowę o chorobach pszczół. [118](https://archive.org/details/mab-17/page/n187)
 
@@ -1132,7 +1132,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z Lędyczka z 11 października: plan dwóch małych kolei — Odczyt ze skanu · XII 2026
 
 121. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
-   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Domke z Myśligoszcza — Odczyt ze skanu · XII 2026
+   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Domke z Myśligoszczy — Odczyt ze skanu · XII 2026
 
 122. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n241) · DE  
    Zapowiedź zebrania 16 sierpnia 1925 roku u Klebowa: przygotowania do 25-lecia koła — Odczyt ze skanu · XII 2026
