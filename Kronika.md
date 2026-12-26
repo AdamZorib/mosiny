@@ -252,6 +252,10 @@ Ze spisu z 1914 roku wiemy, do kogo można było zadzwonić. Zarząd majątku 
 
 Centrala w Buchholz, dziś Bukowo. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
+### Kłótnia robotników
+
+W czerwcu 1914 roku Marquardt, właściciel majątku w Mosinach, ulepszał swoją ziemię. Taką pracę nazywa się melioracją. Zatrudnił także robotników z Galicji, czyli z ziem dawnej Polski pod władzą Austrii. W piątek 26 czerwca dwóch z nich się pokłóciło. Jeden śmiertelnie ugodził drugiego. Sprawcę zatrzymano. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_153_168702/page/n1) Nazwisk robotników gazeta nie podała. Nie wiemy też, który majątek w Mosinach miał Marquardt.
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 92 wpisy z miejscem Mossin w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Moßin. To 79 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 14 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [123](https://doi.org/10.5281/zenodo.18330751)
@@ -407,6 +411,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1902** — Witte sprzedaje majątek. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up)
 
 **1914** — Dziewięć telefonów we wsi, na wybudowaniach i w Wittenhofie. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
+
+**26 VI 1914** — Robotnik ginie w kłótni przy melioracji. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_153_168702/page/n1)
 
 **1914–1919** — Listy strat z wojny. Przy 14 nazwiskach słowo „nie żyje”. [123](https://doi.org/10.5281/zenodo.18330751)
 
@@ -995,6 +1001,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 123. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks pruskich list strat: 92 wpisy z miejscem Mossin, Kreis Schlochau, 79 różnych nazwisk z imieniem, 14 ze słowem „tot”. Także z przekręconą nazwą, na przykład Moßin. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+124. [„Die Presse”, Toruń, nr 153, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_153_168702/page/n1) · DE  
+   Wiadomość z Człuchowa z 1 lipca: bójka robotników w Mosinach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
