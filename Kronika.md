@@ -376,7 +376,7 @@ Pocztowiec Franz Scherff z Mosin miał 53 lata. Jest na powojennej liście zagi
 
 We wrześniu 1947 roku mieszkały tu 54 rodziny polskie i jedna ukraińska, przywieziona w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [82](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Nazwę Mosiny ogłoszono urzędowo w kwietniu tego samego roku. [1](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) W 1949 roku na nowo poświęcono kościół. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82606)
 
-Od końca 1954 roku wieś była siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej Bukowo, Dębnica i Myśligoszcz. [83](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Zniesiono ją w 1971 roku. [88](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
+Od końca 1954 roku wieś była siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej Bukowo, Dębnica i Myśligoszcz. [83](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) Zniesiono ją w 1971 roku. [88](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) W czasach gromady we wsi działał też urząd stanu cywilnego. Para, która wzięła w nim ślub w marcu 1959 roku, pół wieku później obchodziła w Człuchowie złote gody. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82454)
 
 ### Poletka sołtysa
 
@@ -404,6 +404,10 @@ W październiku 1969 roku przyjechał do wsi Henryk Livor-Piotrowski. „Było
 
 W 1971 roku do gazety napisała robotnica z Mosin. Sadziła las. Piątego dnia miała wypadek. Leśniczy powiedział, że nic jej się nie należy, bo jest sezonowa. Redakcja odpisała: „Twierdzenia leśniczego są bezpodstawne”. I wyliczyła, dokąd ma iść po pieniądze. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70991)
 
+### Sklep, klub i pieczątki
+
+W październiku 1971 roku gminna spółdzielnia z Człuchowa szukała kierownika do sklepu w Mosinach. Musiał mieć dwóch poręczycieli. Mieszkania nie dawano. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71264) W lipcu 1973 roku gazeta chwaliła młodzież, że wyremontowała we wsi pomieszczenia na klub. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72916) We wrześniu urząd z Człuchowa ogłosił, że zginęły pieczątki szkoły podstawowej w Mosinach. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72772) Wieś miała więc wtedy jeszcze szkołę.
+
 ### Autobus, który nie stawał
 
 Zimą 1985 roku mieszkańcy poskarżyli się gazecie. Rano przez wieś przejeżdżały dwa autobusy, o 6.08 i 6.20. Żaden nie stawał. Kto chciał zdążyć do lekarza w Słupsku, miał do Człuchowa dziesięć kilometrów. „Niby drobna rzecz, a bardzo utrudnia życie”, dodała redakcja. [90](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3327) Niedługo potem PKS odpisał, że od czerwca autobus będzie się zatrzymywał. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346)
@@ -418,11 +422,23 @@ W maju 2002 roku wieś świętowała 650 lat. Panowie mierzyli się z toporka
 
 Jesienią na przystanku zawalił się dach. Według sołtysa ktoś przybijał do niego plakaty wyborcze. „10 minut wcześniej szedłem do świetlicy i przystanek wyglądał normalnie”, mówił sołtys Jerzy Gaweł. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
 
+Tego samego roku w Mosinach odbyły się dożynki całej gminy. Przyjechała na nie [słomiana baba z Dębnicy](https://adamzorib.github.io/debnica/#jubileusz). Według gazety zapewniała: „Każdej biedzie koniec będzie”. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67418)
+
+### Strażak strażakowi
+
+W 2002 roku strażacy z Mosin osiem razy wypompowywali wodę. Pompę mieli dobrą, ale samochód mały, zwykłego żuka. Budowali garaż i czekali na większy wóz. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) Doczekali się. Podwozie Stara 266 dało za darmo wojsko, a w 2003 roku zrobiono z niego wóz strażacki. [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82034)
+
+W maju 2004 roku w kolizji ucierpiał wóz zawodowej straży z Człuchowa. Na początku lipca był jeszcze w naprawie. Zawodowcy wzięli więc w dzierżawę wóz ochotników z Mosin. Obiecali, że za wszystkie naprawy zapłacą sami. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78238) Był to najpewniej ten sam Star.
+
+Pod koniec 2006 roku Mosiny dostały fabrycznie nowy samochód. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) Kosztował ponad 380 tysięcy złotych. Star pojechał służyć do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [156](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82034)
+
+W lutym 2007 roku gazeta pisała też o otwarciu świetlicy. Jej remont kosztował ponad 111 tysięcy złotych. [157](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040)
+
 ### Dziewiątka, Szóstka, Piątka
 
 Do wsi należą zagrody rozrzucone wśród pól. Urzędowych nazw nie mają. Ludzie nazywają je cyframi, od liczby gospodarstw: Dziewiątka, Szóstka, Piątka. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940)
 
-Szkoły już nie ma. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) Parking przed kościołem mieszkańcy ułożyli sami. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) Jest też straż, która w 2007 roku skończyła 55 lat. Dostała na urodziny nowy wóz i wygrała gminne zawody. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) W zimie Koło Gospodyń Wiejskich robiło kulig na trzy ciągniki. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) Jesienią był dzień pieczonego ziemniaka. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
+Szkoły już nie ma. [92](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59940) Parking przed kościołem mieszkańcy ułożyli sami. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82643) Jest też straż, która w 2007 roku skończyła 55 lat. Nowy wóz gazeta nazwała prezentem urodzinowym. W czasie obchodów straż wygrała gminne zawody. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059) W 2010 roku młodzi strażacy z Mosin wygrali zawody całego powiatu, osobno dziewczęta i osobno chłopcy. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648) W zimie Koło Gospodyń Wiejskich robiło kulig na trzy ciągniki. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74536) Jesienią był dzień pieczonego ziemniaka. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
 
 Zostały też trzy dawne cmentarze. Na jednym w 1990 roku stał jeszcze cały nagrobek rodziny Lambrechtów, z białego granitu. [103](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz.html) [104](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-2.html) [105](https://poewangelicku.pl/przewodnik/dziedzictwo/mosiny-cmentarz-3.html) W 2021 roku Mosiny miały 349 mieszkańców. [106](https://citypopulation.de/en/poland/localities/pomorskie/cz%C5%82uch%C3%B3w/0743043__mosiny/)
 
@@ -534,6 +550,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1971** — Robotnica leśna pyta gazetę o swoje prawa. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70991)
 
+**VII 1973** — Gazeta o nowym klubie wiejskim. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72916)
+
 **1985** — PKS obiecuje, że od czerwca autobus będzie stawał. [91](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346)
 
 **VIII 2001** — Pożar chlewni w czasie mszy. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
@@ -542,9 +560,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **jesień 2002** — Na przystanku zawala się dach. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
 
+**VII 2004** — Gazeta: zawodowi strażacy pożyczyli wóz z Mosin. [155](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78238)
+
 **VI 2007** — Straż świętuje 55 lat. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82059)
 
 **X 2007** — Święto pieczonego ziemniaka. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82265)
+
+**X 2010** — Gazeta: młodzi strażacy z Mosin najlepsi w powiecie. [158](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648)
 
 ## Liczby, nazwy, osoby
 
@@ -1176,6 +1198,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 148. [Hamburger Tageblatt, 28 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QPHXD6HXL4XU6MM2LMQKKAFYAKSZHPTK?issuepage=6) · DE  
    S. 6: rektor uniwersytetu w Hamburgu odwiedza studentów na polach. Wymienione Dębnica, Mosiny, Słupia i Myśligoszcz. Gazeta partii nazistowskiej. — Odczyt ze skanu · XII 2026
+
+149. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 IX 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82454) · PL  
+   S. 11: złote gody pary, która wzięła ślub 7 marca 1959 roku w Urzędzie Stanu Cywilnego w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
+
+150. [Głos Koszaliński, 5 X 1971, nr 278](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71264) · PL  
+   S. 4, ogłoszenie: gminna spółdzielnia szuka kierownika sklepu w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
+
+151. [Głos Koszaliński, 13 VII 1973, nr 194](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72916) · PL  
+   S. 3: meldunki młodzieży o pracach społecznych, klub wiejski w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
+
+152. [Głos Koszaliński, 23 IX 1973, nr 266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72772) · PL  
+   S. 8, ogłoszenie: zgubione pieczątki Szkoły Podstawowej w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
+
+153. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 IX 2002, nr 38 (203)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67418) · PL  
+   S. 3: dożynki gminy Człuchów w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
+
+154. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 XI 2002, nr 45 (210)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67435) · PL  
+   S. 9: straż z Mosin wypompowuje wodę, buduje garaż i czeka na samochód. — Tekst rozpoznany maszynowo · XII 2026
+
+155. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 VII 2004, nr 27 (301)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78238) · PL  
+   S. 5, „Strażak strażakowi”: zawodowa straż z Człuchowa dzierżawi wóz z Mosin. — Tekst rozpoznany maszynowo · XII 2026
+
+156. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 I 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82034) · PL  
+   S. 8: nowy wóz dla Mosin, Star 266 przechodzi do Biskupnicy. — Tekst rozpoznany maszynowo · XII 2026
+
+157. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 II 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82040) · PL  
+   S. 10: otwarcie świetlicy w Mosinach po remoncie. — Tekst rozpoznany maszynowo · XII 2026
+
+158. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648) · PL  
+   S. 14: powiatowe zawody młodzieżowych drużyn pożarniczych w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
