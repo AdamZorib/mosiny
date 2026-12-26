@@ -282,7 +282,7 @@ W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem spadł grad wielki jak go
 
 Łąki nad strugą były mokre. Najpewniej dlatego, że wodę spiętrzał młyn w Chrząstowie. W grudniu 1899 roku dzierżawcy łąk z czterech wsi zeszli się w Dębnicy. Ustalili, że młyn „musi zniknąć zupełnie”. Młynarz miał dostać siedem tysięcy marek. Połowę kosztów osuszania dawało państwo. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
 
-18 stycznia 1901 roku minister rolnictwa zatwierdził statut spółki. Jej siedzibą były Mosiny. Plan rowów narysował mistrz od łąk o nazwisku Eisbrecher, czyli lodołamacz. [67](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) Czy młyn naprawdę rozebrano, nie wiemy. Na mapie z 1935 roku nad strugą stoi zagroda z dawnym podpisem: Christfelder Mühle. [108](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
+18 stycznia 1901 roku minister rolnictwa zatwierdził statut spółki. Jej siedzibą były Mosiny. Plan rowów narysował mistrz od łąk o nazwisku Eisbrecher, czyli lodołamacz. [67](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) W październiku 1903 roku sąd wpisał do swojej księgi spółkę do osuszania łąk nad tą strugą. To najpewniej ta sama. Prowadził ją Emil Mathews z Mosin. W jej władzach był też Alexander Grotjohann z Christfelder Mühle, czyli z tego samego młyna. [161](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKPCUFSOOK3E7FCT2TMAFWRQ5GUU7GLT?issuepage=19) W sierpniu 1909 roku sąd sam ją wykreślił. [162](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KI6UYGIODDXTQZNHDASD3XFXNFZ5DIWL?issuepage=27) Czy młyn naprawdę rozebrano, nie wiemy. Na mapie z 1935 roku nad strugą stoi zagroda z dawnym podpisem: Christfelder Mühle. [108](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
 
 ## 1900–1945 · Majątek, telefony i ostatnia zima
 
@@ -320,7 +320,7 @@ Wiosną 1932 roku potrzebny był nauczyciel domowy dla ucznia gimnazjum. Ogłos
 
 ### Kto rządził kasą
 
-Kasa oszczędnościowo-pożyczkowa w Mosinach służyła też sąsiadom. W kwietniu 1920 roku z zarządu odszedł Franz Purwin, właściciel ziemski z [Dębnicy](https://adamzorib.github.io/debnica/). Zastąpił go gospodarz Karl Radtke z Mosin. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHOFIFEPTJMGYW6LI2WSBPLD3OL6D2KT?issuepage=36) Rok później odszedł Marquardt, a jego miejsce zajął dziedzic A. Witte, najpewniej ten z [Płonicy](https://adamzorib.github.io/plonica/). [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28)
+Kasa oszczędnościowo-pożyczkowa w Mosinach służyła też sąsiadom. Statut podpisano 6 września 1902 roku. Na czele stanął Hans Neitzke z Mosin, a zastępcą był Wilhelm Mühlenbeck. W zarządzie od razu znaleźli się też dwaj właściciele majątków z Dębnicy, Otto Marquard i Oskar Körnke. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVIDE22ZR6UTCJ2LQJ3FE2OOKN37ESHU?issuepage=22) W kwietniu 1920 roku z zarządu odszedł Franz Purwin, właściciel ziemski z [Dębnicy](https://adamzorib.github.io/debnica/). Zastąpił go gospodarz Karl Radtke z Mosin. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LHOFIFEPTJMGYW6LI2WSBPLD3OL6D2KT?issuepage=36) Rok później odszedł Marquardt, a jego miejsce zajął dziedzic A. Witte, najpewniej ten z [Płonicy](https://adamzorib.github.io/plonica/). [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/X2VXSVAPWN6JU5PWDFQOP6G3ZPZJ3LRB?issuepage=28)
 
 ### Samochody i miliony
 
@@ -352,7 +352,9 @@ Mossin na mapie 1∶25 000. [78](http://maps.mapywig.org/m/German_maps/series/0
 
 ### Mleko na wspólny rachunek
 
-W marcu 1931 roku w Mosinach założono spółdzielnię mleczną. W zarządzie byli Karl Powelski z [Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/), Adolf Korthals z [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/) i Emil Lüdtke z Mosin. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
+Pierwszą spółdzielnię mleczarską założono w Mosinach w lipcu 1906 roku. Na czele stanął Franz Purwien, zarządca z [Płonicy](https://adamzorib.github.io/plonica/). Zastępcą był Wilhelm Mühlenbeck, naczelnik gminy. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) Jak długo działała, nie wiemy.
+
+W marcu 1931 roku założono w Mosinach nową spółdzielnię mleczną. W zarządzie byli Karl Powelski z [Nowego Gronowa](https://adamzorib.github.io/nowe-gronowo/), Adolf Korthals z [Myśligoszczy](https://adamzorib.github.io/mysligoszcz/) i Emil Lüdtke z Mosin. [145](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QNLP2KVO4S6CNVPFFERZ6S2JHETKIZ74?issuepage=23)
 
 ### Koza zjadła majątek
 
@@ -514,7 +516,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **18 I 1901** — Statut spółki łąkowej. [67](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58)
 
+**6 IX 1902** — Statut kasy oszczędności i pożyczek. [160](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVIDE22ZR6UTCJ2LQJ3FE2OOKN37ESHU?issuepage=22)
+
 **XII 1902** — Witte sprzedaje majątek. [73](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_298_164280/page/n1/mode/1up)
+
+**21 VII 1906** — Statut pierwszej spółdzielni mleczarskiej. [163](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15)
 
 **1914** — Dziewięć telefonów we wsi, na wybudowaniach i w Wittenhofie. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n68/mode/1up)
 
@@ -1237,6 +1243,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 159. [Deutscher Reichsanzeiger, 12 V 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XTOSVX7KZDNPQ22WN5V4CX5E4AWPTRWG?issuepage=7) · DE  
    S. 7: ławnicy sądu do spraw rent w Człuchowie, wśród nich Zimmermann z Mosin. — Odczyt ze skanu · XII 2026
+
+160. [Deutscher Reichsanzeiger, 4 X 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UVIDE22ZR6UTCJ2LQJ3FE2OOKN37ESHU?issuepage=22) · DE  
+   S. 22: statut kasy w Mosinach z 6 września i pierwszy zarząd. — Odczyt ze skanu · XII 2026
+
+161. [Deutscher Reichsanzeiger, 28 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKPCUFSOOK3E7FCT2TMAFWRQ5GUU7GLT?issuepage=19) · DE  
+   S. 19: wpis spółki do osuszania łąk nad strugą młyńską, zarząd. — Odczyt ze skanu · XII 2026
+
+162. [Deutscher Reichsanzeiger, 20 VIII 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KI6UYGIODDXTQZNHDASD3XFXNFZ5DIWL?issuepage=27) · DE  
+   S. 27: sąd z urzędu wykreśla tę spółkę 14 sierpnia. — Odczyt ze skanu · XII 2026
+
+163. [Deutscher Reichsanzeiger, 15 VIII 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MDISNVJCFT3VV33LU6M4JDYLOTWZM2BB?issuepage=15) · DE  
+   S. 15: wpis spółdzielni mleczarskiej w Mosinach, statut z 21 lipca i zarząd. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
