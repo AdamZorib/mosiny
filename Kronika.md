@@ -426,6 +426,12 @@ Zimą 1985 roku mieszkańcy poskarżyli się gazecie. Rano przez wieś przejeż
 
 W sierpniu 2001 roku, w niedzielne południe, ludzie byli w kościele. W tym czasie paliła się chlewnia jednego z gospodarzy. Zginęło prawie dwieście świń. Sąsiedzi pomagali sprzątać, a rada sołecka chciała zebrać po sto złotych od gospodarstwa. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
+### Mogiły w krzakach
+
+Jesienią 2001 roku dwie dziennikarki szukały zapomnianych niemieckich cmentarzy. Na jeden trafiły tuż za Mosinami. Między krzakami i drzewami obrośniętymi bluszczem leżały resztki nagrobków. [167](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
+
+Rok później gazeta pisała o dawnym niemieckim cmentarzu w Mosinach. Podała, że ostatni pogrzeb był tam w 1927 roku, a w 1971 roku teren przestał być cmentarzem. W 2002 roku należał do gminy, a obok stał dom, w którym mieszkali ludzie. [169](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67438) Czy to ten sam cmentarz, nie wiemy.
+
 ### Zaproszenie na 700-lecie
 
 W maju 2002 roku wieś świętowała 650 lat. Panowie mierzyli się z toporkami strażackimi. Panie ubijały na czas białka i rzucały wałkiem do celu. Kucyk rzadko miał chwilę, żeby się popaść. Bawiono się do rana. „Zapraszamy na 700-lecie”, powiedział komendant straży Józef Bryza. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385) Marian Fryda wydał z tej okazji książkę o Bukowie i Mosinach. [94](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67383)
@@ -433,6 +439,12 @@ W maju 2002 roku wieś świętowała 650 lat. Panowie mierzyli się z toporka
 Jesienią na przystanku zawalił się dach. Według sołtysa ktoś przybijał do niego plakaty wyborcze. „10 minut wcześniej szedłem do świetlicy i przystanek wyglądał normalnie”, mówił sołtys Jerzy Gaweł. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
 
 Tego samego roku w Mosinach odbyły się dożynki całej gminy. Przyjechała na nie [słomiana baba z Dębnicy](https://adamzorib.github.io/debnica/#jubileusz). Według gazety zapewniała: „Każdej biedzie koniec będzie”. [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67418)
+
+### Dym bez ognia
+
+W sierpniu 2002 roku dziennikarze jechali przez Mosiny do Debrzna. Minęli dziewczęta w hełmach i strażackich pasach. Potem poczuli dym, więc zawrócili. Pożaru nie było. Straż ćwiczyła przed zawodami powiatu. Miały w nich wystartować dwie drużyny: osiem dziewcząt i czterech chłopców. Ćwiczyli na sucho, bez ognia i bez wody. Skąd wziął się dym? „Najwidoczniej zadziałała siła sugestii”, napisała gazeta. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67410)
+
+W czerwcu 2004 roku gazeta wspomniała, że około półtora roku wcześniej przy budowie boiska w Mosinach znaleziono pocisk. Zajęli się nim saperzy. [170](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
 ### Strażak strażakowi
 
@@ -574,7 +586,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VIII 2001** — Pożar chlewni w czasie mszy. [93](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67605)
 
+**XI 2001** — Gazeta pisze o resztkach niemieckiego cmentarza za wsią. [167](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617)
+
 **V 2002** — Obchody 650-lecia. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67385)
+
+**VIII 2002** — Gazeta opisuje ćwiczenia straży i dym bez ognia. [168](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67410)
 
 **jesień 2002** — Na przystanku zawala się dach. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67439)
 
@@ -1270,6 +1286,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 166. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W drugim Bukowo, Mosiny i Słupia. — Odczyt ze skanu · XII 2026
+
+167. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2 XI 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67617) · PL  
+   S. 4: „Opuszczone mogiły”, dawne niemieckie cmentarze w okolicy. — Tekst rozpoznany maszynowo · XII 2026
+
+168. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 VIII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67410) · PL  
+   S. 6: „Dym bez ognia”, ćwiczenia straży w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
+
+169. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 22 XI 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67438) · PL  
+   S. 2: „Odcedzone nie szkodzą?”, o terenie dawnego niemieckiego cmentarza w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
+
+170. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VI 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236) · PL  
+   S. 5: praca saperów, wspomniany pocisk z budowy boiska w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
