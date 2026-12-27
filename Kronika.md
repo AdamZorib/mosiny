@@ -22,6 +22,8 @@ Dziś wykaz zabytków wymienia w Mosinach trzydzieści stanowisk archeologiczny
 
 Pierwszy dokument wsi zaczyna się od cudzej obietnicy. [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Günther Snöze przyrzekł go sołtysowi i umarł. Późniejszy komtur Ludolf Hake dowiedział się o tym od braci zakonnych. Słowa dotrzymał 21 kwietnia 1352 roku. O zmarłym dopisał: „niech jego dusza spoczywa w pokoju”. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-38)
+
 Sołtys nazywał się Henryk, „zwany Lupus”. Lupus to po łacinie wilk. Dostał do osadzenia 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Siedem było jego, bez czynszu. Cztery dostał pleban. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Sołtysowi w Massin”](assets/przywilej1352.webp)
@@ -30,17 +32,19 @@ Pierwszy dokument wsi, druk z 1921 roku. [7](https://polona.pl/preview/f9313b1
 
 Chłopi dawali z każdego łanu sześć miar żyta, sześć jęczmienia i sześć owsa, a do tego dwie kury. Trzy dni w roku pracowali przy sianie. Karczma płaciła dwie marki. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Sołtys mógł łowić ryby aż do starej grobli pod Dębnicą. Żeby nikt się nie pomylił, bracia usypali tam kopiec. Środek nurtu miał zostać wolny. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Sołtys mógł łowić ryby w stawie ludzi z Dębnicy, aż do starej przegrody w wodzie. Żeby nikt się nie pomylił, bracia usypali tam kopiec. Środek nurtu miał zostać wolny. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Wieś na granicy
 
-Mosiny leżały na skraju państwa zakonu. Kiedy Polska procesowała się z Krzyżakami, jej prawnicy opisali, którędy szła granica. Między lasem Babsk a wsią „Mosczino” znaczyły ją kopce. W łacińskim tekście zostało polskie słowo: „copcze”. [9](https://www.digitale-sammlungen.de/de/view/bsb11523013?page=325)
+Mosiny leżały na skraju państwa zakonu. W 1413 roku Polska procesowała się z Krzyżakami. Jej prawnicy opisali wtedy, którędy szła granica. Między lasem Babsk a wsią „Mosczino” znaczyły ją kopce. W łacińskim tekście zostało polskie słowo: „copcze”. [9](https://www.digitale-sammlungen.de/de/view/bsb11523013?page=325)
 
 W 1356 roku wielki mistrz nadał szesnaście łanów między Dębnicą, Bukowem i Mosinami. Ich właściciel musiał służyć w zbroi. Po niemiecku nazywało się to Platendienst i tak nazwano samą ziemię. To dzisiejsza Płonica. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Zgubiony list
 
 W 1426 roku sołtysem był Niclas Hoffman. Raz po raz przychodził do komtura „z wielką skargą”. Jego dokument przepadł w ostatniej wojnie. Bez niego nie mógł udowodnić, co mu się należy. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-174)
 
 Komtur Johan von Pommersheim „wziął sobie do serca” jego wierną służbę. 29 września wystawił nowe pismo, za zgodą samego wielkiego mistrza. Sołtys miał za to stawać na wezwanie zbrojnie, z jednym koniem. W jeziorze Mąkowo mógł łowić małym sprzętem, „na własny stół”. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -54,11 +58,11 @@ I ten drugi dokument nie miał szczęścia. Około 1630 roku był już cały z
 
 ### Do cudzego młyna
 
-Młyna we wsi nie było. W 1474 roku starosta Jerzy Damerau kazał Mosinom i pięciu innym wsiom mleć u Hansa Schofusa w Blumfelde. To najpewniej dzisiejsze Niwy. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Na Wielkanoc 1635 roku ugodzono się z dwoma młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom z Mosin i Słupi za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [18](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Młyna we wsi nie było. W 1474 roku starosta Jerzy Dąbrowski, po niemiecku Georg Damerau, kazał Mosinom i pięciu innym wsiom mleć u Hansa Schofusa w Blumfelde. To najpewniej dzisiejsze Niwy. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [171](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) Na Wielkanoc 1635 roku ugodzono się z dwoma młynarzami z [Wierzchowa](https://adamzorib.github.io/wierzchowo/). Mieli mleć ludziom z Mosin i Słupi za pół zwykłej miarki. Gospodarze dawali za to po trzy korce żyta na świętego Marcina. [18](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Kościół we wsi
 
-W 1570 roku spis podatkowy mówi krótko: „wieś, w której jest kościół”. Zapłaciły dwie karczmy, jeden rzemieślnik i gospodarze z siedemdziesięciu łanów. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) 1 listopada tego samego roku starosta oddał kościół w Mosinach i pięć innych ewangelickiemu kaznodziei z Człuchowa. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) [171](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854) Nazywał się Jan Elard. Pisze o nim [kronika Człuchowa](https://adamzorib.github.io/czluchow/#elard).
+W 1570 roku spis podatkowy mówi krótko: „wieś, w której jest kościół”. Zapłaciły dwie karczmy, jeden rzemieślnik i gospodarze z siedemdziesięciu łanów. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) 1 listopada tego samego roku starosta oddał kościół w Mosinach i pięć innych ewangelickiemu kaznodziei z Człuchowa. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) [172](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854) Nazywał się Jan Elard. Pisze o nim [kronika Człuchowa](https://adamzorib.github.io/czluchow/#elard).
 
 ![„Wieś, w której jest kościół”](assets/pobor1570.webp)
 
@@ -818,7 +822,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 70–72: dobra „Platendienst” między Damnitz, Buchholz i Mossin, 20 IX 1356. — Odczyt ze skanu · XII 2026
 
 9. [Lites ac res gestae inter Polonos Ordinemque Cruciferorum, t. 2, 1892](https://www.digitale-sammlungen.de/de/view/bsb11523013?page=325) · ŁAC  
-   S. 311: opis granicy ziemi nakielskiej i Pomorza, „villa dicta Mosczino in parte Pomeranie”, kopce graniczne i las Babsk. — Odczyt ze skanu · XII 2026
+   S. 310–311, akta z Nakła, 9 V 1413: opis granicy ziemi nakielskiej i Pomorza, „villa dicta Mosczino in parte Pomeranie”, kopce graniczne i las Babsk. — Odczyt ze skanu · XII 2026
 
 10. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 174](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
    S. 182–183: odnowiony przywilej Mossin, Człuchów, 29 IX 1426, komtur Johan von Pommersheim dla sołtysa Niclasa Hoffmana. — Odczyt ze skanu · XII 2026
@@ -1303,9 +1307,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 170. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VI 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236) · PL  
    S. 5: praca saperów, wspomniany pocisk z budowy boiska w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
 
-171. [Roczniki Towarzystwa Naukowego w Toruniu, t. 32, 1925](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854) · PL  
+171. [Ks. Paweł Czaplewski, Senatorowie świeccy, podskarbiowie i starostowie Prus Królewskich 1454–1772, Toruń 1921](https://polona.pl/preview/a0ed76c9-b0d4-44e4-9e51-c0f1426988de) · PL  
+   S. 71–72 (obrazy 97–98), hasło „Człuchowo”: „Jerzy Dąbrowski, jak go Długosz pisze, czyli von der Damerow”, starosta od 1463 do 1478 roku. — Odczyt ze skanu · XII 2026
+
+172. [Roczniki Towarzystwa Naukowego w Toruniu, t. 32, 1925](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854) · PL  
    S. 150 (obraz 158): powołanie pastora Jana Elharda do Człuchowa, 1 XI 1570, z dołączonymi kościołami wiejskimi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1352–1710 znamy z wydań drukowanych, nie z oryginałów. Skarb znamy z notatki prasowej z 1967 roku i z wykazów numizmatyków. Naukowego opisu z 1971 roku jeszcze nie widzieliśmy. Znalazcy nie podajemy z nazwiska. Potwierdzenie przywileju przez Jana III Sobieskiego jedne opracowania datują na 1676 rok, inne na 1678. Lista pogorzelców z 1840 roku nie mówi, czy był to jeden pożar. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1352–1710 znamy z wydań drukowanych, nie z oryginałów. Skarb znamy z notatki prasowej z 1967 roku i z wykazów numizmatyków. Naukowego opisu z 1971 roku jeszcze nie widzieliśmy. Znalazcy nie podajemy z nazwiska. Potwierdzenie przywileju przez Jana III Sobieskiego jedne opracowania datują na 1676 rok, inne na 1678. Lista pogorzelców z 1840 roku nie mówi, czy był to jeden pożar. Artykuły z gazet po 1945 roku czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Mosin, w: Ziemia Czarne, https://adamzorib.github.io/mosiny/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
