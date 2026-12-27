@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Dokument obiecany i dokument zgubiony
 
-Mosiny leżą między [Człuchowem](https://adamzorib.github.io/czluchow/) a Debrznem. Domy stoją wokół długiego placu, tak jak w średniowieczu. [12](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=176) Do 1945 roku wieś nazywała się Mossin. Polacy pisali też Moszyna. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
+Mosiny leżą między Człuchowem a Debrznem. Domy stoją wokół długiego placu, tak jak w średniowieczu. [12](https://www.digitale-sammlungen.de/de/view/bsb00096849?page=176) Do 1945 roku wieś nazywała się Mossin. Polacy pisali też Moszyna. [49](https://www.digitale-sammlungen.de/de/view/bsb11523036?page=707)
 
 ### Srebro w ziemi
 
@@ -58,7 +58,7 @@ Młyna we wsi nie było. W 1474 roku starosta Jerzy Damerau kazał Mosinom i 
 
 ### Kościół we wsi
 
-W 1564 roku ewangelicki kaznodzieja z Człuchowa miał pod opieką sześć wsi, między nimi Mossin. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) Sześć lat później spis podatkowy mówi krótko: „wieś, w której jest kościół”. Zapłaciły dwie karczmy, jeden rzemieślnik i gospodarze z siedemdziesięciu łanów. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up)
+W 1570 roku spis podatkowy mówi krótko: „wieś, w której jest kościół”. Zapłaciły dwie karczmy, jeden rzemieślnik i gospodarze z siedemdziesięciu łanów. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up) 1 listopada tego samego roku starosta oddał kościół w Mosinach i pięć innych ewangelickiemu kaznodziei z Człuchowa. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570) [171](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854) Nazywał się Jan Elard. Pisze o nim [kronika Człuchowa](https://adamzorib.github.io/czluchow/#elard).
 
 ![„Wieś, w której jest kościół”](assets/pobor1570.webp)
 
@@ -294,7 +294,7 @@ Jesienią 1898 roku planowano małą kolej z Człuchowa przez Dębnicę i Mos
 
 ### Grad
 
-W lipcu 1899 roku nad Płonicą, Mosinami i Bukowem spadł grad wielki jak gołębie jaja. Powalił prawie dojrzałe zboże. Bryłki leżały w upale godzinami i nie topniały. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
+17 albo 18 lipca 1899 roku nad Płonicą, Mosinami i Bukowem spadł grad wielki jak gołębie jaja. Powalił prawie dojrzałe zboże. Bryłki leżały w upale godzinami i nie topniały. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_168_259413/page/n1/mode/1up)
 
 ### Młyn za łąki
 
@@ -498,9 +498,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 IX 1426** — Nowy dokument w miejsce zgubionego na wojnie. [10](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1564** — Ewangelicki kaznodzieja z Człuchowa opiekuje się wsią. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
-
 **1570** — Spis podatkowy: 70 łanów, dwie karczmy, kościół. [13](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n237/mode/1up)
+
+**1 XI 1570** — Starosta oddaje kościół ewangelickiemu kaznodziei z Człuchowa. [15](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=570)
 
 **1623** — Matis Hofman pokazuje urzędnikom prawo z 1426 roku. [17](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -1302,6 +1302,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 170. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 VI 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236) · PL  
    S. 5: praca saperów, wspomniany pocisk z budowy boiska w Mosinach. — Tekst rozpoznany maszynowo · XII 2026
+
+171. [Roczniki Towarzystwa Naukowego w Toruniu, t. 32, 1925](https://polona.pl/preview/53a32b34-723b-42e2-b6be-4f3fdcda4854) · PL  
+   S. 150 (obraz 158): powołanie pastora Jana Elharda do Człuchowa, 1 XI 1570, z dołączonymi kościołami wiejskimi. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
